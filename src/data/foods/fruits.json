@@ -1,0 +1,637 @@
+[
+  {
+    "id": "apple",
+    "name": "Apple",
+    "emoji": "🍎",
+    "category": "fruit",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "high",
+    "summary": "Apples are mild, sweet, and easy to find all year. Raw apple is too hard for babies, so cook it soft or grate it finely.",
+    "serve": [
+      { "age": 6, "how": "Spoon: unsweetened applesauce, or peeled apple steamed or baked until it mashes easily with a fork, then pureed. Finger food: peeled, cored apple cooked until very soft and cut into finger-shaped wedges that squish easily between your thumb and finger." },
+      { "age": 9, "how": "Spoon: thicker, lumpier mashed cooked apple, or raw apple grated very finely and stirred into oatmeal or yogurt. Finger food: soft-cooked apple cut into small pieces, no larger than 1/2 inch." },
+      { "age": 12, "how": "Spoon: applesauce, or finely grated raw apple mixed into oatmeal or yogurt. Finger food: soft-cooked apple in pieces no larger than 1/2 inch. Peel it if the cooked skin stays tough." },
+      { "age": 24, "how": "Keep serving apple cooked soft or finely grated raw. Raw apple slices, wedges, and chunks are still a choking hazard; wait until at least age 4." }
+    ],
+    "choking": "Pieces of raw apple are on the CDC's choking hazard list. Cook apple until it mashes easily with a fork, or grate it finely, and remove the core and seeds. Never offer raw slices, wedges, or chunks to children under 4.",
+    "allergyNotes": "Not a major food allergen. As with any new food, watch for rash, vomiting, or diarrhea, and call your pediatrician if they appear.",
+    "nutrition": "Apples provide fiber and a little vitamin C.",
+    "tips": [
+      "Choose applesauce with no added sugar; check the label.",
+      "Offer whole fruit instead of apple juice. Juice isn't recommended before 12 months."
+    ],
+    "pairsWith": ["oats", "yogurt", "sweet-potato", "pork"],
+    "sources": ["cdc-choking", "aap-choking", "aap-blw", "cdc-solids", "cdc-avoid"]
+  },
+  {
+    "id": "apricot",
+    "name": "Apricot",
+    "emoji": "🍑",
+    "category": "fruit",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "moderate",
+    "summary": "Ripe apricots are soft, sweet, and easy to mash. Fresh apricots work well as they are; dried ones must be cooked soft first.",
+    "serve": [
+      { "age": 6, "how": "Spoon: ripe apricot, peeled and pitted, mashed or pureed; or dried apricots simmered until very soft and blended smooth. Finger food: a very ripe, pitted apricot cut into wedges, peeled if the skin is tough. Steam firm fruit until soft first." },
+      { "age": 9, "how": "Spoon: a lumpier mash stirred into yogurt or oatmeal. Finger food: soft, ripe apricot cut into small pieces, no larger than 1/2 inch." },
+      { "age": 12, "how": "Finger food: small pieces of ripe apricot, no larger than 1/2 inch, skin on once your child chews well. Dried apricots: simmer until soft, then chop finely into oatmeal or yogurt. Never offer them uncooked." }
+    ],
+    "choking": "Always remove the pit, and cook firm, unripe apricots until soft. Uncooked dried apricots are a choking hazard; cook them soft, then blend or finely chop them into wet food.",
+    "allergyNotes": "Not a major food allergen. As with any new food, watch for rash, vomiting, or diarrhea, and call your pediatrician if they appear.",
+    "nutrition": "Apricots provide vitamin A (as beta-carotene), vitamin C, and fiber.",
+    "tips": [
+      "Choose dried apricots with no added sugar.",
+      "Canned apricots should be packed in water or their own juice, not syrup, and cut into small pieces."
+    ],
+    "pairsWith": ["yogurt", "oats", "chicken", "lentils"],
+    "sources": ["cdc-choking", "aap-choking", "aap-blw", "cdc-solids", "cdc-avoid"]
+  },
+  {
+    "id": "avocado",
+    "name": "Avocado",
+    "emoji": "🥑",
+    "category": "fruit",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "low",
+    "summary": "Avocado is creamy, mild, and soft enough to mash with a fork, so it makes an easy first food. Its healthy fats and calories help fuel a fast-growing baby.",
+    "serve": [
+      { "age": 6, "how": "Spoon: ripe avocado mashed smooth, thinned with breast milk or formula if needed. Finger food: thick, finger-shaped spears of ripe avocado, peeled and pitted. If they are too slippery to grip, roll them in iron-fortified infant cereal." },
+      { "age": 9, "how": "Spoon: a chunky mash, or spread on toast strips. Finger food: soft pieces no larger than 1/2 inch." },
+      { "age": 12, "how": "Small pieces no larger than 1/2 inch, mashed onto toast, or stirred into scrambled eggs, beans, or pasta." }
+    ],
+    "choking": "Ripe avocado is soft and low risk. Use fruit that gives to gentle pressure, since firm, unripe avocado is harder to mash with gums, and remove the pit and skin.",
+    "allergyNotes": "Not a major food allergen. As with any new food, watch for rash, vomiting, or diarrhea, and call your pediatrician if they appear.",
+    "nutrition": "Avocado provides healthy monounsaturated fats, fiber, folate, and potassium.",
+    "tips": [
+      "Mash avocado with banana for a sweeter mix.",
+      "Cut avocado browns quickly, so prepare it just before serving."
+    ],
+    "pairsWith": ["banana", "egg", "black-beans", "bread"],
+    "sources": ["cdc-solids", "aap-blw", "aap-choking"]
+  },
+  {
+    "id": "banana",
+    "name": "Banana",
+    "emoji": "🍌",
+    "category": "fruit",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "low",
+    "summary": "Bananas are soft, naturally sweet, and need no cooking. They are easy to mash anywhere, which makes them a handy first food.",
+    "serve": [
+      { "age": 6, "how": "Spoon: ripe banana mashed with a fork, thinned with breast milk or formula if needed. Finger food: a finger-length piece of ripe banana cut lengthwise into a spear. Roll it in infant cereal if it is too slippery to hold." },
+      { "age": 9, "how": "Spoon: a lumpy mash stirred into oatmeal or yogurt. Finger food: cut the banana lengthwise first, then into small pieces no larger than 1/2 inch." },
+      { "age": 12, "how": "Small pieces no larger than 1/2 inch (cut lengthwise first), mashed onto toast, or mashed into pancake batter in place of sugar." }
+    ],
+    "choking": "Cut banana lengthwise, never into round coins, which can block a small airway. Use ripe bananas; underripe ones are firmer and harder to mash.",
+    "allergyNotes": "Not a major food allergen. As with any new food, watch for rash, vomiting, or diarrhea, and call your pediatrician if they appear.",
+    "nutrition": "Bananas provide potassium, vitamin B6, and some fiber.",
+    "tips": [
+      "Bananas with brown spots are the softest and sweetest.",
+      "Use mashed banana to sweeten oatmeal or yogurt instead of sugar."
+    ],
+    "pairsWith": ["oats", "peanut-butter", "yogurt", "avocado"],
+    "sources": ["cdc-solids", "aap-blw", "aap-choking", "cdc-choking"]
+  },
+  {
+    "id": "blackberry",
+    "name": "Blackberry",
+    "emoji": "🫐",
+    "category": "fruit",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "moderate",
+    "summary": "Blackberries are juicy and sweet-tart. Like all berries, they must be squished or cut before you serve them to babies and young children.",
+    "serve": [
+      { "age": 6, "how": "Spoon: ripe blackberries mashed or blended; press through a sieve if you want a smoother, seedless puree. Finger food: ripe, soft berries squished flat between your fingers, or cut lengthwise into quarters." },
+      { "age": 9, "how": "Spoon: mashed into yogurt or oatmeal. Finger food: flattened berries or lengthwise quarters, good for practicing a pincer grasp." },
+      { "age": 12, "how": "Cut each berry lengthwise into quarters, or into small pieces no larger than 1/2 inch. Squish soft berries flat if you prefer." },
+      { "age": 24, "how": "Keep quartering or flattening every berry. Don't serve blackberries whole until at least age 4." }
+    ],
+    "choking": "Uncut berries are on the CDC's choking hazard list. Flatten each berry or cut it lengthwise into quarters, and keep doing so until at least age 4.",
+    "allergyNotes": "Not a major food allergen. As with any new food, watch for rash, vomiting, or diarrhea, and call your pediatrician if they appear.",
+    "nutrition": "Blackberries provide vitamin C, vitamin K, and fiber.",
+    "tips": [
+      "Thawed frozen blackberries are soft and easy to mash.",
+      "Their vitamin C helps the body absorb iron from plant foods like iron-fortified cereal."
+    ],
+    "pairsWith": ["yogurt", "oats", "ricotta", "infant-cereal"],
+    "sources": ["cdc-choking", "aap-choking", "cdc-solids", "cdc-iron"]
+  },
+  {
+    "id": "blueberry",
+    "name": "Blueberry",
+    "emoji": "🫐",
+    "category": "fruit",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "high",
+    "summary": "Blueberries are small, sweet, and easy to find fresh or frozen. Because they are round and firm, they must be flattened or cut for babies and young children.",
+    "serve": [
+      { "age": 6, "how": "Spoon: blueberries mashed or blended; cooking them briefly makes them burst and soften. Finger food: squish each berry flat between your thumb and finger until it splits, or cut it lengthwise into quarters." },
+      { "age": 9, "how": "Spoon: mashed or cooked blueberries stirred into oatmeal or yogurt. Finger food: flattened or quartered berries, good for practicing a pincer grasp." },
+      { "age": 12, "how": "Cut each berry lengthwise into quarters, or flatten it. Mix into yogurt, oatmeal, or pancakes." },
+      { "age": 24, "how": "Keep quartering or flattening blueberries. Don't serve them whole until at least age 4." }
+    ],
+    "choking": "Whole blueberries are the right size and shape to block a small child's airway. Flatten each one or cut it lengthwise into quarters until at least age 4.",
+    "allergyNotes": "Not a major food allergen. As with any new food, watch for rash, vomiting, or diarrhea, and call your pediatrician if they appear.",
+    "nutrition": "Blueberries provide vitamin C, vitamin K, and fiber.",
+    "tips": [
+      "Thawed frozen blueberries are softer and easier to squish.",
+      "Small wild blueberries still need to be flattened."
+    ],
+    "pairsWith": ["yogurt", "oats", "ricotta", "banana"],
+    "sources": ["cdc-choking", "aap-choking", "cdc-solids"]
+  },
+  {
+    "id": "cantaloupe",
+    "name": "Cantaloupe",
+    "emoji": "🍈",
+    "category": "fruit",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "moderate",
+    "summary": "Ripe cantaloupe is soft, sweet, and juicy. Its orange flesh is a good source of vitamins A and C.",
+    "serve": [
+      { "age": 6, "how": "Spoon: ripe cantaloupe mashed or blended smooth. Finger food: rind and seeds removed, cut into finger-shaped strips that squish easily between your thumb and finger. Choose very ripe melon." },
+      { "age": 9, "how": "Spoon: mashed into yogurt. Finger food: thin strips, or soft pieces no larger than 1/2 inch." },
+      { "age": 12, "how": "Small pieces no larger than 1/2 inch, or thin strips. Never serve melon balls." }
+    ],
+    "choking": "Melon balls are on the CDC's choking hazard list, so cut strips or small pieces instead. Firm, unripe melon is harder to chew; pick ripe fruit and remove all rind and seeds.",
+    "allergyNotes": "Not a major food allergen. As with any new food, watch for rash, vomiting, or diarrhea, and call your pediatrician if they appear.",
+    "nutrition": "Cantaloupe provides vitamin A (as beta-carotene), vitamin C, and potassium, plus plenty of water.",
+    "tips": [
+      "Scrub the rind under running water before cutting, so germs on the outside don't reach the flesh.",
+      "Its vitamin C helps the body absorb iron from plant foods like iron-fortified cereal."
+    ],
+    "pairsWith": ["yogurt", "cottage-cheese", "infant-cereal"],
+    "sources": ["cdc-choking", "aap-choking", "aap-blw", "cdc-iron"]
+  },
+  {
+    "id": "cherry",
+    "name": "Cherry",
+    "emoji": "🍒",
+    "category": "fruit",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "high",
+    "summary": "Sweet cherries are juicy and full of flavor. Every cherry needs its pit removed and must be cut before serving.",
+    "serve": [
+      { "age": 6, "how": "Spoon: pitted cherries mashed or blended; cook firm cherries briefly to soften them. Finger food: pitted ripe cherries cut lengthwise into quarters, and flattened if firm." },
+      { "age": 9, "how": "Spoon: chopped or mashed into yogurt or oatmeal. Finger food: pitted cherries cut into quarters or smaller pieces." },
+      { "age": 12, "how": "Pitted and cut lengthwise into quarters, or chopped into small pieces no larger than 1/2 inch." },
+      { "age": 24, "how": "Keep pitting and quartering every cherry. Don't serve them whole until at least age 4." }
+    ],
+    "choking": "Uncut cherries and their pits are choking hazards. Check every cherry for its pit and stem, and cut each one lengthwise into quarters until at least age 4.",
+    "allergyNotes": "Not a major food allergen. As with any new food, watch for rash, vomiting, or diarrhea, and call your pediatrician if they appear.",
+    "nutrition": "Cherries provide potassium, fiber, and some vitamin C.",
+    "tips": [
+      "A cherry pitter makes the job faster, but pitters sometimes miss, so check each cherry by hand.",
+      "Frozen pitted cherries are handy; thaw and cut them before serving."
+    ],
+    "pairsWith": ["yogurt", "oats", "ricotta"],
+    "sources": ["cdc-choking", "aap-choking", "cdc-solids"]
+  },
+  {
+    "id": "coconut",
+    "name": "Coconut",
+    "emoji": "🥥",
+    "category": "fruit",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "high",
+    "summary": "Coconut adds mild sweetness and richness to baby food. Babies do best with coconut milk used in cooking, or with finely grated coconut mixed into soft foods.",
+    "serve": [
+      { "age": 6, "how": "Spoon: stir a little unsweetened canned coconut milk into purees, oatmeal, or lentils, or mix finely grated unsweetened coconut into wet food. Finger food: roll soft fruit strips, like banana or mango, in very finely ground unsweetened coconut for grip." },
+      { "age": 9, "how": "Spoon: lentils, vegetables, or rice cooked in coconut milk, mashed or lumpy. Finger food: soft fruit pieces lightly coated in finely ground coconut." },
+      { "age": 12, "how": "Use coconut milk in family curries and sauces, and finely shredded unsweetened coconut in oatmeal or baked goods. Don't offer chunks of fresh or dried coconut meat." }
+    ],
+    "choking": "Fresh coconut meat is hard, and dried flakes are dry and chewy, so both can cause choking. Offer coconut finely grated or ground and mixed into moist food, or as coconut milk, and skip chunks of coconut meat for children under 4.",
+    "allergyNotes": "Coconut is not on the FDA's list of tree nuts, but some children still react to it. Offer a small amount the first time and watch for rash, vomiting, or diarrhea. If your child has a nut allergy, check with your pediatrician first.",
+    "nutrition": "Coconut is rich in fat and calories and provides some fiber and manganese.",
+    "tips": [
+      "Canned coconut milk is for cooking, not a drink.",
+      "Choose unsweetened coconut products; many shredded coconuts and coconut drinks contain added sugar."
+    ],
+    "pairsWith": ["lentils", "mango", "sweet-potato", "rice"],
+    "sources": ["fda-allergen-faq", "aap-allergens", "cdc-choking", "cdc-avoid"]
+  },
+  {
+    "id": "date",
+    "name": "Date",
+    "emoji": "🌴",
+    "category": "fruit",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "high",
+    "summary": "Dates are very sweet, sticky dried fruit. Softened and blended, they make a handy natural sweetener for baby food.",
+    "serve": [
+      { "age": 6, "how": "Spoon: soak pitted dates in hot water until soft, then blend into a smooth puree and stir a little into oatmeal or yogurt. Finger food: a thin layer of date puree spread on toast strips. Never offer whole dates or chunks." },
+      { "age": 9, "how": "Spoon: date puree, or soaked dates chopped very finely and mixed into oatmeal, yogurt, or mashed fruit. Finger food: toast strips with a thin layer of date puree." },
+      { "age": 12, "how": "Soak or simmer until soft, then mash or chop finely into wet food, or blend into smoothies and baked goods. Still no whole dates or chunks." },
+      { "age": 24, "how": "Keep dates softened and finely chopped or blended. Whole dates and large pieces are sticky and firm, and can lodge in a young child's throat." }
+    ],
+    "choking": "Uncooked dried fruit is on the CDC's choking hazard list, and dates are both sticky and firm. Remove the pit, then blend, soften, or finely chop dates into wet food; never serve them whole or in chunks.",
+    "allergyNotes": "Not a major food allergen. As with any new food, watch for rash, vomiting, or diarrhea, and call your pediatrician if they appear.",
+    "nutrition": "Dates provide fiber, potassium, and natural fruit sugar.",
+    "tips": [
+      "Check for pits even in dates sold as pitted.",
+      "A small amount of date puree can sweeten food in place of sugar."
+    ],
+    "pairsWith": ["oats", "yogurt", "tahini", "banana"],
+    "sources": ["cdc-choking", "aap-choking", "cdc-avoid"]
+  },
+  {
+    "id": "grape",
+    "name": "Grape",
+    "emoji": "🍇",
+    "category": "fruit",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "high",
+    "summary": "Grapes are juicy and sweet, but whole grapes are a well-known choking hazard for young children. Cut them correctly every time.",
+    "serve": [
+      { "age": 6, "how": "Spoon: seedless grapes, peeled if the skins are tough, quartered and mashed into yogurt or oatmeal. Finger food: large seedless grapes cut lengthwise into quarters, flattened if firm." },
+      { "age": 9, "how": "Finger food: seedless grapes cut lengthwise into quarters, or chopped smaller as your baby's pincer grasp develops. Spoon: chopped into yogurt." },
+      { "age": 12, "how": "Cut every grape lengthwise into quarters. Halving is not enough." },
+      { "age": 24, "how": "Keep quartering grapes lengthwise. The AAP advises keeping round, firm foods like grapes fully chopped until at least age 4." }
+    ],
+    "choking": "A whole grape can block a small airway completely. Cut every grape lengthwise into quarters until at least age 4, and choose seedless grapes.",
+    "allergyNotes": "Not a major food allergen. As with any new food, watch for rash, vomiting, or diarrhea, and call your pediatrician if they appear.",
+    "nutrition": "Grapes provide vitamin K, some vitamin C, and plenty of water.",
+    "tips": [
+      "Quarter a batch ahead of time and keep it in the fridge for quick snacks.",
+      "Offer cut-up grapes instead of grape juice. Juice isn't recommended before 12 months."
+    ],
+    "pairsWith": ["yogurt", "cottage-cheese", "chicken"],
+    "sources": ["cdc-choking", "aap-choking", "cdc-avoid"]
+  },
+  {
+    "id": "kiwi",
+    "name": "Kiwi",
+    "emoji": "🥝",
+    "category": "fruit",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "low",
+    "summary": "Kiwi is tangy-sweet, soft when ripe, and packed with vitamin C. Its tiny black seeds are fine to eat.",
+    "serve": [
+      { "age": 6, "how": "Spoon: peeled ripe kiwi mashed or blended. Finger food: peeled ripe kiwi cut lengthwise into wedges or spears, not round slices." },
+      { "age": 9, "how": "Spoon: mashed into yogurt or oatmeal. Finger food: soft, ripe kiwi in small pieces no larger than 1/2 inch." },
+      { "age": 12, "how": "Small pieces no larger than 1/2 inch, on their own or mixed into yogurt or oatmeal." }
+    ],
+    "choking": "Ripe kiwi is soft, but firm, unripe kiwi is harder to mash; wait until it gives slightly when pressed. Cut it lengthwise into wedges rather than round slices.",
+    "allergyNotes": "Kiwi isn't a major food allergen, but some children do react to it. Its acidity can also redden the skin around the mouth, which is usually irritation, not allergy. Call your pediatrician for rash, vomiting, or diarrhea, and 911 for trouble breathing or swelling of the lips or tongue.",
+    "nutrition": "Kiwi is very high in vitamin C and also provides vitamin K and fiber.",
+    "tips": [
+      "Its vitamin C helps the body absorb iron, so serve it with beans, lentils, or iron-fortified cereal.",
+      "Cut a ripe kiwi in half and scoop out the flesh with a spoon."
+    ],
+    "pairsWith": ["yogurt", "infant-cereal", "lentils", "banana"],
+    "sources": ["cdc-solids", "aap-blw", "aap-choking", "cdc-iron", "aap-anaphylaxis"]
+  },
+  {
+    "id": "mango",
+    "name": "Mango",
+    "emoji": "🥭",
+    "category": "fruit",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "low",
+    "summary": "Ripe mango is soft, sweet, and easy to mash. It's a tropical favorite with plenty of vitamin C.",
+    "serve": [
+      { "age": 6, "how": "Spoon: ripe mango pureed or mashed. Finger food: peeled ripe mango cut into long, finger-shaped strips. Roll them in infant cereal if they are too slippery to hold." },
+      { "age": 9, "how": "Spoon: a chunky mash in yogurt or oatmeal. Finger food: soft, ripe mango in small pieces no larger than 1/2 inch." },
+      { "age": 12, "how": "Small pieces no larger than 1/2 inch, mixed into yogurt, or blended into smoothies." }
+    ],
+    "choking": "Ripe mango is soft and low risk; firm, unripe mango is harder to mash with gums. Remove all the skin and the large pit.",
+    "allergyNotes": "Not a major food allergen. Mango skin and sap contain a substance related to the one in poison ivy, which can cause an itchy rash around the mouth in some people, so peel it fully. Watch for rash, vomiting, or diarrhea, and call your pediatrician if they appear.",
+    "nutrition": "Mango provides vitamin C, vitamin A (as beta-carotene), and folate.",
+    "tips": [
+      "Thawed frozen mango chunks are soft and easy to mash.",
+      "Its vitamin C helps the body absorb iron from plant foods such as beans and iron-fortified cereal."
+    ],
+    "pairsWith": ["yogurt", "black-beans", "chicken", "coconut"],
+    "sources": ["cdc-solids", "aap-blw", "aap-choking", "cdc-iron"]
+  },
+  {
+    "id": "orange",
+    "name": "Orange",
+    "emoji": "🍊",
+    "category": "fruit",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "moderate",
+    "summary": "Oranges are juicy, bright-tasting, and an excellent source of vitamin C. For young eaters, the seeds and tough membranes need to go.",
+    "serve": [
+      { "age": 6, "how": "Spoon: seedless orange flesh, membranes removed, mashed into yogurt or another fruit puree. Finger food: peel the orange, remove seeds, and cut away the tough membrane so only soft flesh is left; offer finger-sized pieces of it." },
+      { "age": 9, "how": "Spoon: mixed into yogurt or oatmeal. Finger food: membrane-free orange flesh in small pieces no larger than 1/2 inch." },
+      { "age": 12, "how": "Peeled segments, seeds removed, cut into small pieces no larger than 1/2 inch. Keep removing the membranes if your child struggles to chew them." }
+    ],
+    "choking": "Whole segments and their tough membranes are hard for babies to chew. Remove the seeds and membranes at first, and cut segments into small pieces.",
+    "allergyNotes": "Not a major food allergen. Citrus is acidic and can redden the skin around the mouth; that is usually irritation, not allergy. Watch for rash elsewhere, vomiting, or diarrhea, and call your pediatrician if they appear.",
+    "nutrition": "Oranges are an excellent source of vitamin C and also provide folate and fiber.",
+    "tips": [
+      "Serve orange with beans, lentils, or iron-fortified cereal; its vitamin C helps the body absorb plant iron.",
+      "Offer whole fruit instead of orange juice. Juice isn't recommended before 12 months."
+    ],
+    "pairsWith": ["black-beans", "lentils", "infant-cereal", "chicken"],
+    "sources": ["cdc-choking", "aap-choking", "cdc-iron", "cdc-avoid"]
+  },
+  {
+    "id": "papaya",
+    "name": "Papaya",
+    "emoji": "🍈",
+    "category": "fruit",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "low",
+    "summary": "Ripe papaya is very soft and mildly sweet, so it mashes easily. It's a good source of vitamin C.",
+    "serve": [
+      { "age": 6, "how": "Spoon: ripe papaya, peeled and seeded, mashed or blended. Finger food: peeled, seeded ripe papaya cut into finger-shaped strips that squish easily between your thumb and finger." },
+      { "age": 9, "how": "Spoon: a lumpy mash, plain or mixed into yogurt. Finger food: soft pieces no larger than 1/2 inch." },
+      { "age": 12, "how": "Small pieces no larger than 1/2 inch, on their own or with yogurt or oatmeal." }
+    ],
+    "choking": "Ripe papaya is soft and low risk. Scoop out all the seeds, remove the skin, and skip firm, unripe fruit.",
+    "allergyNotes": "Not a major food allergen. As with any new food, watch for rash, vomiting, or diarrhea, and call your pediatrician if they appear.",
+    "nutrition": "Papaya provides vitamin C, vitamin A (as beta-carotene), and folate.",
+    "tips": [
+      "Ripe papaya has mostly yellow or orange skin and gives slightly when pressed.",
+      "Its vitamin C helps the body absorb iron from plant foods like beans and iron-fortified cereal."
+    ],
+    "pairsWith": ["yogurt", "black-beans", "infant-cereal", "banana"],
+    "sources": ["cdc-solids", "aap-blw", "aap-choking", "cdc-iron"]
+  },
+  {
+    "id": "peach",
+    "name": "Peach",
+    "emoji": "🍑",
+    "category": "fruit",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "moderate",
+    "summary": "Ripe peaches are soft, juicy, and sweet. Fresh ones are easy to mash in season, and frozen or canned peaches work year-round.",
+    "serve": [
+      { "age": 6, "how": "Spoon: ripe peach, peeled and pitted, mashed or pureed; steam firm peaches first. Finger food: a very ripe, pitted peach cut into finger-shaped wedges, peeled if the skin is tough." },
+      { "age": 9, "how": "Spoon: a chunky mash in yogurt or oatmeal. Finger food: soft pieces no larger than 1/2 inch." },
+      { "age": 12, "how": "Small pieces no larger than 1/2 inch, skin on once your child chews well. Cut canned or thawed frozen peaches into small pieces too." }
+    ],
+    "choking": "Always remove the pit, and cook firm, unripe peaches until soft. Whole pieces of canned fruit are a choking hazard, so cut canned peach slices into small pieces.",
+    "allergyNotes": "Not a major food allergen. As with any new food, watch for rash, vomiting, or diarrhea, and call your pediatrician if they appear.",
+    "nutrition": "Peaches provide fiber and small amounts of vitamins A and C.",
+    "tips": [
+      "Choose canned peaches packed in water or their own juice, not syrup, to avoid added sugar.",
+      "Frozen peach slices soften quickly when steamed."
+    ],
+    "pairsWith": ["yogurt", "oats", "cottage-cheese", "pork"],
+    "sources": ["cdc-choking", "aap-choking", "aap-blw", "cdc-solids", "cdc-avoid"]
+  },
+  {
+    "id": "pear",
+    "name": "Pear",
+    "emoji": "🍐",
+    "category": "fruit",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "moderate",
+    "summary": "Pears are mild and sweet, and they turn very soft when ripe or cooked. Firm pears need cooking, just like apples.",
+    "serve": [
+      { "age": 6, "how": "Spoon: ripe or steamed pear, peeled and cored, pureed or mashed. Finger food: very ripe, peeled pear cut into finger-shaped wedges that squish easily; steam firm pears until soft first." },
+      { "age": 9, "how": "Spoon: a lumpy mash, or finely grated pear stirred into oatmeal. Finger food: soft-cooked or very ripe pear in small pieces no larger than 1/2 inch." },
+      { "age": 12, "how": "Small pieces of very ripe or cooked pear, no larger than 1/2 inch, or finely grated raw pear. Raw slices and chunks of firm pear are still a choking risk." },
+      { "age": 24, "how": "Keep serving firm pear cooked soft or finely grated. Skip raw chunks or slices of firm pear until at least age 4; very ripe, soft pear in small pieces is fine." }
+    ],
+    "choking": "Firm raw pear is as hard as raw apple, which is on the CDC's choking hazard list. Use very ripe, soft pears or cook them, remove the core and seeds, and cut small pieces.",
+    "allergyNotes": "Not a major food allergen. As with any new food, watch for rash, vomiting, or diarrhea, and call your pediatrician if they appear.",
+    "nutrition": "Pears provide fiber and some vitamin C.",
+    "tips": [
+      "Pears ripen on the counter; they're ready when the flesh near the stem gives to gentle pressure.",
+      "Canned pears packed in water or their own juice are soft; cut them into small pieces."
+    ],
+    "pairsWith": ["oats", "yogurt", "ricotta", "sweet-potato"],
+    "sources": ["cdc-choking", "aap-choking", "aap-blw", "cdc-solids"]
+  },
+  {
+    "id": "pineapple",
+    "name": "Pineapple",
+    "emoji": "🍍",
+    "category": "fruit",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "moderate",
+    "summary": "Pineapple is sweet, tangy, and juicy, but its flesh is fibrous. Remove the tough core and serve it blended, soft, or in small pieces.",
+    "serve": [
+      { "age": 6, "how": "Spoon: ripe pineapple blended until completely smooth, or stirred into yogurt. Finger food: finger-shaped strips of very ripe pineapple, core removed. If a strip doesn't squish easily between your thumb and finger, roast or simmer it until soft." },
+      { "age": 9, "how": "Spoon: finely chopped pineapple stirred into yogurt or oatmeal. Finger food: soft, ripe pieces no larger than 1/2 inch." },
+      { "age": 12, "how": "Small pieces no larger than 1/2 inch, fresh or canned in juice. Always remove the core." }
+    ],
+    "choking": "Pineapple is fibrous, and its core is tough and woody. Remove the core, choose ripe fruit, and cut small pieces; cut canned rings and chunks too, since whole pieces of canned fruit are a choking hazard.",
+    "allergyNotes": "Not a major food allergen. Pineapple is acidic and can redden the skin around the mouth; that is usually irritation, not allergy. Watch for rash elsewhere, vomiting, or diarrhea, and call your pediatrician if they appear.",
+    "nutrition": "Pineapple provides vitamin C and manganese.",
+    "tips": [
+      "Choose canned pineapple packed in juice, not syrup.",
+      "Its vitamin C helps the body absorb iron from plant foods like beans and iron-fortified cereal."
+    ],
+    "pairsWith": ["yogurt", "chicken", "pork", "black-beans"],
+    "sources": ["cdc-choking", "aap-choking", "aap-blw", "cdc-avoid", "cdc-iron"]
+  },
+  {
+    "id": "plum",
+    "name": "Plum",
+    "emoji": "🍑",
+    "category": "fruit",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "moderate",
+    "summary": "Ripe plums are juicy and sweet-tart. Peeled and pitted, they mash easily.",
+    "serve": [
+      { "age": 6, "how": "Spoon: ripe plum, peeled and pitted, mashed; or stewed until soft and blended. Finger food: a very ripe, pitted plum cut into finger-shaped wedges, peeled if the skin is tough." },
+      { "age": 9, "how": "Spoon: chunky stewed plum in oatmeal or yogurt. Finger food: soft pieces no larger than 1/2 inch." },
+      { "age": 12, "how": "Small pieces no larger than 1/2 inch, skin on once your child chews well." }
+    ],
+    "choking": "Always remove the pit, and cook firm, unripe plums until soft. The skin can be tough, so peel it for young babies.",
+    "allergyNotes": "Not a major food allergen. As with any new food, watch for rash, vomiting, or diarrhea, and call your pediatrician if they appear.",
+    "nutrition": "Plums provide vitamin C and fiber.",
+    "tips": [
+      "Stewed plums keep in the fridge for a few days and freeze well in small portions."
+    ],
+    "pairsWith": ["yogurt", "oats", "pork", "ricotta"],
+    "sources": ["cdc-choking", "aap-choking", "aap-blw", "cdc-solids"]
+  },
+  {
+    "id": "prune",
+    "name": "Prune",
+    "emoji": "🍑",
+    "category": "fruit",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "high",
+    "summary": "Prunes are dried plums with a deep, sweet flavor, well known for helping with constipation. For babies, they must be cooked soft and blended or finely chopped.",
+    "serve": [
+      { "age": 6, "how": "Spoon: simmer pitted prunes in water until very soft, then blend smooth; serve alone or stirred into oatmeal or yogurt. Finger food: a thin layer of prune puree spread on toast strips. No whole prunes or chunks." },
+      { "age": 9, "how": "Spoon: stewed prunes mashed to a thicker, lumpier texture and mixed into cereal or yogurt. Finger food: toast strips with a thin layer of prune puree." },
+      { "age": 12, "how": "Stew until soft, then mash or chop finely into oatmeal, yogurt, or baked goods. Don't serve dried prunes whole or in chunks." },
+      { "age": 24, "how": "Keep prunes stewed soft and finely chopped or blended. Whole dried prunes are sticky and firm, and remain a choking risk for young children." }
+    ],
+    "choking": "Uncooked dried fruit is on the CDC's choking hazard list. Make sure every prune is pitted, cook it soft, and blend or finely chop it into wet food.",
+    "allergyNotes": "Not a major food allergen. As with any new food, watch for rash, vomiting, or diarrhea, and call your pediatrician if they appear.",
+    "nutrition": "Prunes provide fiber, sorbitol (a natural sugar alcohol that draws water into the gut), potassium, and vitamin K.",
+    "tips": [
+      "Start with a small amount; too much can cause gas or loose stools.",
+      "Juice isn't recommended before 12 months, so ask your pediatrician what to do about constipation rather than reaching for prune juice."
+    ],
+    "pairsWith": ["oats", "yogurt", "pear", "infant-cereal"],
+    "sources": ["cdc-choking", "aap-choking", "cdc-avoid"]
+  },
+  {
+    "id": "raspberry",
+    "name": "Raspberry",
+    "emoji": "🍓",
+    "category": "fruit",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "moderate",
+    "summary": "Raspberries are soft, sweet-tart berries that squish easily. Flatten or cut them so they are safe for small mouths.",
+    "serve": [
+      { "age": 6, "how": "Spoon: raspberries mashed or blended; press through a sieve if you want to remove the seeds. Finger food: ripe raspberries squished flat between your fingers, or cut into quarters." },
+      { "age": 9, "how": "Spoon: mashed into yogurt or oatmeal. Finger food: flattened berries or small pieces, good for practicing a pincer grasp." },
+      { "age": 12, "how": "Flatten each raspberry or cut it into quarters. Stir into yogurt or oatmeal." },
+      { "age": 24, "how": "Keep flattening or cutting raspberries. Don't serve them whole until at least age 4." }
+    ],
+    "choking": "Uncut berries are on the CDC's choking hazard list. Raspberries are soft, but still flatten or quarter each one until at least age 4.",
+    "allergyNotes": "Not a major food allergen. As with any new food, watch for rash, vomiting, or diarrhea, and call your pediatrician if they appear.",
+    "nutrition": "Raspberries are high in fiber and provide vitamin C and manganese.",
+    "tips": [
+      "Thawed frozen raspberries turn into a soft mash that's easy to stir into oatmeal.",
+      "Their vitamin C helps the body absorb iron from iron-fortified cereal."
+    ],
+    "pairsWith": ["yogurt", "oats", "ricotta", "infant-cereal"],
+    "sources": ["cdc-choking", "aap-choking", "cdc-solids", "cdc-iron"]
+  },
+  {
+    "id": "strawberry",
+    "name": "Strawberry",
+    "emoji": "🍓",
+    "category": "fruit",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "moderate",
+    "summary": "Strawberries are sweet, juicy, and rich in vitamin C. Ripe berries mash easily, but they still need to be cut or squished.",
+    "serve": [
+      { "age": 6, "how": "Spoon: hulled ripe strawberries mashed or blended. Finger food: large, ripe strawberries, hulled and cut lengthwise into quarters, or mashed flat." },
+      { "age": 9, "how": "Spoon: mashed into yogurt or oatmeal. Finger food: quartered, then chopped into small pieces no larger than 1/2 inch." },
+      { "age": 12, "how": "Small pieces no larger than 1/2 inch, or lengthwise quarters of soft, ripe berries." },
+      { "age": 24, "how": "Keep cutting strawberries into small pieces. Don't serve them whole until at least age 4." }
+    ],
+    "choking": "Uncut berries are on the CDC's choking hazard list, and firm strawberries are harder to mash. Remove the stem and leafy top, choose ripe berries, and keep cutting them up until at least age 4.",
+    "allergyNotes": "Not a major food allergen. Strawberries are acidic and often redden the skin around the mouth; that is usually irritation, not allergy. Watch for rash elsewhere, vomiting, or diarrhea, and call your pediatrician if they appear.",
+    "nutrition": "Strawberries are an excellent source of vitamin C and also provide folate and fiber.",
+    "tips": [
+      "Serve strawberries with iron-rich plant foods; their vitamin C helps the body absorb iron.",
+      "Wash berries just before serving so they don't turn mushy."
+    ],
+    "pairsWith": ["yogurt", "oats", "infant-cereal", "spinach"],
+    "sources": ["cdc-choking", "aap-choking", "cdc-iron"]
+  },
+  {
+    "id": "watermelon",
+    "name": "Watermelon",
+    "emoji": "🍉",
+    "category": "fruit",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "moderate",
+    "summary": "Watermelon is juicy and refreshing, and ripe flesh is soft and easy to gum. The seeds and rind need to go.",
+    "serve": [
+      { "age": 6, "how": "Spoon: seedless watermelon mashed (it will be watery, so mix it into yogurt if you like). Finger food: rind and seeds removed, cut into finger-shaped strips." },
+      { "age": 9, "how": "Spoon: mashed into yogurt. Finger food: thin strips, or small pieces no larger than 1/2 inch, black seeds removed." },
+      { "age": 12, "how": "Small pieces no larger than 1/2 inch, or thin strips, with black seeds removed. Never serve melon balls." }
+    ],
+    "choking": "Melon balls are on the CDC's choking hazard list, so serve strips or small pieces instead. Remove the rind and the hard black seeds.",
+    "allergyNotes": "Not a major food allergen. As with any new food, watch for rash, vomiting, or diarrhea, and call your pediatrician if they appear.",
+    "nutrition": "Watermelon is mostly water and provides some vitamin C and vitamin A.",
+    "tips": [
+      "Scrub the rind under running water before cutting, so germs on the outside don't reach the flesh.",
+      "Even seedless watermelon can have a few hard black seeds; check for them."
+    ],
+    "pairsWith": ["yogurt", "cottage-cheese", "ricotta"],
+    "sources": ["cdc-choking", "aap-choking", "aap-blw"]
+  },
+  {
+    "id": "hummus",
+    "name": "Hummus",
+    "emoji": "🫘",
+    "category": "legume",
+    "minAgeMonths": 6,
+    "allergens": ["sesame"],
+    "ironRich": true,
+    "chokingRisk": "low",
+    "summary": "Hummus is a smooth spread of chickpeas and tahini (sesame paste). It's an easy way to offer plant protein and iron, and an early taste of sesame.",
+    "serve": [
+      { "age": 6, "how": "Spoon: smooth, low-salt hummus thinned with water, breast milk, or formula, or offered on a preloaded spoon. Finger food: a thin layer spread on toast strips, or as a dip for soft-cooked vegetable strips." },
+      { "age": 9, "how": "Spoon: thicker hummus, or stirred into mashed vegetables. Finger food: spread thinly on toast strips, or used as a dip for soft-cooked vegetables." },
+      { "age": 12, "how": "Spread on toast or sandwiches, used as a dip for soft-cooked vegetables, or stirred into pasta." }
+    ],
+    "choking": "Hummus should be blended smooth with no whole chickpeas left, since whole beans are a choking hazard. Spread it thinly or thin it out rather than offering thick lumps.",
+    "allergyNotes": "Hummus contains sesame (in tahini), a major food allergen. Introduce it around 6 months, once your baby has had a few first foods: start with a small amount, increase gradually, and keep offering it regularly. If your baby has severe eczema or has had an allergic reaction to a food, talk to your pediatrician first. Stop and call the pediatrician for rash, vomiting, or diarrhea; call 911 for trouble breathing or swelling of the lips or tongue.",
+    "nutrition": "Hummus provides plant protein, iron, fiber, and folate from chickpeas, plus healthy fats from tahini.",
+    "tips": [
+      "Make it at home without added salt, or choose a low-sodium brand; if you use canned chickpeas, pick no-salt-added or rinse them well.",
+      "Serve it with a vitamin C food, like soft roasted red pepper, to help your baby absorb the iron.",
+      "Check store labels and skip hummus topped with whole nuts or seeds."
+    ],
+    "pairsWith": ["bread", "bell-pepper", "carrot", "sweet-potato"],
+    "sources": ["aap-allergens", "aap-anaphylaxis", "cdc-choking", "cdc-avoid", "cdc-iron"]
+  },
+  {
+    "id": "honey",
+    "name": "Honey",
+    "emoji": "🍯",
+    "category": "other",
+    "minAgeMonths": 12,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "low",
+    "summary": "Honey is a natural sweetener made by bees. Before 12 months it can cause infant botulism, a rare but serious illness, so never give it to babies in any form.",
+    "serve": [
+      { "age": 12, "how": "Honey no longer carries the botulism risk after the first birthday. It still counts as an added sugar, and guidelines advise no added sugars before age 2, so there's no need to offer it yet. Sweeten oatmeal or yogurt with mashed fruit instead." },
+      { "age": 24, "how": "If you choose to use honey, a thin drizzle on oatmeal, yogurt, or a toast strip now and then is plenty. Keep it an occasional extra, not a daily habit." }
+    ],
+    "choking": "Honey itself isn't a typical choking food. The risk comes from honey-coated foods like honey-roasted nuts, honey candies, and granola bars, which are choking hazards for young children.",
+    "allergyNotes": "Not a major food allergen. For babies, the concern with honey is botulism, not allergy.",
+    "nutrition": "Honey is mostly sugar and adds calories, with only trace amounts of other nutrients.",
+    "tips": [
+      "Before 12 months, check labels: honey shows up in some cereals, yogurts, crackers, and baked goods.",
+      "Raw or pasteurized, on its own or baked into food, honey isn't safe before 12 months.",
+      "Never dip a pacifier in honey."
+    ],
+    "pairsWith": ["yogurt", "oats", "bread"],
+    "sources": ["cdc-avoid", "cdc-choking"]
+  }
+]

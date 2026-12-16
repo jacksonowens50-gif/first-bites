@@ -1,0 +1,1172 @@
+[
+  {
+    "id": "infant-cereal",
+    "name": "Infant cereal",
+    "emoji": "🥣",
+    "category": "grain",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": true,
+    "chokingRisk": "low",
+    "summary": "Iron-fortified infant cereal is a smooth, easy first food that helps meet your baby's rising iron needs. Rotate grains such as oat, barley, and multigrain instead of relying on just one.",
+    "serve": [
+      {
+        "age": 6,
+        "how": "Spoon: mix dry cereal with breast milk, formula, or water. Start thin and smooth, then make it thicker as your baby gets used to eating. Finger food: let your baby hold a spoon you have preloaded with thick cereal."
+      },
+      {
+        "age": 9,
+        "how": "Spoon: make it thicker and stir in mashed fruit or vegetables for more texture. Finger food: roll slippery soft foods, like banana or tofu strips, in dry cereal for better grip, or keep offering preloaded spoons."
+      },
+      {
+        "age": 12,
+        "how": "Spoon: stir it into yogurt, oatmeal, or fruit purees. Finger food: mix it into soft homemade pancakes, or use it to coat slippery foods. It stays a handy iron source as your toddler moves to family meals."
+      }
+    ],
+    "choking": "Mix cereal smooth, with no dry lumps, at first, and keep your baby seated upright while eating. Serve it from a spoon; do not put cereal in a bottle.",
+    "allergyNotes": "Single-grain oat and barley cereals contain none of the 9 major allergens, but multigrain cereals often include wheat, and some cereals add milk or soy. Check the label, and treat a cereal that contains wheat as a wheat introduction.",
+    "nutrition": "Iron is the main reason to choose it, and many brands also add other vitamins and minerals.",
+    "tips": [
+      "Rotate oat, barley, and multigrain cereals; FDA advises against making rice cereal your baby's only or first cereal.",
+      "Serve it with a vitamin C food, such as mashed strawberry, mango, or kiwi, to help your baby absorb the iron.",
+      "Choose plain cereal with no added sugar."
+    ],
+    "pairsWith": [
+      "pear",
+      "prune",
+      "banana",
+      "mango"
+    ],
+    "sources": [
+      "cdc-solids",
+      "cdc-iron",
+      "fda-arsenic",
+      "aap-allergens"
+    ]
+  },
+  {
+    "id": "oats",
+    "name": "Oats",
+    "emoji": "🌾",
+    "category": "grain",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "low",
+    "summary": "Cooked oats make a soft, filling porridge that is easy to adjust from smooth to chunky. They are a good way to add variety beyond rice.",
+    "serve": [
+      {
+        "age": 6,
+        "how": "Spoon: cook rolled or quick oats in water until very soft, then blend or mash until smooth, thinning with breast milk or formula if needed. Finger food: hand your baby a preloaded spoon of thick oatmeal, or let them scoop thick, cooled oatmeal with their hands."
+      },
+      {
+        "age": 9,
+        "how": "Spoon: serve thicker, lumpier oatmeal mixed with mashed fruit. Finger food: soft oat pancakes or baked oatmeal made without added sugar, cut into finger-size strips."
+      },
+      {
+        "age": 12,
+        "how": "Spoon: regular cooked oatmeal topped with soft chopped fruit, or with nut butter stirred in until thin. Finger food: small pieces of soft oat pancakes or muffins, or meatballs that use oats as a binder."
+      }
+    ],
+    "choking": "Always cook oats until soft rather than serving them dry. Stir nut butter in until it is thin, never in clumps, and skip granola and granola bars, which are choking hazards for young children.",
+    "allergyNotes": "Oats are not wheat and are not one of the 9 major allergens. They are often grown or processed alongside wheat, though, so cross-contact can happen. If your baby has a wheat allergy, ask your pediatrician whether oats labeled gluten-free are a better choice.",
+    "nutrition": "Oats provide fiber, plant protein, magnesium, zinc, and some iron.",
+    "tips": [
+      "Use plain oats, not flavored instant packets, which usually have added sugar.",
+      "Steel-cut oats need extra cooking time to get soft; blend them for young babies."
+    ],
+    "pairsWith": [
+      "banana",
+      "apple",
+      "blueberry",
+      "peanut-butter"
+    ],
+    "sources": [
+      "cdc-solids",
+      "cdc-choking",
+      "cdc-avoid"
+    ]
+  },
+  {
+    "id": "rice",
+    "name": "Rice",
+    "emoji": "🍚",
+    "category": "grain",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "moderate",
+    "summary": "Soft-cooked rice is a mild, familiar grain that fits into many family meals. Because rice can contain inorganic arsenic, offer it as one of several grains in a varied diet.",
+    "serve": [
+      {
+        "age": 6,
+        "how": "Spoon: blend or mash well-cooked rice with breast milk, formula, water, or a vegetable puree until smooth. Finger food: mash very soft rice, mix it with a sticky food like mashed sweet potato, and press it into finger-size logs."
+      },
+      {
+        "age": 9,
+        "how": "Spoon: serve thicker, lightly mashed rice mixed into stews, lentils, or purees. Finger food: soft rice mixed with a sticky mash and pressed into small patties or logs that hold together, so the grains don't scatter."
+      },
+      {
+        "age": 12,
+        "how": "Spoon: soft-cooked rice mixed with sauce, mashed beans, or chopped vegetables so the grains stick together. Finger food: small rice patties or rice mixed into soft, sticky dishes. Lightly mash it if your toddler struggles."
+      }
+    ],
+    "choking": "Loose, dry grains are hard for babies to control, and CDC lists whole cooked grain kernels as a choking hazard. Mash or blend rice for young babies, and keep it moist and clumped together as your child grows.",
+    "nutrition": "Rice supplies energy from carbohydrates; enriched white rice adds iron and B vitamins, and brown rice adds more fiber.",
+    "tips": [
+      "Cook rice like pasta: boil 1 part rice in 6 to 10 parts water, then drain. FDA says this cuts inorganic arsenic by about 40 to 60%, depending on the rice, though it also removes some nutrients.",
+      "Rinsing rice before cooking does little to lower arsenic.",
+      "Rotate rice with oats, barley, quinoa, and other grains, and don't make rice cereal your baby's first or only cereal."
+    ],
+    "pairsWith": [
+      "black-beans",
+      "lentils",
+      "chicken",
+      "broccoli"
+    ],
+    "sources": [
+      "fda-arsenic",
+      "cdc-solids",
+      "cdc-choking"
+    ]
+  },
+  {
+    "id": "quinoa",
+    "name": "Quinoa",
+    "emoji": "🌾",
+    "category": "grain",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "moderate",
+    "summary": "Quinoa cooks up quickly like a grain and has more protein than most grains. Its tiny, separate grains are easiest for babies when mashed or mixed into sticky foods.",
+    "serve": [
+      {
+        "age": 6,
+        "how": "Spoon: cook quinoa until very soft, then blend it with breast milk, formula, water, or a fruit or vegetable puree until smooth. Finger food: mix mashed quinoa with a sticky food like mashed sweet potato or avocado and press it into finger-size logs."
+      },
+      {
+        "age": 9,
+        "how": "Spoon: stir soft, lightly mashed quinoa into yogurt, purees, or mashed beans so the grains stay together. Finger food: soft quinoa patties bound with mashed vegetables or beans, cut into strips."
+      },
+      {
+        "age": 12,
+        "how": "Spoon: soft-cooked quinoa mixed into moist dishes, such as mashed beans, yogurt, or stews, rather than served as loose, dry grains. Finger food: small pieces of soft quinoa patties."
+      }
+    ],
+    "choking": "CDC lists whole cooked grain kernels as a choking hazard for young children. Cook quinoa soft and mash or blend it for young babies, then keep it mixed into moist, sticky foods so the grains don't scatter.",
+    "nutrition": "Quinoa provides complete plant protein, fiber, magnesium, and some iron.",
+    "tips": [
+      "Rinse quinoa before cooking to remove its bitter natural coating.",
+      "Cook it with a little extra water to make it softer and easier to mash."
+    ],
+    "pairsWith": [
+      "sweet-potato",
+      "black-beans",
+      "avocado",
+      "zucchini"
+    ],
+    "sources": [
+      "cdc-choking",
+      "cdc-solids"
+    ]
+  },
+  {
+    "id": "barley",
+    "name": "Barley",
+    "emoji": "🌾",
+    "category": "grain",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "moderate",
+    "summary": "Barley is a hearty, mild grain that turns soft and creamy when cooked long enough. Its chewy whole kernels need to be cooked soft and mashed or blended for babies.",
+    "serve": [
+      {
+        "age": 6,
+        "how": "Spoon: cook pearl barley in plenty of water until very soft, then blend it with breast milk, formula, water, or a vegetable puree until smooth. Barley infant cereal is another easy option. Finger food: preload a spoon with thick barley mash for your baby to hold."
+      },
+      {
+        "age": 9,
+        "how": "Spoon: serve thicker, finely mashed barley mixed into soups, stews, or vegetable purees. Finger food: mix mashed barley with mashed beans or vegetables and shape soft, finger-size patties."
+      },
+      {
+        "age": 12,
+        "how": "Spoon: very soft barley, mashed, then stirred into soups, stews, or risotto-style dishes. Finger food: small pieces of soft barley patties. Don't serve whole, firm kernels on their own."
+      }
+    ],
+    "choking": "CDC lists whole cooked grain kernels, including barley, as a choking hazard for young children. Cook barley until very soft, then mash, grind, or blend it.",
+    "allergyNotes": "Barley contains gluten but is not one of the 9 major allergens. If your baby has a wheat allergy, ask your pediatrician before offering barley, since some children with a wheat allergy also react to it.",
+    "nutrition": "Barley is high in fiber, including beta-glucan, and provides selenium, niacin, and manganese.",
+    "tips": [
+      "Pearl barley cooks softer and faster than hulled barley.",
+      "Cook a batch with extra water, then blend portions and freeze them for quick meals."
+    ],
+    "pairsWith": [
+      "mushroom",
+      "carrot",
+      "beef",
+      "butternut-squash"
+    ],
+    "sources": [
+      "cdc-choking",
+      "cdc-solids"
+    ]
+  },
+  {
+    "id": "millet",
+    "name": "Millet",
+    "emoji": "🌾",
+    "category": "grain",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "moderate",
+    "summary": "Millet is a small, mild, gluten-free grain that turns creamy when cooked with extra water. It is an easy way to add variety to your baby's grains.",
+    "serve": [
+      {
+        "age": 6,
+        "how": "Spoon: cook millet with extra water until it becomes a soft porridge, then blend it with breast milk, formula, or a fruit puree until smooth. Finger food: preload a spoon with thick millet porridge for your baby to hold."
+      },
+      {
+        "age": 9,
+        "how": "Spoon: serve thicker, mashed millet porridge with mashed fruit or vegetables. Finger food: soft millet patties bound with mashed sweet potato or beans, cut into strips."
+      },
+      {
+        "age": 12,
+        "how": "Spoon: soft, creamy millet as a porridge or mixed into moist dishes like stews or mashed vegetables, rather than as dry, loose grains. Finger food: small pieces of soft millet patties."
+      }
+    ],
+    "choking": "CDC lists whole cooked grain kernels as a choking hazard for young children. Cook millet until soft and creamy, mash or blend it for young babies, and keep it in moist, sticky dishes as your child grows.",
+    "nutrition": "Millet provides carbohydrates for energy, fiber, magnesium, and B vitamins.",
+    "tips": [
+      "Cook it with more water than you would for fluffy millet to get a soft, creamy porridge.",
+      "Toast dry millet in a pan for a few minutes before cooking for a nuttier flavor."
+    ],
+    "pairsWith": [
+      "pear",
+      "apple",
+      "pumpkin",
+      "yogurt"
+    ],
+    "sources": [
+      "cdc-choking",
+      "cdc-solids"
+    ]
+  },
+  {
+    "id": "bread",
+    "name": "Bread",
+    "emoji": "🍞",
+    "category": "grain",
+    "minAgeMonths": 6,
+    "allergens": [
+      "wheat"
+    ],
+    "ironRich": false,
+    "chokingRisk": "moderate",
+    "summary": "Lightly toasted bread strips are an easy finger food and a simple way to introduce wheat. They also make a handy base for thin spreads like mashed avocado or thinned nut butter.",
+    "serve": [
+      {
+        "age": 6,
+        "how": "Finger food: lightly toast plain bread with no seeds or whole kernels, and cut it into finger-size strips. Spread thinly with mashed avocado, hummus, or thinned nut butter if you like. Bread works best as a finger food at this age."
+      },
+      {
+        "age": 9,
+        "how": "Finger food: lightly toasted strips, or small pieces no larger than 1/2 inch, with thin spreads. Let your baby practice biting off small pieces while you watch closely."
+      },
+      {
+        "age": 12,
+        "how": "Finger food: lightly toasted strips or small pieces with thin spreads, or simple sandwiches cut into small squares or strips."
+      }
+    ],
+    "choking": "Soft, fresh bread can turn into a gummy ball in the mouth, so toast it lightly until just firm. Skip breads with seeds, nut pieces, or whole grain kernels, and avoid very hard, crunchy toast or crusts.",
+    "allergyNotes": "Bread contains wheat, one of the 9 major allergens. Around 6 months, once your baby has had a few first foods, offer a small amount and watch for rash, vomiting, or diarrhea; stop and call your pediatrician if they appear, and call 911 for trouble breathing or swelling of the lips or tongue. Once tolerated, keep offering wheat regularly. If your baby has severe eczema or has had an allergic reaction to a food, talk to your pediatrician first. Many breads also contain milk, egg, soy, or sesame, so check the label.",
+    "nutrition": "Whole-wheat bread adds fiber, and enriched bread adds iron and B vitamins.",
+    "tips": [
+      "Compare labels and pick a lower-sodium bread.",
+      "Keep spreads thin: thick layers of nut butter are a choking hazard."
+    ],
+    "pairsWith": [
+      "avocado",
+      "egg",
+      "peanut-butter",
+      "hummus"
+    ],
+    "sources": [
+      "cdc-choking",
+      "aap-blw",
+      "aap-allergens",
+      "aap-anaphylaxis",
+      "cdc-avoid"
+    ]
+  },
+  {
+    "id": "pasta",
+    "name": "Pasta",
+    "emoji": "🍝",
+    "category": "grain",
+    "minAgeMonths": 6,
+    "allergens": [
+      "wheat"
+    ],
+    "ironRich": false,
+    "chokingRisk": "low",
+    "summary": "Soft-cooked pasta is a familiar, easy-to-grab food that carries sauces and vegetables well. It is also an easy way to keep wheat in your baby's diet.",
+    "serve": [
+      {
+        "age": 6,
+        "how": "Spoon: cook tiny pasta like pastina or orzo until very soft and stir it into a smooth puree, or blend soft pasta with sauce. Finger food: large, easy-to-grab shapes such as rotini or penne, cooked past al dente until they squish easily between your fingers."
+      },
+      {
+        "age": 9,
+        "how": "Spoon: mix soft small shapes into mashed vegetables, ricotta, or meat sauce. Finger food: soft pasta cut into small pieces for pincer practice, or larger shapes coated in a thin sauce."
+      },
+      {
+        "age": 12,
+        "how": "Spoon: soft pasta with sauce and finely chopped vegetables or ground meat. Finger food: most shapes cooked soft; cut long noodles like spaghetti into short lengths."
+      }
+    ],
+    "choking": "Cook pasta past al dente until very soft. Cut long noodles into short pieces, and keep any meat or vegetables in the sauce ground, shredded, or finely chopped.",
+    "allergyNotes": "Pasta is made from wheat, one of the 9 major allergens. If wheat is new for your baby, offer a small amount first and watch for rash, vomiting, or diarrhea; stop and call your pediatrician if they appear, and call 911 for trouble breathing or swelling of the lips or tongue. Once tolerated, keep offering wheat regularly. If your baby has severe eczema or has had an allergic reaction to a food, talk to your pediatrician first. Fresh pasta and egg noodles also contain egg.",
+    "nutrition": "Enriched pasta adds iron and B vitamins, and whole-wheat pasta adds extra fiber.",
+    "tips": [
+      "Choose a low-sodium jarred sauce, or make a simple sauce with no added salt.",
+      "Skip salting the cooking water when the pasta is just for your baby."
+    ],
+    "pairsWith": [
+      "tomato",
+      "zucchini",
+      "ricotta",
+      "beef"
+    ],
+    "sources": [
+      "cdc-choking",
+      "aap-allergens",
+      "aap-anaphylaxis",
+      "cdc-avoid"
+    ]
+  },
+  {
+    "id": "couscous",
+    "name": "Couscous",
+    "emoji": "🌾",
+    "category": "grain",
+    "minAgeMonths": 6,
+    "allergens": [
+      "wheat"
+    ],
+    "ironRich": false,
+    "chokingRisk": "low",
+    "summary": "Couscous is tiny pasta made from wheat that cooks in minutes into soft, fluffy grains. Mixed with something sticky, it is an easy way to practice new textures.",
+    "serve": [
+      {
+        "age": 6,
+        "how": "Spoon: cook couscous soft and stir it into a smooth vegetable puree, mashed avocado, or yogurt. Finger food: mix couscous with a sticky mash, such as mashed chickpeas or sweet potato, and press it into soft, finger-size logs."
+      },
+      {
+        "age": 9,
+        "how": "Spoon: serve couscous mixed into thick stews, lentils, or yogurt so the grains cling together. Finger food: soft couscous patties bound with mashed vegetables, cut into strips."
+      },
+      {
+        "age": 12,
+        "how": "Spoon: fluffy couscous with saucy dishes, finely chopped vegetables, or shredded meat. Finger food: small pieces of soft couscous patties. Pearl (Israeli) couscous works too if cooked until soft."
+      }
+    ],
+    "choking": "Loose, dry couscous can scatter in the mouth and cause gagging or coughing. Moisten it well and mix it with something sticky, especially for young babies.",
+    "allergyNotes": "Couscous is made from wheat, one of the 9 major allergens. If wheat is new for your baby, offer a small amount first and watch for rash, vomiting, or diarrhea; stop and call your pediatrician if they appear, and call 911 for trouble breathing or swelling of the lips or tongue. Once tolerated, keep offering wheat regularly. If your baby has severe eczema or has had an allergic reaction to a food, talk to your pediatrician first.",
+    "nutrition": "Couscous provides carbohydrates for energy, some protein, and selenium, and whole-wheat couscous adds fiber.",
+    "tips": [
+      "Cook it in plain water or low-sodium broth, with no added salt.",
+      "Fluff it with a little olive oil or butter to keep the grains soft."
+    ],
+    "pairsWith": [
+      "chickpeas",
+      "zucchini",
+      "lamb",
+      "carrot"
+    ],
+    "sources": [
+      "cdc-solids",
+      "aap-allergens",
+      "aap-anaphylaxis",
+      "cdc-avoid"
+    ]
+  },
+  {
+    "id": "corn-tortilla",
+    "name": "Corn tortilla",
+    "emoji": "🫓",
+    "category": "grain",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "moderate",
+    "summary": "Soft, warm corn tortillas are a simple, gluten-free flatbread that babies can hold and gum. Cut into strips, they are also good for scooping mashed beans or avocado.",
+    "serve": [
+      {
+        "age": 6,
+        "how": "Finger food: warm a corn tortilla until soft and bendable, and cut it into finger-size strips. Spread thinly with mashed beans or avocado if you like. Tortillas work best as a finger food at this age."
+      },
+      {
+        "age": 9,
+        "how": "Finger food: soft strips or small pieces of warm tortilla, plain or with a thin spread of mashed beans. Soft quesadilla strips with a thin layer of melted cheese also work."
+      },
+      {
+        "age": 12,
+        "how": "Finger food: soft tortillas filled with mashed beans, scrambled egg, or shredded meat, cut into small strips or pieces. Spoon: tear soft tortilla into small pieces and stir them into soups or beans."
+      }
+    ],
+    "choking": "Serve tortillas soft and warm, not crispy; tortilla chips and hard taco shells are choking hazards for young children. A tortilla that dries out turns tough, so warm it just before serving.",
+    "allergyNotes": "Corn is not one of the 9 major allergens. Some tortillas sold as corn also contain wheat flour, so check the ingredients if you are avoiding wheat.",
+    "nutrition": "Corn tortillas made from masa (corn treated with lime) provide fiber and some calcium.",
+    "tips": [
+      "Choose tortillas with a short ingredient list and lower sodium.",
+      "Warm tortillas in a dry pan, or wrapped in a damp towel in the microwave, to keep them soft."
+    ],
+    "pairsWith": [
+      "black-beans",
+      "avocado",
+      "egg",
+      "cheddar-cheese"
+    ],
+    "sources": [
+      "cdc-choking",
+      "aap-blw",
+      "cdc-avoid"
+    ]
+  },
+  {
+    "id": "polenta",
+    "name": "Polenta",
+    "emoji": "🌽",
+    "category": "grain",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "low",
+    "summary": "Polenta is cornmeal cooked into a smooth porridge that can be served soft, or chilled until firm and cut into sticks. It is a naturally gluten-free way to offer corn without whole kernels.",
+    "serve": [
+      {
+        "age": 6,
+        "how": "Spoon: cook polenta soft and creamy in water, then stir in breast milk or formula if you like. Finger food: spread cooked polenta in a pan, let it firm up, and cut it into finger-size sticks; warm them gently so they stay soft."
+      },
+      {
+        "age": 9,
+        "how": "Spoon: serve thicker polenta topped with mashed vegetables or a smooth tomato sauce. Finger food: firm polenta sticks or small soft cubes, warmed without a hard, crunchy crust."
+      },
+      {
+        "age": 12,
+        "how": "Spoon: creamy polenta with sauces, ricotta, finely chopped vegetables, or ground meat. Finger food: soft polenta sticks or small pieces."
+      }
+    ],
+    "choking": "Polenta is ground, so it avoids whole corn kernels, which CDC lists as a choking hazard. Keep firm sticks soft enough to squish between your fingers, and avoid crisp, hard edges.",
+    "nutrition": "Polenta provides carbohydrates for energy, and whole-grain cornmeal adds fiber.",
+    "tips": [
+      "Cook it without added salt, and go easy on salty cheeses like Parmesan.",
+      "Check the sodium on ready-made polenta tubes, which are often salted."
+    ],
+    "pairsWith": [
+      "tomato",
+      "ricotta",
+      "spinach",
+      "egg"
+    ],
+    "sources": [
+      "cdc-choking",
+      "cdc-solids",
+      "cdc-avoid"
+    ]
+  },
+  {
+    "id": "beef",
+    "name": "Beef",
+    "emoji": "🥩",
+    "category": "meat",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": true,
+    "chokingRisk": "high",
+    "summary": "Beef is one of the best sources of easily absorbed iron and zinc, which babies need more of from about 6 months. Served ground, shredded, or very tender, it is a great early food.",
+    "serve": [
+      {
+        "age": 6,
+        "how": "Spoon: blend well-cooked beef with water, low-sodium broth, or a vegetable puree until smooth, or mix finely ground cooked beef into mashed vegetables. Finger food: soft, finger-shaped logs of cooked ground beef, or finger-size strips of slow-cooked beef so tender they fall apart."
+      },
+      {
+        "age": 9,
+        "how": "Spoon: cooked ground beef mixed into a thick sauce or mashed potatoes. Finger food: small pieces of tender, shredded beef or soft crumbles of ground beef for pincer practice."
+      },
+      {
+        "age": 12,
+        "how": "Spoon: ground beef in sauces over soft pasta or rice. Finger food: soft meatballs or patties cut into small pieces, or slow-cooked beef shredded or finely chopped. Keep pieces no larger than 1/2 inch."
+      }
+    ],
+    "choking": "Tough or large chunks of meat are a choking hazard. Serve beef ground, shredded, or slow-cooked until very tender and finely chopped, and trim off all fat and gristle. Skip hot dogs, sausages, and meat sticks.",
+    "nutrition": "Beef provides well-absorbed heme iron, zinc, protein, and vitamin B12.",
+    "tips": [
+      "Cook beef thoroughly; use a food thermometer and cook ground beef to 160°F.",
+      "Choose fresh beef over processed meats like lunch meat, which are high in salt.",
+      "Slow-cooked cuts like chuck roast shred easily and stay moist."
+    ],
+    "pairsWith": [
+      "sweet-potato",
+      "broccoli",
+      "potato",
+      "bell-pepper"
+    ],
+    "sources": [
+      "cdc-choking",
+      "aap-choking",
+      "cdc-avoid",
+      "cdc-iron",
+      "ods-iron",
+      "usda-temps"
+    ]
+  },
+  {
+    "id": "chicken",
+    "name": "Chicken",
+    "emoji": "🍗",
+    "category": "meat",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": true,
+    "chokingRisk": "high",
+    "summary": "Chicken is a mild, versatile protein that most babies accept easily. Dark meat from the thigh stays moister and has more iron and zinc than breast meat.",
+    "serve": [
+      {
+        "age": 6,
+        "how": "Spoon: blend cooked chicken thigh with water, low-sodium broth, or a vegetable puree until smooth. Finger food: finger-size strips of moist, tender thigh meat that pull apart easily, or soft logs of cooked ground chicken."
+      },
+      {
+        "age": 9,
+        "how": "Spoon: finely shredded or ground chicken mixed into thick purees, rice, or sauces. Finger food: small, moist pieces of shredded chicken for pincer practice."
+      },
+      {
+        "age": 12,
+        "how": "Spoon: shredded chicken in soups, rice, or pasta. Finger food: shredded or finely chopped chicken in pieces no larger than 1/2 inch. Keep it moist; dry chicken is harder to chew."
+      }
+    ],
+    "choking": "Remove all skin, fat, and bones, including the small bones in drumsticks and wings. Avoid dry, stringy, or large chunks; moist, shredded meat is easier to manage. Skip chicken hot dogs and sausages.",
+    "nutrition": "Chicken provides protein, B vitamins, zinc, and heme iron, with more iron and zinc in dark meat than in white meat.",
+    "tips": [
+      "Cook chicken thoroughly, to 165°F on a food thermometer.",
+      "Choose fresh chicken over deli meat, which is high in salt.",
+      "Poaching or slow cooking thighs keeps the meat moist and easy to shred."
+    ],
+    "pairsWith": [
+      "sweet-potato",
+      "rice",
+      "carrot",
+      "peas"
+    ],
+    "sources": [
+      "cdc-choking",
+      "aap-choking",
+      "cdc-avoid",
+      "cdc-iron",
+      "ods-iron",
+      "usda-temps"
+    ]
+  },
+  {
+    "id": "turkey",
+    "name": "Turkey",
+    "emoji": "🦃",
+    "category": "meat",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": true,
+    "chokingRisk": "high",
+    "summary": "Turkey is a mild, lean protein that works well ground or shredded. Dark meat from the thigh and leg is moister and has more iron than breast meat.",
+    "serve": [
+      {
+        "age": 6,
+        "how": "Spoon: blend cooked dark-meat turkey with water, low-sodium broth, or a vegetable puree until smooth. Finger food: soft, finger-shaped logs of cooked ground turkey, or strips of moist thigh meat that pull apart easily."
+      },
+      {
+        "age": 9,
+        "how": "Spoon: cooked ground turkey mixed into thick sauces, mashed vegetables, or grains. Finger food: small, moist pieces of shredded turkey or soft crumbles of ground turkey."
+      },
+      {
+        "age": 12,
+        "how": "Spoon: ground turkey in sauces over soft pasta or rice. Finger food: soft meatballs or patties cut into small pieces, or shredded turkey in pieces no larger than 1/2 inch."
+      }
+    ],
+    "choking": "Remove all skin, fat, and bones, and avoid dry or large chunks. Skip turkey hot dogs, sausages, and deli turkey, which are processed and salty.",
+    "nutrition": "Turkey provides protein, zinc, B vitamins, and heme iron, with more iron in dark meat than in white meat.",
+    "tips": [
+      "Cook turkey thoroughly, to 165°F on a food thermometer.",
+      "Ground turkey dries out quickly; mix in a little mashed vegetable or sauce to keep it moist."
+    ],
+    "pairsWith": [
+      "sweet-potato",
+      "zucchini",
+      "pasta",
+      "apple"
+    ],
+    "sources": [
+      "cdc-choking",
+      "aap-choking",
+      "cdc-avoid",
+      "cdc-iron",
+      "ods-iron",
+      "usda-temps"
+    ]
+  },
+  {
+    "id": "pork",
+    "name": "Pork",
+    "emoji": "🐖",
+    "category": "meat",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": true,
+    "chokingRisk": "high",
+    "summary": "Slow-cooked pork is mild and tender, and it shreds easily for little hands. Choose fresh pork rather than ham, bacon, or sausage, which are processed and high in salt.",
+    "serve": [
+      {
+        "age": 6,
+        "how": "Spoon: blend well-cooked pork with water, low-sodium broth, or apple or vegetable puree until smooth. Finger food: finger-size strips of slow-cooked pork shoulder so tender they fall apart, or soft logs of cooked ground pork."
+      },
+      {
+        "age": 9,
+        "how": "Spoon: finely shredded or ground pork mixed into thick purees, rice, or sauces. Finger food: small, moist pieces of shredded pork for pincer practice."
+      },
+      {
+        "age": 12,
+        "how": "Spoon: ground or shredded pork in sauces over soft rice or noodles. Finger food: tender pork, shredded or finely chopped into pieces no larger than 1/2 inch. Skip sugary or salty barbecue sauces."
+      }
+    ],
+    "choking": "Trim all fat, remove bones, and avoid tough chops or large chunks. Hot dogs, sausages, and meat sticks are choking hazards, and ham, bacon, and lunch meat are high in salt.",
+    "nutrition": "Pork provides protein, thiamin, zinc, and heme iron, though less iron than beef or lamb.",
+    "tips": [
+      "Cook ground pork to 160°F on a food thermometer.",
+      "Slow cooking a shoulder roast until it shreds gives the softest texture."
+    ],
+    "pairsWith": [
+      "apple",
+      "sweet-potato",
+      "cabbage",
+      "pear"
+    ],
+    "sources": [
+      "cdc-choking",
+      "aap-choking",
+      "cdc-avoid",
+      "cdc-iron",
+      "ods-iron",
+      "usda-temps"
+    ]
+  },
+  {
+    "id": "lamb",
+    "name": "Lamb",
+    "emoji": "🐑",
+    "category": "meat",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": true,
+    "chokingRisk": "high",
+    "summary": "Lamb is a rich, flavorful red meat that is high in iron and zinc. Ground or slow-cooked until tender, it is easy for babies to eat.",
+    "serve": [
+      {
+        "age": 6,
+        "how": "Spoon: blend well-cooked lamb with water, low-sodium broth, or a vegetable puree until smooth. Finger food: soft, finger-shaped logs of cooked ground lamb, or finger-size strips of slow-cooked lamb so tender they fall apart."
+      },
+      {
+        "age": 9,
+        "how": "Spoon: cooked ground lamb mixed into thick sauces, lentils, or mashed vegetables. Finger food: small, tender pieces of shredded lamb or soft crumbles of ground lamb."
+      },
+      {
+        "age": 12,
+        "how": "Spoon: ground lamb in sauces or stews over couscous or rice. Finger food: soft meatballs or patties cut into small pieces, or slow-cooked lamb shredded into pieces no larger than 1/2 inch."
+      }
+    ],
+    "choking": "Trim off all fat and remove all bones, including small rib and chop bones. Avoid tough or large chunks; serve lamb ground, shredded, or very tender and finely chopped.",
+    "nutrition": "Lamb provides well-absorbed heme iron, zinc, protein, and vitamin B12.",
+    "tips": [
+      "Cook ground lamb to 160°F on a food thermometer.",
+      "Lamb can be fatty; trim it well and skim the fat from stews.",
+      "Season with herbs and spices like mint or cumin instead of salt."
+    ],
+    "pairsWith": [
+      "couscous",
+      "yogurt",
+      "peas",
+      "carrot"
+    ],
+    "sources": [
+      "cdc-choking",
+      "aap-choking",
+      "cdc-avoid",
+      "cdc-iron",
+      "ods-iron",
+      "usda-temps"
+    ]
+  },
+  {
+    "id": "chicken-liver",
+    "name": "Chicken liver",
+    "emoji": "🐔",
+    "category": "meat",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": true,
+    "chokingRisk": "moderate",
+    "summary": "Chicken liver blends up soft and smooth and is one of the richest sources of iron. It is also very high in vitamin A, so serve small amounts, not daily, and ask your pediatrician how often.",
+    "serve": [
+      {
+        "age": 6,
+        "how": "Spoon: blend thoroughly cooked chicken liver with breast milk, formula, water, or a fruit or vegetable puree until smooth. Finger food: spread a thin layer of smooth, homemade liver pâté on a lightly toasted bread strip."
+      },
+      {
+        "age": 9,
+        "how": "Spoon: mix a little blended or finely chopped cooked liver into ground meat, lentils, or thick sauces. Finger food: small, soft pieces of well-cooked liver, or toast strips thinly spread with pâté."
+      },
+      {
+        "age": 12,
+        "how": "Keep portions small. Spoon: blend or finely chop cooked liver into pasta sauce or ground meat dishes. Finger food: small pieces of meatballs made with a little liver, or a thin layer of homemade pâté on toast."
+      }
+    ],
+    "choking": "Blend or mash liver smooth for young babies, and spread pâté thinly rather than serving it in thick lumps. Trim off any tough connective tissue before cooking.",
+    "nutrition": "Chicken liver is packed with iron, vitamin B12, folate, and very high amounts of vitamin A.",
+    "tips": [
+      "Serve small amounts, not daily, and ask your pediatrician how often to offer liver.",
+      "Cook liver thoroughly, to 165°F on a food thermometer.",
+      "Make your own pâté without added salt rather than buying it."
+    ],
+    "pairsWith": [
+      "bread",
+      "apple",
+      "beef",
+      "onion"
+    ],
+    "sources": [
+      "cdc-choking",
+      "cdc-avoid",
+      "cdc-iron",
+      "ods-iron",
+      "usda-temps"
+    ]
+  },
+  {
+    "id": "egg",
+    "name": "Egg",
+    "emoji": "🥚",
+    "category": "egg-soy",
+    "minAgeMonths": 6,
+    "allergens": [
+      "egg"
+    ],
+    "ironRich": false,
+    "chokingRisk": "low",
+    "summary": "Eggs are soft, quick to cook, and an easy way to introduce a common allergen. Always serve them fully cooked, with no runny yolk or white.",
+    "serve": [
+      {
+        "age": 6,
+        "how": "Spoon: mash a hard-cooked egg with breast milk, formula, or water until smooth, or offer soft scrambled egg cooked until no wet parts remain. Finger food: a hard-cooked egg cut lengthwise into quarters, or strips of thin, fully cooked omelet."
+      },
+      {
+        "age": 9,
+        "how": "Spoon: chopped hard-cooked egg mixed into mashed avocado or vegetables. Finger food: small, soft pieces of scrambled egg or omelet, or chopped hard-cooked egg for pincer practice."
+      },
+      {
+        "age": 12,
+        "how": "Spoon: soft scrambled egg or chopped egg mixed into rice or vegetables. Finger food: small pieces of fully cooked omelet, chopped hard-cooked egg, or savory egg muffins."
+      }
+    ],
+    "choking": "Hard-cooked yolk can be dry and pasty, so mash it with a little liquid or serve it with something moist. Cut hard-cooked eggs lengthwise into wedges or chop them; don't serve them whole.",
+    "allergyNotes": "Egg is one of the 9 major allergens, and there is no benefit to waiting. Around 6 months, once your baby has had a few first foods, offer a small amount of well-cooked egg and watch for rash, vomiting, or diarrhea; stop and call your pediatrician if they appear, and call 911 for trouble breathing or swelling of the lips or tongue. Once tolerated, keep offering it regularly in age-appropriate portions; AAP gives about 1/3 of a well-cooked egg as an example. If your baby has severe eczema or has had an allergic reaction to a food, talk to your pediatrician first.",
+    "nutrition": "Eggs provide protein, choline, vitamin B12, and some vitamin D in the yolk.",
+    "tips": [
+      "Cook eggs until both the yolk and white are firm; skip runny yolks, soft-boiled eggs, and raw batter or dough.",
+      "Scramble eggs without added salt; stirring in a little mashed vegetable keeps them moist."
+    ],
+    "pairsWith": [
+      "avocado",
+      "spinach",
+      "bread",
+      "cheddar-cheese"
+    ],
+    "sources": [
+      "aap-allergens",
+      "aap-anaphylaxis",
+      "cdc-avoid",
+      "aap-blw"
+    ]
+  },
+  {
+    "id": "tofu",
+    "name": "Tofu",
+    "emoji": "🫘",
+    "category": "egg-soy",
+    "minAgeMonths": 6,
+    "allergens": [
+      "soy"
+    ],
+    "ironRich": true,
+    "chokingRisk": "low",
+    "summary": "Tofu is soft, mild, and easy to mash or cut into strips, which makes it a simple first plant protein. It is also an easy way to introduce soy.",
+    "serve": [
+      {
+        "age": 6,
+        "how": "Spoon: blend silken or soft tofu into fruit or vegetable purees, or mash it with a fork. Finger food: firm tofu cut into finger-size strips; baking or pan-warming them briefly makes them easier to hold."
+      },
+      {
+        "age": 9,
+        "how": "Spoon: mashed or crumbled tofu mixed into vegetables, grains, or lentils. Finger food: small, soft cubes no larger than 1/2 inch, or soft crumbles."
+      },
+      {
+        "age": 12,
+        "how": "Spoon: tofu stirred into soups, pasta, or soft stir-fries. Finger food: small tofu cubes or a soft tofu scramble."
+      }
+    ],
+    "choking": "Soft tofu is low risk, but slippery strips can be hard to grip; rolling them in infant cereal or ground oats helps. Avoid hard, crispy fried tofu for young babies.",
+    "allergyNotes": "Soy is one of the 9 major allergens. Around 6 months, once your baby has had a few first foods, offer a small amount and watch for rash, vomiting, or diarrhea; stop and call your pediatrician if they appear, and call 911 for trouble breathing or swelling of the lips or tongue. Once tolerated, keep offering soy regularly. If your baby has severe eczema or has had an allergic reaction to a food, talk to your pediatrician first.",
+    "nutrition": "Tofu provides plant protein and iron, and tofu made with calcium sulfate is also a good source of calcium.",
+    "tips": [
+      "Serve tofu with a vitamin C food, such as bell pepper, broccoli, or mango, to help your baby absorb its iron.",
+      "Choose plain tofu over seasoned or marinated kinds, which can be salty."
+    ],
+    "pairsWith": [
+      "broccoli",
+      "rice",
+      "mango",
+      "bell-pepper"
+    ],
+    "sources": [
+      "aap-allergens",
+      "aap-anaphylaxis",
+      "cdc-iron",
+      "aap-blw"
+    ]
+  },
+  {
+    "id": "edamame",
+    "name": "Edamame",
+    "emoji": "🫛",
+    "category": "egg-soy",
+    "minAgeMonths": 6,
+    "allergens": [
+      "soy"
+    ],
+    "ironRich": false,
+    "chokingRisk": "high",
+    "summary": "Edamame are young green soybeans with a mild, slightly sweet taste. Shelled, cooked soft, and mashed or flattened, they are an easy way to offer soy and plant protein.",
+    "serve": [
+      {
+        "age": 6,
+        "how": "Spoon: blend cooked, shelled edamame with water, breast milk, or formula into a smooth puree, or mash it with avocado. Finger food: spread the mash thinly on a toast strip. Never offer whole beans or pods."
+      },
+      {
+        "age": 9,
+        "how": "Spoon: a thicker, lumpier edamame mash. Finger food: cooked, shelled beans, each one pressed flat between your fingers, for pincer practice."
+      },
+      {
+        "age": 12,
+        "how": "Spoon: mashed or chopped edamame stirred into rice, pasta, or grain dishes. Finger food: keep pressing each bean flat or chopping it. Never serve the pods."
+      },
+      {
+        "age": 24,
+        "how": "Keep flattening or chopping edamame. AAP advises keeping round, firm foods cut up until at least age 4, and CDC lists whole beans as a choking hazard for young children."
+      }
+    ],
+    "choking": "Whole beans are a choking hazard for young children, and edamame pods are too tough to chew. Use shelled beans only, cooked until soft, and mash, blend, or flatten each one.",
+    "allergyNotes": "Edamame is soy, one of the 9 major allergens. Around 6 months, once your baby has had a few first foods, offer a small amount and watch for rash, vomiting, or diarrhea; stop and call your pediatrician if they appear, and call 911 for trouble breathing or swelling of the lips or tongue. Once tolerated, keep offering soy regularly. If your baby has severe eczema or has had an allergic reaction to a food, talk to your pediatrician first.",
+    "nutrition": "Edamame provides plant protein, fiber, folate, and some iron.",
+    "tips": [
+      "Frozen shelled edamame is quick: boil or steam it until very soft.",
+      "Serve it with a vitamin C food, such as bell pepper or strawberries, to help absorb its iron."
+    ],
+    "pairsWith": [
+      "avocado",
+      "rice",
+      "pasta",
+      "carrot"
+    ],
+    "sources": [
+      "cdc-choking",
+      "aap-choking",
+      "aap-allergens",
+      "aap-anaphylaxis"
+    ]
+  },
+  {
+    "id": "black-beans",
+    "name": "Black beans",
+    "emoji": "🫘",
+    "category": "legume",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": true,
+    "chokingRisk": "high",
+    "summary": "Black beans are soft, mild, and easy to mash, and they add plant protein and iron to meals. Always mash or flatten them for babies; never serve them whole.",
+    "serve": [
+      {
+        "age": 6,
+        "how": "Spoon: mash or blend cooked black beans with water, breast milk, or formula until smooth. Finger food: spread the mash thinly on a toast strip or a soft tortilla strip."
+      },
+      {
+        "age": 9,
+        "how": "Spoon: a thicker, lumpier bean mash mixed with rice or vegetables. Finger food: soft cooked beans, each one pressed flat between your fingers, for pincer practice."
+      },
+      {
+        "age": 12,
+        "how": "Spoon: mashed beans mixed into rice, or in mild, low-salt soups and chili. Finger food: flattened beans, or soft burritos with mashed beans cut into small pieces."
+      },
+      {
+        "age": 24,
+        "how": "Keep mashing or flattening black beans; CDC lists whole beans as a choking hazard for young children."
+      }
+    ],
+    "choking": "Whole beans are a choking hazard for young children. Cook beans until very soft, then mash, blend, or flatten each one.",
+    "nutrition": "Black beans provide plant protein, fiber, folate, and iron.",
+    "tips": [
+      "Choose low-sodium or no-salt-added canned beans, and rinse them before using.",
+      "If you cook dried beans, soak them, then boil them until completely soft; raw or undercooked beans can make people sick.",
+      "Serve them with a vitamin C food, such as tomato, bell pepper, or mango, to help absorb the iron."
+    ],
+    "pairsWith": [
+      "sweet-potato",
+      "avocado",
+      "corn-tortilla",
+      "bell-pepper"
+    ],
+    "sources": [
+      "cdc-choking",
+      "cdc-avoid",
+      "cdc-iron"
+    ]
+  },
+  {
+    "id": "chickpeas",
+    "name": "Chickpeas",
+    "emoji": "🫘",
+    "category": "legume",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": true,
+    "chokingRisk": "high",
+    "summary": "Chickpeas have a nutty taste and turn creamy when mashed, and they are the base of hummus. They are firm and round, so always mash or flatten them for babies.",
+    "serve": [
+      {
+        "age": 6,
+        "how": "Spoon: blend cooked chickpeas with water, breast milk, formula, or a little olive oil into a smooth, hummus-like puree. Finger food: spread the puree thinly on a toast strip or a soft-cooked vegetable stick."
+      },
+      {
+        "age": 9,
+        "how": "Spoon: a thicker, lumpier chickpea mash. Finger food: very soft chickpeas, each one pressed flat between your fingers, for pincer practice."
+      },
+      {
+        "age": 12,
+        "how": "Spoon: mashed chickpeas stirred into stews, grain dishes, or pasta. Finger food: flattened chickpeas, or hummus spread on toast strips."
+      },
+      {
+        "age": 24,
+        "how": "Keep flattening or mashing chickpeas. AAP advises keeping round, firm foods cut up until at least age 4, and CDC lists whole beans as a choking hazard for young children."
+      }
+    ],
+    "choking": "Whole chickpeas are firm, round, and a choking hazard. Cook them very soft, then blend, mash, or flatten each one. Slipping off the skins makes a smoother mash.",
+    "allergyNotes": "Chickpeas are not one of the 9 major allergens, though some children do react to them. Most hummus contains tahini, which is made from sesame, a major allergen.",
+    "nutrition": "Chickpeas provide plant protein, fiber, folate, and iron.",
+    "tips": [
+      "Choose low-sodium or no-salt-added canned chickpeas, and rinse them before using.",
+      "Serve them with a vitamin C food, such as tomato or bell pepper, to help absorb the iron."
+    ],
+    "pairsWith": [
+      "tahini",
+      "couscous",
+      "cauliflower",
+      "tomato"
+    ],
+    "sources": [
+      "cdc-choking",
+      "aap-choking",
+      "cdc-avoid",
+      "cdc-iron"
+    ]
+  },
+  {
+    "id": "lentils",
+    "name": "Lentils",
+    "emoji": "🫘",
+    "category": "legume",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": true,
+    "chokingRisk": "low",
+    "summary": "Lentils cook quickly into a soft, thick mash with no soaking needed. Red lentils break down especially well, which makes them an easy first legume.",
+    "serve": [
+      {
+        "age": 6,
+        "how": "Spoon: cook red or other lentils until very soft, then blend or mash them into a smooth puree. Finger food: preload a spoon with thick lentil mash, or spread it on a toast strip."
+      },
+      {
+        "age": 9,
+        "how": "Spoon: thicker, lumpier lentils mixed with rice or vegetables. Finger food: soft lentil patties cut into strips, or well-cooked lentils mixed into sticky foods for pincer practice."
+      },
+      {
+        "age": 12,
+        "how": "Spoon: soft, well-cooked lentils in soups, stews, dal, or pasta sauce. Finger food: soft lentil patties cut into small pieces."
+      }
+    ],
+    "choking": "Well-cooked lentils are small and soft, so the risk is low. Cook them until they squish easily, and mash them for young babies.",
+    "nutrition": "Lentils are one of the best plant sources of iron and folate, and they add protein and fiber.",
+    "tips": [
+      "Rinse dry lentils and pick out any small stones before cooking.",
+      "Serve them with a vitamin C food, such as tomato, to help absorb the iron.",
+      "Cook them in plain water or low-sodium broth, with no added salt."
+    ],
+    "pairsWith": [
+      "tomato",
+      "carrot",
+      "rice",
+      "spinach"
+    ],
+    "sources": [
+      "cdc-solids",
+      "cdc-iron",
+      "ods-iron",
+      "cdc-avoid"
+    ]
+  },
+  {
+    "id": "kidney-beans",
+    "name": "Kidney beans",
+    "emoji": "🫘",
+    "category": "legume",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": true,
+    "chokingRisk": "high",
+    "summary": "Kidney beans are large and hearty, with a soft inside once fully cooked. Their size and firm skins mean they always need to be mashed or flattened for babies.",
+    "serve": [
+      {
+        "age": 6,
+        "how": "Spoon: blend cooked kidney beans with water, breast milk, or formula until smooth; slipping off the skins helps. Finger food: spread the mash thinly on a toast strip or a soft tortilla strip."
+      },
+      {
+        "age": 9,
+        "how": "Spoon: a thicker, lumpier bean mash with rice or vegetables. Finger food: very soft beans, each one pressed flat or finely chopped, for pincer practice."
+      },
+      {
+        "age": 12,
+        "how": "Spoon: mashed beans in soft rice dishes, soups, or mild, low-salt chili. Finger food: beans pressed flat or finely chopped."
+      },
+      {
+        "age": 24,
+        "how": "Keep flattening, mashing, or chopping kidney beans; CDC lists whole beans as a choking hazard for young children."
+      }
+    ],
+    "choking": "Whole beans are a choking hazard for young children, and kidney beans are large with tough skins. Cook them very soft, then blend, mash, flatten, or finely chop each one.",
+    "nutrition": "Kidney beans provide plant protein, fiber, folate, and iron.",
+    "tips": [
+      "Canned kidney beans are already cooked; choose low-sodium or no-salt-added, and rinse them.",
+      "Raw or undercooked kidney beans contain a natural toxin. If you cook dried ones, FDA advises soaking them at least 5 hours, then boiling them in fresh water for at least 30 minutes.",
+      "Serve them with a vitamin C food, such as tomato or bell pepper, to help absorb the iron."
+    ],
+    "pairsWith": [
+      "rice",
+      "tomato",
+      "bell-pepper",
+      "beef"
+    ],
+    "sources": [
+      "cdc-choking",
+      "cdc-avoid",
+      "cdc-iron"
+    ]
+  },
+  {
+    "id": "white-beans",
+    "name": "White beans",
+    "emoji": "🫘",
+    "category": "legume",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": true,
+    "chokingRisk": "high",
+    "summary": "White beans, such as cannellini, navy, and great northern, are creamy and mild once cooked. They mash into a smooth spread that goes with many foods.",
+    "serve": [
+      {
+        "age": 6,
+        "how": "Spoon: blend or mash cooked white beans with water, breast milk, formula, or a little olive oil until smooth. Finger food: spread the mash thinly on a toast strip."
+      },
+      {
+        "age": 9,
+        "how": "Spoon: a thicker, lumpier mash mixed with vegetables or pasta. Finger food: soft beans, each one pressed flat between your fingers, for pincer practice."
+      },
+      {
+        "age": 12,
+        "how": "Spoon: mashed beans stirred into soups, pasta, or soft vegetable dishes. Finger food: flattened beans, or bean spread on toast strips."
+      },
+      {
+        "age": 24,
+        "how": "Keep mashing or flattening white beans; CDC lists whole beans as a choking hazard for young children."
+      }
+    ],
+    "choking": "Whole beans are a choking hazard for young children. Cook white beans until very soft, then mash, blend, or flatten each one.",
+    "nutrition": "White beans provide plant protein, fiber, iron, folate, and some calcium.",
+    "tips": [
+      "Choose low-sodium or no-salt-added canned beans, and rinse them before using.",
+      "If you cook dried beans, soak them, then boil them until completely soft; raw or undercooked beans can make people sick.",
+      "Serve them with a vitamin C food, such as tomato or broccoli, to help absorb the iron."
+    ],
+    "pairsWith": [
+      "kale",
+      "tomato",
+      "bread",
+      "zucchini"
+    ],
+    "sources": [
+      "cdc-choking",
+      "cdc-avoid",
+      "cdc-iron"
+    ]
+  },
+  {
+    "id": "split-peas",
+    "name": "Split peas",
+    "emoji": "🫛",
+    "category": "legume",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "low",
+    "summary": "Split peas are dried peas that cook down into a thick, smooth puree with no soaking needed. Their mild, earthy flavor works well in soups and mashes.",
+    "serve": [
+      {
+        "age": 6,
+        "how": "Spoon: simmer split peas until they fall apart, then blend them with water, breast milk, or formula into a smooth puree. Finger food: preload a spoon with thick puree, or spread it thinly on a toast strip."
+      },
+      {
+        "age": 9,
+        "how": "Spoon: a thicker, lumpier split pea mash or soup with soft vegetables. Finger food: soft toast strips or soft-cooked vegetable sticks dipped in thick split pea puree."
+      },
+      {
+        "age": 12,
+        "how": "Spoon: thick split pea soup made with low-sodium broth and soft, finely chopped vegetables. Finger food: toast strips for dipping into the soup."
+      }
+    ],
+    "choking": "Split peas cook down very soft, so the risk is low. Simmer them until they break apart, and leave out any ham or bacon pieces often added to split pea soup.",
+    "nutrition": "Split peas provide plant protein, fiber, folate, and some iron.",
+    "tips": [
+      "Classic split pea soup is often made with ham, which is processed and salty; make your baby's portion without it.",
+      "Rinse dried split peas and pick out any small stones before cooking.",
+      "Serve them with a vitamin C food, such as tomato or bell pepper, to help absorb the iron."
+    ],
+    "pairsWith": [
+      "carrot",
+      "potato",
+      "bread",
+      "celery"
+    ],
+    "sources": [
+      "cdc-solids",
+      "cdc-avoid",
+      "cdc-iron"
+    ]
+  }
+]

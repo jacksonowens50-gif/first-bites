@@ -1,0 +1,103 @@
+import type { Source, SourceId } from './types'
+
+// Every source here was read (or, where noted, confirmed through search) on 2026-12-16.
+export const SOURCES: Record<SourceId, Source> = {
+  'cdc-choking': {
+    id: 'cdc-choking',
+    org: 'CDC',
+    title: 'Choking Hazards',
+    url: 'https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html',
+    updated: 'Mar 11, 2026',
+  },
+  'cdc-avoid': {
+    id: 'cdc-avoid',
+    org: 'CDC',
+    title: 'Foods and Drinks to Avoid or Limit',
+    url: 'https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html',
+    updated: 'Apr 14, 2026',
+  },
+  'cdc-solids': {
+    id: 'cdc-solids',
+    org: 'CDC',
+    title: 'When, What, and How to Introduce Solid Foods',
+    url: 'https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html',
+    updated: 'Apr 14, 2026',
+  },
+  'cdc-iron': {
+    id: 'cdc-iron',
+    org: 'CDC',
+    title: 'Iron (Infant and Toddler Nutrition)',
+    url: 'https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/iron.html',
+    updated: 'n/a',
+  },
+  'aap-allergens': {
+    id: 'aap-allergens',
+    org: 'AAP (HealthyChildren.org)',
+    title: 'When to Introduce Egg, Peanut Butter and Other Common Food Allergens',
+    url: 'https://www.healthychildren.org/English/healthy-living/nutrition/Pages/When-to-Introduce-Egg-Peanut-Butter-and-Other-Common-Food-Allergens-to-Your-Baby-Food-Allergy-Prevention-Tips.aspx',
+    updated: 'Jun 12, 2025',
+  },
+  'aap-choking': {
+    id: 'aap-choking',
+    org: 'AAP (HealthyChildren.org)',
+    title: 'Choking Prevention for Babies and Children',
+    url: 'https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Choking-Prevention.aspx',
+    updated: 'Feb 27, 2026',
+  },
+  'aap-blw': {
+    id: 'aap-blw',
+    org: 'AAP (HealthyChildren.org)',
+    title: 'Baby-Led Weaning: Is It Safe?',
+    url: 'https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Baby-Led-Weaning-Is-It-Safe.aspx',
+    updated: 'Dec 3, 2024',
+  },
+  'aap-anaphylaxis': {
+    id: 'aap-anaphylaxis',
+    org: 'AAP (HealthyChildren.org)',
+    title: 'Anaphylaxis',
+    url: 'https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Anaphylaxis.aspx',
+    updated: 'Oct 8, 2026',
+  },
+  'aap-milk': {
+    id: 'aap-milk',
+    org: 'AAP (HealthyChildren.org)',
+    title: 'Your Toddler Only Wants Milk? How to Ease Milk Dependency',
+    url: 'https://www.healthychildren.org/English/ages-stages/toddler/nutrition/Pages/your-toddler-only-wants-milk-how-to-ease-milk-dependency-and-encourage-a-healthy-diet.aspx',
+    updated: 'Sep 29, 2025',
+  },
+  'fda-fish': {
+    id: 'fda-fish',
+    org: 'FDA / EPA',
+    title: 'Advice about Eating Fish',
+    url: 'https://www.fda.gov/food/consumers/advice-about-eating-fish',
+    updated: 'Revised Oct 2021',
+  },
+  'fda-arsenic': {
+    id: 'fda-arsenic',
+    org: 'FDA',
+    title: 'What You Can Do to Limit Exposure to Arsenic',
+    url: 'https://www.fda.gov/food/environmental-contaminants-food/what-you-can-do-limit-exposure-arsenic',
+    updated: 'Apr 27, 2022',
+  },
+  'fda-allergen-faq': {
+    id: 'fda-allergen-faq',
+    org: 'FDA',
+    title: 'Frequently Asked Questions: Food Allergen Labeling Guidance',
+    url: 'https://www.fda.gov/food/food-allergensgluten-free-guidance-documents-regulatory-information/frequently-asked-questions-food-allergen-labeling-guidance-industry',
+    updated: '2025',
+  },
+  'ods-iron': {
+    id: 'ods-iron',
+    org: 'NIH Office of Dietary Supplements',
+    title: 'Iron: Fact Sheet for Consumers',
+    url: 'https://ods.od.nih.gov/factsheets/Iron-Consumer/',
+    updated: 'n/a (confirmed via search)',
+  },
+  'usda-temps': {
+    id: 'usda-temps',
+    org: 'USDA FSIS',
+    title: 'Safe Minimum Internal Temperature Chart',
+    url: 'https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart',
+    updated: 'n/a (confirmed via search)',
+  },
+}

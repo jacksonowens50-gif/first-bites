@@ -1,0 +1,610 @@
+[
+  {
+    "id": "asparagus",
+    "name": "Asparagus",
+    "emoji": "🌱",
+    "category": "vegetable",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "moderate",
+    "summary": "Asparagus has a mild, grassy flavor, and its spear shape is easy for small hands to hold. Cooked until very tender, it's a simple way to add a green vegetable early on.",
+    "serve": [
+      { "age": 6, "how": "Spoon: steam or roast spears until very soft, then blend smooth and strain out any strings. Finger food: a whole thick spear with the woody end removed, cooked until it squishes easily between your thumb and finger." },
+      { "age": 9, "how": "Spoon: mash soft-cooked asparagus to a lumpy texture, or mix it into mashed potato. Finger food: slice soft-cooked spears lengthwise, then cut them into pieces no bigger than 1/2 inch." },
+      { "age": 12, "how": "Spoon: chopped, soft-cooked asparagus stirred into pasta, rice, or scrambled egg. Finger food: small, tender pieces, sliced lengthwise first. Keep skipping raw or crisp-cooked spears." }
+    ],
+    "choking": "Raw or crisp-cooked asparagus is fibrous and hard to chew, so always cook it until very soft. Snap off the woody ends and peel thick stalks if the outside is stringy.",
+    "nutrition": "Asparagus provides folate, vitamin K, vitamin A, and fiber.",
+    "tips": [
+      "Thicker spears are easier for young babies to grip than thin ones.",
+      "Asparagus can give urine a strong smell for a while. That's harmless."
+    ],
+    "pairsWith": ["egg", "potato", "salmon"],
+    "sources": ["cdc-solids", "cdc-choking", "aap-choking", "aap-blw"]
+  },
+  {
+    "id": "beet",
+    "name": "Beet",
+    "emoji": "🥗",
+    "category": "vegetable",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "moderate",
+    "summary": "Beets are sweet and earthy, with a bright color many babies enjoy. They're very hard when raw, so cook them until soft.",
+    "serve": [
+      { "age": 6, "how": "Spoon: roast or steam peeled beets until very soft, then blend smooth or mash. Finger food: thick wedges or finger-sized strips of cooked beet, soft enough to squish between your thumb and finger." },
+      { "age": 9, "how": "Spoon: mash cooked beet to a lumpy texture, or swirl it into plain yogurt or mashed potato. Finger food: small, soft-cooked pieces no bigger than 1/2 inch." },
+      { "age": 12, "how": "Spoon: mashed beet stirred into yogurt or grains, or finely grated raw beet mixed into other foods. Finger food: small, soft-cooked pieces with meals. Never raw chunks." }
+    ],
+    "choking": "Raw beet is very hard, so serve it cooked until it mashes easily with a fork, or finely grated. Cut wedges or strips rather than round slices.",
+    "nutrition": "Beets provide folate, potassium, manganese, and fiber.",
+    "tips": [
+      "Beets can turn poop and pee pink or red for a day or two. That's harmless, but call your pediatrician if you're not sure beets are the cause.",
+      "Choose fresh, frozen, or no-salt-added canned beets. Skip pickled beets, which are salty and often sweetened."
+    ],
+    "pairsWith": ["yogurt", "apple", "lentils"],
+    "sources": ["cdc-solids", "cdc-choking", "cdc-avoid", "aap-choking", "aap-blw"]
+  },
+  {
+    "id": "bell-pepper",
+    "name": "Bell pepper",
+    "emoji": "🫑",
+    "category": "vegetable",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "moderate",
+    "summary": "Bell peppers are mild and slightly sweet, especially the red, orange, and yellow ones. Roasted until soft and peeled, they're a colorful food packed with vitamin C.",
+    "serve": [
+      { "age": 6, "how": "Spoon: roast peppers until soft, peel off the skin, remove the seeds, and blend smooth. Finger food: wide strips of roasted, peeled pepper, cooked until they squish easily between your fingers." },
+      { "age": 9, "how": "Spoon: finely chopped roasted pepper mixed into beans, lentils, or eggs. Finger food: small, soft pieces of roasted, peeled pepper no bigger than 1/2 inch." },
+      { "age": 12, "how": "Spoon: chopped cooked pepper in sauces, beans, or eggs. Finger food: soft-cooked, peeled pepper pieces in pasta or quesadillas. Raw pepper only finely grated into other foods, not as strips or chunks." }
+    ],
+    "choking": "Raw bell pepper is crunchy and its skin is tough, so serve it cooked soft with the skin removed. Skip raw pepper strips and chunks for children under 4.",
+    "nutrition": "Bell peppers, especially red ones, are rich in vitamin C and also provide vitamin A and vitamin B6.",
+    "tips": [
+      "Serve peppers with beans, lentils, or iron-fortified cereal: their vitamin C helps your baby absorb plant iron."
+    ],
+    "pairsWith": ["black-beans", "egg", "chicken"],
+    "sources": ["cdc-solids", "cdc-choking", "cdc-iron", "aap-choking", "aap-blw"]
+  },
+  {
+    "id": "broccoli",
+    "name": "Broccoli",
+    "emoji": "🥦",
+    "category": "vegetable",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "moderate",
+    "summary": "Broccoli florets come with a built-in handle, which makes them a classic early finger food. Steaming until very soft keeps the flavor mild.",
+    "serve": [
+      { "age": 6, "how": "Spoon: steam broccoli until very soft, then blend smooth or mash it into potato. Finger food: a large floret with a long stem to hold, steamed until it squishes easily between your thumb and finger." },
+      { "age": 9, "how": "Spoon: mash soft-cooked broccoli to a lumpy texture. Finger food: small pieces of soft-cooked floret no bigger than 1/2 inch." },
+      { "age": 12, "how": "Spoon: chopped, soft-cooked broccoli mixed into pasta, rice, or eggs. Finger food: soft-cooked florets cut into small pieces. Keep serving it cooked; skip raw florets." }
+    ],
+    "choking": "Raw or crisp broccoli is hard to chew, so cook it until a fork slides easily through the stem. Don't offer raw florets to children under 4.",
+    "nutrition": "Broccoli provides vitamin C, vitamin K, folate, and fiber.",
+    "tips": [
+      "Serve broccoli with beans, lentils, or tofu: its vitamin C helps your baby absorb plant iron.",
+      "Roasting gives broccoli a sweeter taste than steaming. Just make sure it's still very soft."
+    ],
+    "pairsWith": ["tofu", "chicken", "cheddar-cheese", "pasta"],
+    "sources": ["cdc-solids", "cdc-choking", "cdc-iron", "aap-choking", "aap-blw"]
+  },
+  {
+    "id": "brussels-sprouts",
+    "name": "Brussels sprouts",
+    "emoji": "🥬",
+    "category": "vegetable",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "high",
+    "summary": "Brussels sprouts are tiny cabbages that taste nutty and mild once roasted. Because they're round and firm, they always need to be cooked soft and cut up.",
+    "serve": [
+      { "age": 6, "how": "Spoon: steam or roast until very soft, then blend smooth or mash into potato. Finger food: very soft-cooked sprouts cut into quarters from top to bottom." },
+      { "age": 9, "how": "Spoon: mash soft-cooked sprouts to a lumpy texture. Finger food: finely chopped soft sprouts, or quarters cut into pieces no bigger than 1/2 inch." },
+      { "age": 12, "how": "Spoon: chopped, soft-cooked sprouts mixed into grains or mashed potato. Finger food: soft-cooked sprouts, chopped or thinly shredded. Keep cutting them up; never serve them whole." }
+    ],
+    "choking": "Whole sprouts are round and firm, a shape that can block a small airway. Cook them until very soft and quarter them; AAP advises keeping round, firm foods fully chopped until at least age 4.",
+    "nutrition": "Brussels sprouts provide vitamin C, vitamin K, folate, and fiber.",
+    "tips": [
+      "Roasting with a little oil brings out sweetness and tames the bitter taste."
+    ],
+    "pairsWith": ["chicken", "sweet-potato", "apple", "quinoa"],
+    "sources": ["cdc-solids", "aap-choking", "aap-blw"]
+  },
+  {
+    "id": "butternut-squash",
+    "name": "Butternut squash",
+    "emoji": "🎃",
+    "category": "vegetable",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "low",
+    "summary": "Butternut squash is sweet, smooth, and mashes easily, so it's a gentle first food. It works well as a puree or as soft finger food.",
+    "serve": [
+      { "age": 6, "how": "Spoon: roast or steam peeled squash until very soft, then mash or blend smooth. Finger food: finger-sized strips or wedges of roasted squash that squish easily between your thumb and finger." },
+      { "age": 9, "how": "Spoon: a thicker, lumpier mash, or squash stirred into oatmeal or lentils. Finger food: small, soft cubes no bigger than 1/2 inch." },
+      { "age": 12, "how": "Spoon: mashed squash stirred into pasta or grain bowls. Finger food: soft-cooked cubes with meals, or toast strips spread with mashed squash." }
+    ],
+    "choking": "Raw squash is very hard, so always cook it until it mashes easily with a fork. Scoop out and throw away the seeds; whole seeds are a choking hazard.",
+    "nutrition": "Butternut squash is rich in vitamin A (as beta-carotene) and also provides vitamin C, potassium, and fiber.",
+    "tips": [
+      "Roast a whole batch and freeze the mash in small portions."
+    ],
+    "pairsWith": ["oats", "lentils", "chicken", "pasta"],
+    "sources": ["cdc-solids", "cdc-choking", "aap-choking", "aap-blw"]
+  },
+  {
+    "id": "cabbage",
+    "name": "Cabbage",
+    "emoji": "🥬",
+    "category": "vegetable",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "moderate",
+    "summary": "Cabbage turns soft and mildly sweet when cooked. It's an inexpensive way to add variety, especially mixed into other foods.",
+    "serve": [
+      { "age": 6, "how": "Spoon: cook cabbage until very soft, then blend it smooth into another puree, like potato or apple. Finger food: stir finely chopped, well-cooked cabbage into soft mashed potato for baby to scoop up by hand." },
+      { "age": 9, "how": "Spoon: finely chopped, soft-cooked cabbage in lumpy mashes, soups, or stews. Finger food: small, soft pieces mixed into patties or fritters." },
+      { "age": 12, "how": "Spoon: soft-cooked cabbage chopped into soups, stews, or mashed potato. Finger food: finely shredded, soft-cooked cabbage in noodles or stir-fries. Raw cabbage only finely grated, not in long strands or chunks." }
+    ],
+    "choking": "Raw cabbage is crunchy, and whole cooked leaves can form slippery sheets that are hard to manage. Cook it soft and chop it finely instead of serving whole leaves or long shreds.",
+    "nutrition": "Cabbage provides vitamin C, vitamin K, and fiber.",
+    "tips": [
+      "Start with small amounts; cabbage gives some babies gas."
+    ],
+    "pairsWith": ["potato", "apple", "pork", "lentils"],
+    "sources": ["cdc-solids", "cdc-choking", "aap-choking", "aap-blw"]
+  },
+  {
+    "id": "carrot",
+    "name": "Carrot",
+    "emoji": "🥕",
+    "category": "vegetable",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "high",
+    "summary": "Carrots are sweet, familiar, and turn very soft when cooked. They're also one of the vegetables most often served in risky shapes, so how you cut and cook them matters.",
+    "serve": [
+      { "age": 6, "how": "Spoon: steam or roast carrots until very soft, then mash or blend smooth. Finger food: carrots cut lengthwise into finger-sized sticks, cooked until they squish easily between your thumb and finger." },
+      { "age": 9, "how": "Spoon: lumpy mashed carrot, alone or mixed into lentils or grains. Finger food: soft-cooked carrot sticks cut into small pieces no bigger than 1/2 inch." },
+      { "age": 12, "how": "Spoon: mashed carrot, or finely grated raw carrot mixed into oatmeal or salads. Finger food: soft-cooked carrot strips cut small. No raw sticks, chunks, or rounds." }
+    ],
+    "choking": "Raw carrot is on the CDC choking-hazard list. Never serve round slices (coins), and don't offer raw sticks or chunks to children under 4; serve carrot cooked soft or finely grated.",
+    "nutrition": "Carrots are rich in vitamin A (as beta-carotene) and provide fiber, potassium, and vitamin K.",
+    "tips": [
+      "Baby carrots are cylinders too: cook them soft and cut them lengthwise into thin strips, never rounds."
+    ],
+    "pairsWith": ["lentils", "chicken", "hummus"],
+    "sources": ["cdc-solids", "cdc-choking", "aap-choking", "aap-blw"]
+  },
+  {
+    "id": "cauliflower",
+    "name": "Cauliflower",
+    "emoji": "🥦",
+    "category": "vegetable",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "moderate",
+    "summary": "Cauliflower is mild and creamy once cooked, so it blends easily into other foods. Steamed florets also make an easy finger food.",
+    "serve": [
+      { "age": 6, "how": "Spoon: steam cauliflower until very soft, then blend smooth or mash. Finger food: a large floret with some stem to hold, steamed until it squishes easily between your thumb and finger." },
+      { "age": 9, "how": "Spoon: a lumpy mash, or cauliflower mixed into lentils or mashed potato. Finger food: small pieces of soft-cooked floret no bigger than 1/2 inch." },
+      { "age": 12, "how": "Spoon: mashed cauliflower mixed into potato, pasta, or lentils. Finger food: soft-cooked florets cut into small pieces and served with meals. Skip raw florets." }
+    ],
+    "choking": "Raw cauliflower is hard and crunchy, so cook it until a fork slides easily through the stem. Don't offer raw florets to children under 4.",
+    "nutrition": "Cauliflower provides vitamin C, vitamin K, folate, and fiber.",
+    "tips": [
+      "Mashed cauliflower blends smoothly into potato, pasta sauce, or lentils."
+    ],
+    "pairsWith": ["chickpeas", "potato", "cheddar-cheese", "lentils"],
+    "sources": ["cdc-solids", "cdc-choking", "aap-choking", "aap-blw"]
+  },
+  {
+    "id": "celery",
+    "name": "Celery",
+    "emoji": "🌿",
+    "category": "vegetable",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "high",
+    "summary": "Celery has a fresh, savory flavor that works best cooked into soups, sauces, and stews. Its stringy texture makes it one of the trickier vegetables for babies.",
+    "serve": [
+      { "age": 6, "how": "Spoon: cook celery until very soft, then blend it smooth into soups or other purees and strain out any strings. Finger food: not a good choice yet, because even cooked celery stays stringy." },
+      { "age": 9, "how": "Spoon: finely chopped, well-cooked celery in lumpy soups, stews, or lentils. Finger food: tiny soft-cooked pieces mixed into patties or rice dishes." },
+      { "age": 12, "how": "Spoon: finely chopped, soft-cooked celery in soups and sauces, or finely grated raw celery mixed into tuna or chicken salad. Finger food: tiny soft-cooked pieces in rice or pasta dishes. Skip raw sticks." }
+    ],
+    "choking": "Raw celery is hard and stringy, and the strings are hard for small children to chew. Peel off the strings, cook it soft, and chop it finely; skip raw celery sticks for children under 4.",
+    "allergyNotes": "Celery isn't one of the major food allergens in the US, but some people are allergic to it, and it's a labeled allergen in Europe. Watch for a rash, vomiting, or diarrhea, as with any new food.",
+    "nutrition": "Celery provides vitamin K, potassium, and some fiber, and it's mostly water.",
+    "tips": [
+      "Cook celery with onion and carrot as a flavor base for soups instead of adding salt."
+    ],
+    "pairsWith": ["carrot", "chicken", "lentils", "canned-light-tuna"],
+    "sources": ["cdc-solids", "cdc-choking", "cdc-avoid", "aap-choking", "aap-allergens"]
+  },
+  {
+    "id": "corn",
+    "name": "Corn",
+    "emoji": "🌽",
+    "category": "vegetable",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "high",
+    "summary": "Corn is sweet and familiar, but whole kernels are a choking hazard for babies and toddlers. Blending or mashing it lets your baby enjoy the flavor safely.",
+    "serve": [
+      { "age": 6, "how": "Spoon: blend cooked corn with a little water, breast milk, or formula until completely smooth, then strain out the tough skins. Finger food: skip loose kernels; hand baby a preloaded spoon of thick corn puree instead." },
+      { "age": 9, "how": "Spoon: blend corn until no whole kernels remain, then stir it into oatmeal, mashed potato, or lentils, or cook it into a soft, polenta-like porridge. Finger food: soft patties made with smoothly blended corn." },
+      { "age": 12, "how": "Spoon: blended or mashed corn in scrambled eggs, soups, or soft corn porridge. Finger food: soft fritters made with smoothly blended corn. Check that no whole kernels remain, and skip corn on the cob." }
+    ],
+    "choking": "Whole corn kernels, cooked or raw, are on the CDC choking-hazard list. Blend or mash corn so no whole kernels are left, never serve corn on the cob, and skip popcorn, which is also a choking hazard.",
+    "nutrition": "Corn provides fiber, B vitamins such as thiamin and folate, and carbohydrates for energy; yellow corn also has lutein and zeaxanthin.",
+    "tips": [
+      "Canned creamed corn often has added sugar and salt. Make your own by blending plain frozen or no-salt-added canned corn.",
+      "A fine strainer or food mill removes the tough kernel skins for a smoother puree."
+    ],
+    "pairsWith": ["polenta", "black-beans", "egg"],
+    "sources": ["cdc-choking", "cdc-solids", "cdc-avoid", "aap-choking"]
+  },
+  {
+    "id": "cucumber",
+    "name": "Cucumber",
+    "emoji": "🥒",
+    "category": "vegetable",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "moderate",
+    "summary": "Cucumber is cool, mild, and mostly water. It's firm and crunchy when raw, so serve it finely grated and mixed into other foods for young children.",
+    "serve": [
+      { "age": 6, "how": "Spoon: peel cucumber, grate it finely, and stir it into plain yogurt or a smooth puree. Finger food: skip raw spears, sticks, and slices; they're firm and can break off in hard pieces." },
+      { "age": 12, "how": "Spoon: finely grated cucumber stirred into yogurt dips, hummus, or grain salads. Finger food: keep it grated and mixed into other foods; no raw sticks or chunks for children under 4, and never round slices." }
+    ],
+    "choking": "Raw cucumber is firm, and round slices (coins) are a classic choking shape. Peel it and grate it finely, and skip raw spears, sticks, and chunks for children under 4.",
+    "nutrition": "Cucumber is mostly water and provides a little vitamin K and potassium.",
+    "tips": [
+      "Gently squeeze grated cucumber to remove extra water before mixing it into yogurt."
+    ],
+    "pairsWith": ["yogurt", "hummus", "quinoa"],
+    "sources": ["cdc-solids", "cdc-choking", "aap-choking", "aap-blw"]
+  },
+  {
+    "id": "eggplant",
+    "name": "Eggplant",
+    "emoji": "🍆",
+    "category": "vegetable",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "low",
+    "summary": "Eggplant turns silky and mild when roasted until soft. It soaks up flavors well, so it blends easily into dips and sauces.",
+    "serve": [
+      { "age": 6, "how": "Spoon: roast eggplant until very soft, scoop the flesh from the skin, and mash or blend smooth. Finger food: thick strips of roasted eggplant that squish easily; peel off the skin if it's tough." },
+      { "age": 9, "how": "Spoon: lumpy mashed eggplant, alone or stirred into lentils or pasta sauce. Finger food: small, soft, peeled pieces no bigger than 1/2 inch." },
+      { "age": 12, "how": "Spoon: soft eggplant in pasta sauce or curry, or blended with tahini (contains sesame) into a smooth dip. Finger food: soft, peeled pieces, or toast strips spread thinly with the dip." }
+    ],
+    "choking": "Undercooked eggplant is spongy and chewy, and the skin can be tough. Roast or steam it until very soft, and peel it for young babies.",
+    "nutrition": "Eggplant provides fiber, manganese, and potassium, and its purple skin contains antioxidants.",
+    "tips": [
+      "Roast a whole eggplant until it collapses, then scoop out the soft flesh for an easy puree."
+    ],
+    "pairsWith": ["tahini", "chickpeas", "tomato", "lamb"],
+    "sources": ["cdc-solids", "aap-choking", "aap-blw"]
+  },
+  {
+    "id": "green-beans",
+    "name": "Green beans",
+    "emoji": "🫛",
+    "category": "vegetable",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "moderate",
+    "summary": "Green beans are mild and naturally finger-shaped, so they're easy for babies to hold. Cook them until very soft for the youngest eaters.",
+    "serve": [
+      { "age": 6, "how": "Spoon: steam green beans until very soft, then blend smooth and strain if stringy. Finger food: full-length green beans with the ends trimmed, cooked until they squish easily between your thumb and finger." },
+      { "age": 9, "how": "Spoon: a lumpy mash, or chopped soft beans mixed into rice or lentils. Finger food: soft-cooked beans split lengthwise, then cut into pieces no bigger than 1/2 inch." },
+      { "age": 12, "how": "Spoon: chopped, soft-cooked green beans mixed into rice, pasta, or stews. Finger food: soft-cooked beans split lengthwise, then cut small. Skip raw or crisp-cooked beans." }
+    ],
+    "choking": "Raw or crisp-cooked green beans are firm and fibrous. Cook them until very soft, and cut them lengthwise before chopping so you don't make small round pieces.",
+    "nutrition": "Green beans provide vitamin K, vitamin C, folate, and fiber.",
+    "tips": [
+      "Plain frozen green beans work well. If you buy canned, choose no-salt-added."
+    ],
+    "pairsWith": ["potato", "chicken", "rice", "tofu"],
+    "sources": ["cdc-solids", "cdc-choking", "cdc-avoid", "aap-choking", "aap-blw"]
+  },
+  {
+    "id": "kale",
+    "name": "Kale",
+    "emoji": "🥬",
+    "category": "vegetable",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "moderate",
+    "summary": "Kale is a sturdy leafy green with a stronger flavor than spinach. Cooked until tender and finely chopped or blended, it mixes easily into other foods.",
+    "serve": [
+      { "age": 6, "how": "Spoon: strip off the stems, cook kale until very tender, then blend it smooth into another puree, like potato, apple, or lentils. Finger food: finely chopped cooked kale mixed into soft patties, or into egg strips once egg is introduced." },
+      { "age": 9, "how": "Spoon: finely chopped cooked kale stirred into lumpy mashes, beans, or pasta sauce. Finger food: soft fritters or omelet strips with finely chopped cooked kale inside." },
+      { "age": 12, "how": "Spoon: finely chopped cooked kale in soups, pasta, or eggs, or a few leaves fully blended into a smoothie. Finger food: soft patties, fritters, or omelet strips with kale inside. Skip raw leaves and kale chips." }
+    ],
+    "choking": "Raw kale leaves are tough and can stick to the roof of the mouth. Remove the stems, cook until tender, and chop very finely or blend; skip kale chips, which break into dry, crisp flakes.",
+    "nutrition": "Kale provides vitamin K, vitamin A, vitamin C, and some calcium, plus a small amount of plant iron.",
+    "tips": [
+      "Remove the tough center rib before cooking; it stays stringy even when cooked."
+    ],
+    "pairsWith": ["white-beans", "potato", "egg", "pasta"],
+    "sources": ["cdc-solids", "aap-choking", "aap-blw"]
+  },
+  {
+    "id": "mushroom",
+    "name": "Mushroom",
+    "emoji": "🍄",
+    "category": "vegetable",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "moderate",
+    "summary": "Mushrooms add a savory, meaty flavor to meals. Cooked well and cut small, they work best mixed into other foods.",
+    "serve": [
+      { "age": 6, "how": "Spoon: cook mushrooms until very soft, then blend them smooth into sauces or other purees. Finger food: finely chopped cooked mushrooms mixed into soft patties or mashed foods." },
+      { "age": 9, "how": "Spoon: finely chopped cooked mushrooms in lumpy sauces, lentils, or soft rice. Finger food: finely chopped, well-cooked mushroom on its own, or inside omelet strips." },
+      { "age": 12, "how": "Spoon: chopped, well-cooked mushrooms in pasta sauce, eggs, or rice. Finger food: small pieces of well-cooked mushroom; cut small whole mushrooms up instead of serving them whole." }
+    ],
+    "choking": "Cooked mushrooms can be slippery and rubbery, and small whole ones are round. Cook them until soft and chop them finely; never serve them raw or whole.",
+    "nutrition": "Mushrooms provide B vitamins such as riboflavin and niacin, plus selenium and potassium; mushrooms exposed to UV light also provide vitamin D.",
+    "tips": [
+      "Use only store-bought mushrooms. Never serve wild-picked mushrooms."
+    ],
+    "pairsWith": ["egg", "beef", "rice", "pasta"],
+    "sources": ["cdc-solids", "aap-choking", "aap-blw"]
+  },
+  {
+    "id": "okra",
+    "name": "Okra",
+    "emoji": "🌱",
+    "category": "vegetable",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "moderate",
+    "summary": "Okra is mild and tender when cooked, with a naturally slippery texture some babies enjoy. Small pods are finger-shaped and easy to hold.",
+    "serve": [
+      { "age": 6, "how": "Spoon: cook okra until very soft and blend it into stews or purees, where it adds thickness. Finger food: small pods with the stem cap trimmed, steamed or roasted until very soft, then split in half lengthwise." },
+      { "age": 9, "how": "Spoon: chopped soft okra in lumpy stews, beans, or rice. Finger food: soft-cooked pods split lengthwise, then cut into pieces no bigger than 1/2 inch." },
+      { "age": 12, "how": "Spoon: soft-cooked okra in stews or curries. Finger food: soft-cooked pods split lengthwise and cut into small pieces. Cut lengthwise rather than into rounds, and skip crunchy fried okra." }
+    ],
+    "choking": "Raw okra and large, older pods are firm and fibrous. Choose small, tender pods, trim the stem cap, cook until very soft, and cut lengthwise rather than into rounds.",
+    "nutrition": "Okra provides vitamin K, vitamin C, folate, magnesium, and fiber.",
+    "tips": [
+      "Roasting makes okra less slimy than boiling."
+    ],
+    "pairsWith": ["tomato", "rice", "chicken"],
+    "sources": ["cdc-solids", "aap-choking", "aap-blw"]
+  },
+  {
+    "id": "onion",
+    "name": "Onion",
+    "emoji": "🧅",
+    "category": "vegetable",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "moderate",
+    "summary": "Onion is usually a flavor builder rather than a food on its own. Cooked until soft and sweet, it's an easy way to season your baby's food without salt.",
+    "serve": [
+      { "age": 6, "how": "Spoon: cook onion slowly until very soft, then blend it into purees, lentils, or sauces. Finger food: finely chopped, well-cooked onion mixed into soft patties or mashed foods." },
+      { "age": 9, "how": "Spoon: finely chopped, soft-cooked onion in lumpy mashes, soups, or beans. Finger food: soft patties or fritters made with finely chopped cooked onion." },
+      { "age": 12, "how": "Spoon: finely chopped, soft-cooked onion in family meals. Finger food: soft patties or fritters with cooked onion. Raw onion only finely grated into foods like guacamole; skip raw chunks and onion rings." }
+    ],
+    "choking": "Raw onion is crunchy, and cooked onion layers can be thin and slippery. Cook it until very soft and chop it finely, and skip raw chunks and fried onion rings.",
+    "nutrition": "Onions provide vitamin C, vitamin B6, and fiber, along with lots of flavor.",
+    "tips": [
+      "Use onion and garlic instead of salt to flavor your baby's food.",
+      "Skip onion salt and seasoning blends with added salt."
+    ],
+    "pairsWith": ["lentils", "beef", "egg", "tomato"],
+    "sources": ["cdc-solids", "cdc-avoid", "aap-choking", "aap-blw"]
+  },
+  {
+    "id": "parsnip",
+    "name": "Parsnip",
+    "emoji": "🥕",
+    "category": "vegetable",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "high",
+    "summary": "Parsnips look like pale carrots and taste sweet and nutty when roasted. Like carrots, they're hard when raw, so cook them until soft.",
+    "serve": [
+      { "age": 6, "how": "Spoon: peel, then steam or roast until very soft, and mash or blend smooth. Finger food: parsnip cut lengthwise into finger-sized sticks, roasted until they squish easily between your thumb and finger." },
+      { "age": 9, "how": "Spoon: a lumpy mash, alone or mixed with carrot or potato. Finger food: soft-cooked sticks cut into pieces no bigger than 1/2 inch." },
+      { "age": 12, "how": "Spoon: mashed parsnip mixed with potato or carrot. Finger food: soft roasted parsnip sticks cut into small pieces. No raw sticks, chunks, or rounds." }
+    ],
+    "choking": "Raw parsnip is hard, like raw carrot. Never serve round slices (coins), don't offer raw sticks or chunks to children under 4, and cut out the woody core of large parsnips.",
+    "nutrition": "Parsnips provide fiber, vitamin C, folate, potassium, and vitamin K.",
+    "tips": [
+      "Smaller parsnips are more tender and less woody in the center."
+    ],
+    "pairsWith": ["carrot", "chicken", "apple", "beef"],
+    "sources": ["cdc-solids", "cdc-choking", "aap-choking", "aap-blw"]
+  },
+  {
+    "id": "peas",
+    "name": "Peas",
+    "emoji": "🫛",
+    "category": "vegetable",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "moderate",
+    "summary": "Peas are sweet, soft when cooked, and easy to keep in the freezer. Because they're small and round, mash, smash, or flatten them before serving.",
+    "serve": [
+      { "age": 6, "how": "Spoon: cook peas until very soft, then blend smooth or mash well, thinning with water, breast milk, or formula. Finger food: thick mashed peas for baby to scoop up by hand, or spread thinly on toast strips." },
+      { "age": 9, "how": "Spoon: lumpy mashed peas mixed into rice, pasta, or potato. Finger food: soft-cooked peas, each smashed flat with a fork, so baby can practice picking them up." },
+      { "age": 12, "how": "Spoon: smashed peas mixed into pasta or rice. Finger food: soft-cooked peas, each pressed flat, or peas inside soft fritters. Never raw or still-frozen peas." }
+    ],
+    "choking": "Whole peas are small and round, so mash, smash, or flatten each one while your child is learning to chew. Serve them cooked until soft, never raw or still frozen.",
+    "nutrition": "Peas provide plant protein, fiber, vitamin K, vitamin C, thiamin, and a small amount of plant iron.",
+    "tips": [
+      "Plain frozen peas are a convenient choice. If you buy canned, choose no-salt-added."
+    ],
+    "pairsWith": ["pasta", "egg", "rice", "salmon"],
+    "sources": ["cdc-solids", "cdc-avoid", "aap-choking", "aap-blw"]
+  },
+  {
+    "id": "potato",
+    "name": "Potato",
+    "emoji": "🥔",
+    "category": "vegetable",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "low",
+    "summary": "Potatoes are soft, filling, and easy to mash, and most babies take to them well. They also make a good base for mixing in other vegetables.",
+    "serve": [
+      { "age": 6, "how": "Spoon: boil, steam, or bake until very soft, peel, then mash and thin with breast milk, formula, or water. Finger food: thick, peeled wedges or strips, cooked until they squish easily between your thumb and finger." },
+      { "age": 9, "how": "Spoon: lumpy mashed potato with other vegetables mixed in. Finger food: small, soft cubes no bigger than 1/2 inch, or soft potato patties." },
+      { "age": 12, "how": "Spoon: mashed potato made with little or no salt. Finger food: soft-cooked potato pieces or wedges from family meals. Skip potato chips." }
+    ],
+    "choking": "Potato chips are on the CDC choking-hazard list, so skip them. Serve potato cooked until soft, and peel it for young babies if the skin is tough.",
+    "nutrition": "Potatoes provide potassium, vitamin C, vitamin B6, and carbohydrates for energy.",
+    "tips": [
+      "Cut away any green patches and sprouts before cooking.",
+      "Mash potatoes by hand or with a fork; a blender can make them gluey.",
+      "Skip the salt and flavor with herbs or a little olive oil instead."
+    ],
+    "pairsWith": ["beef", "broccoli", "cheddar-cheese", "salmon"],
+    "sources": ["cdc-solids", "cdc-choking", "cdc-avoid", "aap-choking", "aap-blw"]
+  },
+  {
+    "id": "pumpkin",
+    "name": "Pumpkin",
+    "emoji": "🎃",
+    "category": "vegetable",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "low",
+    "summary": "Pumpkin is smooth, mildly sweet, and easy to serve straight from a can or roasted fresh. It mixes well into oatmeal, yogurt, and pancakes.",
+    "serve": [
+      { "age": 6, "how": "Spoon: plain canned pumpkin puree, or roasted pumpkin mashed smooth. Finger food: strips of roasted, peeled pumpkin, cooked until they squish easily between your thumb and finger." },
+      { "age": 9, "how": "Spoon: pumpkin stirred into oatmeal, yogurt, or lentils. Finger food: small, soft cubes of roasted pumpkin no bigger than 1/2 inch." },
+      { "age": 12, "how": "Spoon: pumpkin stirred into pasta sauce or oatmeal. Finger food: soft roasted cubes, or pumpkin pancakes made with no added sugar and cut into strips." }
+    ],
+    "choking": "Raw pumpkin is very hard, so always cook it soft. Remove the seeds; whole or chopped pumpkin seeds are a choking hazard.",
+    "nutrition": "Pumpkin is rich in vitamin A (as beta-carotene) and provides fiber, potassium, and vitamin C.",
+    "tips": [
+      "Buy canned pumpkin labeled 100% pumpkin, not pumpkin pie filling, which has added sugar and spices."
+    ],
+    "pairsWith": ["oats", "yogurt", "chicken", "black-beans"],
+    "sources": ["cdc-solids", "cdc-choking", "cdc-avoid", "aap-choking", "aap-blw"]
+  },
+  {
+    "id": "spinach",
+    "name": "Spinach",
+    "emoji": "🥬",
+    "category": "vegetable",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": true,
+    "chokingRisk": "moderate",
+    "summary": "Spinach is mild and wilts down to a soft green that blends easily. Cooked spinach is one of the better plant sources of iron.",
+    "serve": [
+      { "age": 6, "how": "Spoon: cook spinach until wilted and soft, then blend it smooth into another puree, like potato, sweet potato, or lentils. Finger food: finely chopped cooked spinach mixed into soft patties, or into egg strips once egg is introduced." },
+      { "age": 9, "how": "Spoon: finely chopped cooked spinach stirred into lumpy mashes, beans, or pasta sauce. Finger food: soft fritters or omelet strips with finely chopped cooked spinach inside." },
+      { "age": 12, "how": "Spoon: finely chopped cooked spinach in pasta, eggs, or soups, or raw leaves fully blended into a smoothie. Finger food: omelet or quesadilla strips with chopped cooked spinach inside. Skip whole raw leaves." }
+    ],
+    "choking": "Raw spinach leaves can stick to the roof of the mouth. Cook spinach and chop it finely or blend it into other foods instead of serving whole leaves.",
+    "nutrition": "Cooked spinach provides plant (non-heme) iron, folate, vitamin K, vitamin A, and magnesium.",
+    "tips": [
+      "Serve spinach with a vitamin C food, like tomato, bell pepper, or orange, to help your baby absorb its iron.",
+      "Frozen chopped spinach is a quick way to add it to meals."
+    ],
+    "pairsWith": ["egg", "ricotta", "lentils", "tomato"],
+    "sources": ["cdc-solids", "cdc-iron", "ods-iron", "aap-choking", "aap-blw"]
+  },
+  {
+    "id": "sweet-potato",
+    "name": "Sweet potato",
+    "emoji": "🍠",
+    "category": "vegetable",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "low",
+    "summary": "Sweet potatoes are naturally sweet, soft, and easy to mash, which makes them a favorite first food. They work well as a puree or as soft wedges.",
+    "serve": [
+      { "age": 6, "how": "Spoon: bake, roast, or steam until very soft, then mash or blend smooth. Finger food: thick, peeled wedges or strips, cooked until they squish easily between your thumb and finger." },
+      { "age": 9, "how": "Spoon: a lumpy mash, or sweet potato stirred into oatmeal, lentils, or yogurt. Finger food: small, soft cubes no bigger than 1/2 inch." },
+      { "age": 12, "how": "Spoon: mashed sweet potato on its own or mixed into beans or grains. Finger food: soft cubes or wedges, or toast strips spread with mashed sweet potato." }
+    ],
+    "choking": "Raw or undercooked sweet potato is hard. Cook it until a fork slides in easily, and skip crispy sweet potato chips.",
+    "nutrition": "Sweet potatoes are rich in vitamin A (as beta-carotene) and provide fiber, potassium, vitamin C, and vitamin B6.",
+    "tips": [
+      "Bake several at once and freeze mashed portions."
+    ],
+    "pairsWith": ["black-beans", "chicken", "infant-cereal", "yogurt"],
+    "sources": ["cdc-solids", "cdc-choking", "aap-choking", "aap-blw"]
+  },
+  {
+    "id": "tomato",
+    "name": "Tomato",
+    "emoji": "🍅",
+    "category": "vegetable",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "high",
+    "summary": "Tomatoes are juicy and tangy, and cooked tomato sauce adds flavor to many foods. Cherry and grape tomatoes need extra care because of their small, round shape.",
+    "serve": [
+      { "age": 6, "how": "Spoon: smooth, no-salt-added tomato sauce, or a ripe tomato peeled, seeded, and blended. Finger food: a large wedge of very ripe, soft tomato; peel it if the skin bothers your baby." },
+      { "age": 9, "how": "Spoon: chunkier homemade tomato sauce with pasta or lentils. Finger food: small pieces of ripe tomato; cut cherry and grape tomatoes lengthwise into quarters, or smaller if they're large." },
+      { "age": 12, "how": "Spoon: chunky tomato sauce with pasta, beans, or eggs. Finger food: chopped ripe tomato, and cherry or grape tomatoes still quartered lengthwise." }
+    ],
+    "choking": "Whole cherry and grape tomatoes are on the CDC choking-hazard list. Always cut them lengthwise into quarters or smaller; AAP advises keeping round, firm foods fully chopped until at least age 4.",
+    "allergyNotes": "Tomato is acidic and can redden the skin around your baby's mouth. This is usually irritation, not allergy, but stop and call your pediatrician if you see a rash elsewhere, vomiting, or diarrhea.",
+    "nutrition": "Tomatoes provide vitamin C, potassium, and vitamin K, plus lycopene, which the body absorbs better from cooked tomato.",
+    "tips": [
+      "Choose no-salt-added canned tomatoes and sauces.",
+      "Serve tomato with beans or lentils: its vitamin C helps your baby absorb plant iron."
+    ],
+    "pairsWith": ["pasta", "lentils", "egg", "chickpeas"],
+    "sources": ["cdc-choking", "cdc-solids", "cdc-avoid", "cdc-iron", "aap-choking", "aap-blw", "aap-allergens"]
+  },
+  {
+    "id": "zucchini",
+    "name": "Zucchini",
+    "emoji": "🥒",
+    "category": "vegetable",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "moderate",
+    "summary": "Zucchini is mild and very soft when cooked, and its long shape is easy to cut into baby-friendly spears. It also grates easily into other foods.",
+    "serve": [
+      { "age": 6, "how": "Spoon: steam zucchini until very soft, then mash or blend; it's watery, so mix it with a thicker food like potato or oatmeal. Finger food: lengthwise spears with the skin on, steamed or roasted until very soft." },
+      { "age": 9, "how": "Spoon: lumpy mashed zucchini, or grated zucchini cooked into grains or eggs. Finger food: soft-cooked spears cut into pieces no bigger than 1/2 inch." },
+      { "age": 12, "how": "Spoon: grated or chopped soft zucchini in pasta sauce or eggs. Finger food: soft-cooked pieces or zucchini fritters. Raw zucchini only finely grated; never rounds or raw sticks." }
+    ],
+    "choking": "Never cut zucchini into round slices (coins). Raw zucchini is firm, so serve it cooked soft or finely grated, and skip raw sticks and chunks for children under 4.",
+    "nutrition": "Zucchini provides vitamin C, vitamin B6, potassium, and manganese, and it's mostly water.",
+    "tips": [
+      "Grated zucchini blends easily into fritters, scrambled eggs, and pasta sauce."
+    ],
+    "pairsWith": ["egg", "pasta", "tomato", "ricotta"],
+    "sources": ["cdc-solids", "cdc-choking", "aap-choking", "aap-blw"]
+  }
+]

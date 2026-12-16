@@ -1,0 +1,589 @@
+[
+  {
+    "id": "yogurt",
+    "name": "Yogurt",
+    "emoji": "🥣",
+    "category": "dairy",
+    "minAgeMonths": 6,
+    "allergens": ["milk"],
+    "ironRich": false,
+    "chokingRisk": "low",
+    "summary": "Plain yogurt is smooth, easy to eat from a spoon, and one of the simplest ways to introduce milk before age 1. Choose pasteurized, plain, unsweetened yogurt; plain whole-milk yogurt is one of the AAP's examples for introducing milk.",
+    "serve": [
+      { "age": 6, "how": "Spoon: offer plain yogurt on a preloaded spoon, or swirl in a fruit or vegetable puree. Finger food: use thick yogurt as a dip for soft finger foods, like ripe banana spears or toast strips." },
+      { "age": 9, "how": "Spoon: stir in mashed fruit, thinned nut butter, or finely ground seeds. Let your baby practice with their own spoon. Finger food: keep using it as a dip for soft strips and small soft pieces." },
+      { "age": 12, "how": "Serve it from a spoon or bowl with chopped soft fruit, blend it into smoothies, or use it as a dip or sauce. Keep choosing plain yogurt and add your own fruit for sweetness." }
+    ],
+    "choking": "Yogurt itself is a low choking risk. The risk comes from mix-ins: keep them soft and small, use only thinned nut butters and finely ground nuts or seeds, and skip granola.",
+    "allergyNotes": "Yogurt contains milk, one of the most common food allergens in babies. You can introduce it around 6 months, once your baby has handled a few first foods. Start with a small amount, build up, and keep offering it regularly once tolerated. Stop and call your pediatrician for rash, vomiting, or diarrhea; call 911 for trouble breathing or swelling of the lips or tongue.",
+    "nutrition": "Protein, calcium, and fat, plus live cultures in many brands.",
+    "tips": [
+      "Read the label: flavored and many kids' yogurts have added sugar (best avoided before age 2) or honey (never before 12 months).",
+      "Thick, Greek-style plain yogurt is easier to scoop and makes a better dip.",
+      "Yogurt is fine before 12 months, even though cow's milk as a drink waits until then."
+    ],
+    "pairsWith": ["banana", "blueberry", "oats", "peanut-butter"],
+    "sources": ["aap-allergens", "cdc-avoid", "cdc-solids", "aap-anaphylaxis"]
+  },
+  {
+    "id": "cheddar-cheese",
+    "name": "Cheddar cheese",
+    "emoji": "🧀",
+    "category": "dairy",
+    "minAgeMonths": 6,
+    "allergens": ["milk"],
+    "ironRich": false,
+    "chokingRisk": "moderate",
+    "summary": "Cheddar is a familiar, mild-to-sharp cheese that melts well and adds protein and calcium. Choose pasteurized cheddar and serve it shredded, melted, or in thin slices.",
+    "serve": [
+      { "age": 6, "how": "Spoon: finely shred it and stir into warm mashed vegetables or scrambled egg so it melts. Finger food: thin, finger-length slices, or a thin layer melted onto toast strips." },
+      { "age": 9, "how": "Spoon: melt into scrambled eggs, mashed potato, or soft pasta. Finger food: shredded cheese or thin, small pieces (no bigger than 1/2 inch) for pincer practice." },
+      { "age": 12, "how": "Offer thin slices, shreds, or melted cheese in quesadilla or grilled cheese strips. Keep pieces thin and small, never chunks or cubes." }
+    ],
+    "choking": "Large chunks of cheese are a choking hazard (CDC), especially string cheese. Serve cheddar shredded, melted, or thinly sliced, never in chunks or cubes. If you offer string cheese, pull it into thin strands; never cut it into rounds.",
+    "allergyNotes": "Cheese contains milk, one of the most common food allergens in babies. If this is your baby's first milk food, start with a small amount, then keep offering it regularly once tolerated. Stop and call your pediatrician for rash, vomiting, or diarrhea; call 911 for trouble breathing or swelling of the lips or tongue.",
+    "nutrition": "Protein, calcium, fat, and vitamin A, with a moderate amount of sodium.",
+    "tips": [
+      "Cheddar is saltier than some cheeses. Keep portions small, look for reduced-sodium cheddar, or rotate in lower-sodium cheeses like Swiss or ricotta.",
+      "Check that the label says pasteurized; some aged cheeses are made from raw milk.",
+      "Mild cheddar is a gentler first taste than sharp."
+    ],
+    "pairsWith": ["broccoli", "egg", "bread", "corn-tortilla"],
+    "sources": ["cdc-choking", "cdc-avoid", "aap-allergens", "aap-anaphylaxis"]
+  },
+  {
+    "id": "cottage-cheese",
+    "name": "Cottage cheese",
+    "emoji": "🧀",
+    "category": "dairy",
+    "minAgeMonths": 6,
+    "allergens": ["milk"],
+    "ironRich": false,
+    "chokingRisk": "low",
+    "summary": "Cottage cheese is a soft, mild cheese with small curds that babies can scoop or squish. Choose pasteurized cottage cheese and watch the salt, since many brands are high in sodium.",
+    "serve": [
+      { "age": 6, "how": "Spoon: blend or mash small-curd cottage cheese until smooth, alone or with fruit puree. Finger food: spread a thin layer on toast strips, or let your baby scoop it with their hands." },
+      { "age": 9, "how": "Spoon: serve small-curd cottage cheese as is, or mixed with mashed fruit. Finger food: let your baby pick up curds to practice the pincer grasp." },
+      { "age": 12, "how": "Serve it from a spoon with soft chopped fruit, stir it into scrambled eggs or pancake batter, or use it as a dip." }
+    ],
+    "choking": "Cottage cheese is soft and a low choking risk. Small-curd styles are easiest; mash larger curds for young babies, and keep any fruit you add soft and cut small.",
+    "allergyNotes": "Cottage cheese contains milk, one of the most common food allergens in babies. If this is your baby's first milk food, start with a small amount, then keep offering it regularly once tolerated. Stop and call your pediatrician for rash, vomiting, or diarrhea; call 911 for trouble breathing or swelling of the lips or tongue.",
+    "nutrition": "Protein and calcium, but often a lot of sodium.",
+    "tips": [
+      "Compare labels and pick a low-sodium or no-salt-added version when you can.",
+      "Choose plain cottage cheese without added sugar or fruit syrup."
+    ],
+    "pairsWith": ["peach", "pear", "avocado"],
+    "sources": ["cdc-avoid", "aap-allergens", "aap-anaphylaxis"]
+  },
+  {
+    "id": "ricotta",
+    "name": "Ricotta",
+    "emoji": "🧀",
+    "category": "dairy",
+    "minAgeMonths": 6,
+    "allergens": ["milk"],
+    "ironRich": false,
+    "chokingRisk": "low",
+    "summary": "Ricotta is a soft, spreadable fresh cheese that's easy to serve from the start. It is usually lower in salt than many other cheeses; choose a pasteurized ricotta.",
+    "serve": [
+      { "age": 6, "how": "Spoon: serve plain, or stir into fruit or vegetable purees. Finger food: spread thinly on toast strips or soft pancake strips." },
+      { "age": 9, "how": "Spoon: mix into soft pasta, mashed vegetables, or mashed berries. Finger food: spread on toast or pancake strips, cut into small pieces as the pincer grasp develops." },
+      { "age": 12, "how": "Serve it from a spoon, in pasta dishes or lasagna, as a dip, or baked into pancakes and muffins." }
+    ],
+    "choking": "Ricotta is soft and a low choking risk. Make sure whatever you spread it on, or mix into it, is the right size and texture for your baby's age.",
+    "allergyNotes": "Ricotta contains milk, one of the most common food allergens in babies. If this is your baby's first milk food, start with a small amount, then keep offering it regularly once tolerated. Stop and call your pediatrician for rash, vomiting, or diarrhea; call 911 for trouble breathing or swelling of the lips or tongue.",
+    "nutrition": "Protein, calcium, and fat, with less sodium than many cheeses.",
+    "tips": [
+      "Check that the label says pasteurized, with no added sugar.",
+      "Mix ricotta with mashed berries or peaches for a quick breakfast or snack."
+    ],
+    "pairsWith": ["pasta", "spinach", "blueberry", "peach"],
+    "sources": ["cdc-avoid", "aap-allergens", "aap-anaphylaxis"]
+  },
+  {
+    "id": "cows-milk",
+    "name": "Cow's milk",
+    "emoji": "🥛",
+    "category": "dairy",
+    "minAgeMonths": 12,
+    "allergens": ["milk"],
+    "ironRich": false,
+    "chokingRisk": "low",
+    "summary": "Cow's milk as a drink waits until 12 months; until then, breast milk or formula stays your baby's main drink. Using a little milk in cooking, such as in oatmeal or scrambled eggs, is fine before 12 months.",
+    "serve": [
+      { "age": 12, "how": "Cup: offer pasteurized cow's milk in an open cup or straw cup with meals and snacks. Keep the total to no more than 16-24 oz a day (AAP). Ask your pediatrician which type of milk is right for your child." },
+      { "age": 18, "how": "Cup: keep milk to meals and snacks, within 16-24 oz a day, and offer water in between. Too much milk can fill your toddler up and leave less room for iron-rich foods." }
+    ],
+    "choking": "Milk is a low choking risk. Have your child sit upright to drink, and start with small sips from an open cup while they learn the skill.",
+    "allergyNotes": "Cow's milk is one of the most common food allergens in babies. You don't need to wait until 12 months to introduce milk as an allergen: yogurt, cheese, and milk in cooking are fine from around 6 months. Stop and call your pediatrician for rash, vomiting, or diarrhea; call 911 for trouble breathing or swelling of the lips or tongue.",
+    "nutrition": "Calcium, protein, and usually added vitamin D, but very little iron.",
+    "tips": [
+      "Before 12 months, use cow's milk only in cooking or baking, not as a drink or in a bottle.",
+      "Never offer raw (unpasteurized) milk.",
+      "Goat milk and soy milk drinks also wait until 12 months."
+    ],
+    "pairsWith": ["oats", "banana", "egg"],
+    "sources": ["aap-milk", "cdc-avoid", "aap-allergens", "aap-anaphylaxis"]
+  },
+  {
+    "id": "butter",
+    "name": "Butter",
+    "emoji": "🧈",
+    "category": "dairy",
+    "minAgeMonths": 6,
+    "allergens": ["milk"],
+    "ironRich": false,
+    "chokingRisk": "low",
+    "summary": "Butter is a cooking fat, not a main food: a small amount adds flavor and richness to vegetables, grains, and toast. Unsalted butter keeps sodium down.",
+    "serve": [
+      { "age": 6, "how": "Spoon: melt a small amount into vegetable purees, mashed potato, or oatmeal. Finger food: brush a thin layer onto toast strips or soft cooked vegetable spears." },
+      { "age": 12, "how": "Use small amounts in cooking, or spread thinly on toast, pancakes, or soft cooked vegetables." }
+    ],
+    "choking": "Butter itself is a low choking risk. Make sure the food you serve it on is the right size and texture for your baby's age.",
+    "allergyNotes": "Butter is made from milk. It has only small amounts of milk protein, but it can still cause a reaction in a child with a milk allergy; if your child has one, ask your pediatrician before offering butter. Stop and call your pediatrician for rash, vomiting, or diarrhea; call 911 for trouble breathing or swelling of the lips or tongue.",
+    "nutrition": "Mostly fat, with some vitamin A.",
+    "tips": [
+      "Choose unsalted butter to avoid extra sodium.",
+      "A little goes a long way; use it to help other foods taste good, not as a food on its own."
+    ],
+    "pairsWith": ["sweet-potato", "bread", "peas"],
+    "sources": ["cdc-avoid", "aap-allergens", "aap-anaphylaxis"]
+  },
+  {
+    "id": "salmon",
+    "name": "Salmon",
+    "emoji": "🐟",
+    "category": "seafood",
+    "minAgeMonths": 6,
+    "allergens": ["fish"],
+    "ironRich": false,
+    "chokingRisk": "moderate",
+    "summary": "Salmon is soft, flaky, and rich in omega-3 fats that support brain and eye development. It's on the FDA's Best Choices list for low mercury.",
+    "serve": [
+      { "age": 6, "how": "Spoon: mash flaked, cooked salmon with breast milk, formula, or a vegetable puree. Finger food: soft flakes or a finger-shaped salmon patty. Remove skin and bones, and feel every flake for bones. Before age 1, offer small amounts." },
+      { "age": 9, "how": "Spoon: mix flaked salmon into mashed potato, rice, or soft pasta. Finger food: small flakes for pincer practice, or small pieces of a soft salmon patty." },
+      { "age": 12, "how": "Serve flaked salmon on its own, in pasta, or as soft fish cakes. A serving for ages 1 to 3 is about 1 oz (FDA)." }
+    ],
+    "choking": "Bones in fish are a choking hazard (CDC). Remove the skin and bones, then flake the cooked fish with your fingers to find any small pin bones before serving.",
+    "allergyNotes": "Salmon is a fish, one of the common food allergens. Introduce it around 6 months, starting with a small amount, and keep offering it regularly once tolerated. Fish and shellfish are different allergens; a reaction to one doesn't always mean a reaction to the other. Stop and call your pediatrician for rash, vomiting, or diarrhea; call 911 for trouble breathing or swelling of the lips or tongue.",
+    "nutrition": "Protein, omega-3 fats (DHA and EPA), vitamin D, and vitamin B12.",
+    "tips": [
+      "Cook until it's opaque and flakes easily with a fork.",
+      "FDA advice for ages 1 to 3: about 2 servings a week (about 1 oz each) from the Best Choices list, counting all fish together.",
+      "Canned salmon works too: pick low-sodium, and remove the skin and bones."
+    ],
+    "pairsWith": ["sweet-potato", "peas", "rice", "avocado"],
+    "sources": ["fda-fish", "cdc-choking", "aap-allergens", "aap-anaphylaxis"]
+  },
+  {
+    "id": "cod",
+    "name": "Cod",
+    "emoji": "🐟",
+    "category": "seafood",
+    "minAgeMonths": 6,
+    "allergens": ["fish"],
+    "ironRich": false,
+    "chokingRisk": "moderate",
+    "summary": "Cod is a mild white fish that flakes into soft pieces, which makes it an easy first fish. It's on the FDA's Best Choices list for low mercury.",
+    "serve": [
+      { "age": 6, "how": "Spoon: mash flaked, cooked cod with breast milk, formula, or mashed potato. Finger food: soft, boneless flakes or a finger-shaped fish patty. Feel every flake for bones. Before age 1, offer small amounts." },
+      { "age": 9, "how": "Spoon: stir flakes into mashed vegetables, rice, or soft pasta. Finger food: small, soft flakes for pincer practice." },
+      { "age": 12, "how": "Serve flaked cod on its own, in fish cakes, or in soft tacos with the fish broken into small pieces. A serving for ages 1 to 3 is about 1 oz (FDA)." }
+    ],
+    "choking": "Bones in fish are a choking hazard (CDC). Even with boneless fillets, flake the cooked fish with your fingers to find pin bones, and remove any skin.",
+    "allergyNotes": "Cod is a fish, one of the common food allergens. Introduce it around 6 months, starting with a small amount, and keep offering it regularly once tolerated. Stop and call your pediatrician for rash, vomiting, or diarrhea; call 911 for trouble breathing or swelling of the lips or tongue.",
+    "nutrition": "Lean protein, vitamin B12, selenium, and iodine.",
+    "tips": [
+      "Bake, steam, or poach cod until it's opaque and flakes easily.",
+      "Salt cod (bacalao) is very salty; choose fresh or plain frozen cod.",
+      "FDA advice for ages 1 to 3: about 2 servings a week (about 1 oz each) from the Best Choices list, counting all fish together."
+    ],
+    "pairsWith": ["potato", "peas", "broccoli"],
+    "sources": ["fda-fish", "cdc-choking", "aap-allergens", "aap-anaphylaxis"]
+  },
+  {
+    "id": "sardine",
+    "name": "Sardines",
+    "emoji": "🐟",
+    "category": "seafood",
+    "minAgeMonths": 6,
+    "allergens": ["fish"],
+    "ironRich": true,
+    "chokingRisk": "moderate",
+    "summary": "Canned sardines are soft, affordable, and packed with nutrients, including iron and omega-3 fats. They're on the FDA's Best Choices list for low mercury.",
+    "serve": [
+      { "age": 6, "how": "Spoon: remove the skin, spine, and any bones you can see or feel, then mash very thoroughly with avocado, potato, or breast milk until no firm bits remain. Finger food: spread the smooth mash thinly on toast strips. Before age 1, offer small amounts." },
+      { "age": 9, "how": "Spoon: mash well and stir into mashed potato, rice, or pasta. Finger food: spread mashed sardine on toast strips, or form it into soft fish cakes cut into small pieces." },
+      { "age": 12, "how": "Keep mashing or flaking well and checking for bones. Serve on toast, in fish cakes, or mixed into pasta. A serving for ages 1 to 3 is about 1 oz (FDA)." }
+    ],
+    "choking": "Bones in fish are a choking hazard (CDC). Canning softens sardine bones, but still remove the spine and any bones you can find, and mash the fish very thoroughly so no firm pieces are left. Skinless, boneless canned sardines save a step.",
+    "allergyNotes": "Sardines are a fish, one of the common food allergens. Introduce them around 6 months, starting with a small amount, and keep offering fish regularly once tolerated. Stop and call your pediatrician for rash, vomiting, or diarrhea; call 911 for trouble breathing or swelling of the lips or tongue.",
+    "nutrition": "Protein, omega-3 fats, iron, vitamin B12, and vitamin D.",
+    "tips": [
+      "Choose sardines packed in water or olive oil, labeled low-sodium or no salt added.",
+      "Skip sardines packed in mustard, hot sauce, or other sauces, which add salt.",
+      "FDA advice for ages 1 to 3: about 2 servings a week (about 1 oz each) from the Best Choices list, counting all fish together."
+    ],
+    "pairsWith": ["avocado", "bread", "potato"],
+    "sources": ["fda-fish", "cdc-choking", "cdc-avoid", "cdc-iron", "aap-allergens", "aap-anaphylaxis"]
+  },
+  {
+    "id": "canned-light-tuna",
+    "name": "Canned light tuna",
+    "emoji": "🥫",
+    "category": "seafood",
+    "minAgeMonths": 6,
+    "allergens": ["fish"],
+    "ironRich": false,
+    "chokingRisk": "low",
+    "summary": "Canned light tuna (often skipjack) is a convenient, already-cooked fish that mashes easily. It's on the FDA's Best Choices list; albacore (white) tuna has more mercury and is only a Good Choice.",
+    "serve": [
+      { "age": 6, "how": "Spoon: mash well with avocado, plain yogurt, or sweet potato until smooth. Finger food: mix with mashed potato or sweet potato and shape into soft, finger-shaped patties. Before age 1, offer small amounts." },
+      { "age": 9, "how": "Spoon: stir into soft pasta, rice, or mashed vegetables. Finger food: small pieces of a soft tuna patty, or tuna mashed with yogurt and spread on toast strips." },
+      { "age": 12, "how": "Serve tuna salad made with plain yogurt or mashed avocado on toast strips, or mix tuna into pasta or patties. A serving for ages 1 to 3 is about 1 oz (FDA)." }
+    ],
+    "choking": "Canned tuna is a low choking risk. Break up dry clumps and mix it with something moist so it isn't crumbly or hard to swallow.",
+    "allergyNotes": "Tuna is a fish, one of the common food allergens. Introduce it around 6 months, starting with a small amount, and keep offering fish regularly once tolerated. Stop and call your pediatrician for rash, vomiting, or diarrhea; call 911 for trouble breathing or swelling of the lips or tongue.",
+    "nutrition": "Protein, vitamin B12, selenium, and niacin.",
+    "tips": [
+      "Pick light tuna packed in water, labeled low-sodium or no salt added.",
+      "Albacore (white) and yellowfin tuna are FDA Good Choices: limit them to 1 serving a week. Never offer bigeye tuna.",
+      "FDA advice for ages 1 to 3: about 2 servings a week (about 1 oz each) from the Best Choices list, counting all fish together."
+    ],
+    "pairsWith": ["avocado", "pasta", "egg", "yogurt"],
+    "sources": ["fda-fish", "cdc-avoid", "aap-allergens", "aap-anaphylaxis"]
+  },
+  {
+    "id": "tilapia",
+    "name": "Tilapia",
+    "emoji": "🐟",
+    "category": "seafood",
+    "minAgeMonths": 6,
+    "allergens": ["fish"],
+    "ironRich": false,
+    "chokingRisk": "moderate",
+    "summary": "Tilapia is a mild, inexpensive white fish with a soft, flaky texture. It's on the FDA's Best Choices list for low mercury.",
+    "serve": [
+      { "age": 6, "how": "Spoon: mash flaked, cooked tilapia with breast milk, formula, or a vegetable puree. Finger food: soft, boneless flakes or a finger-shaped fish patty. Feel every flake for bones. Before age 1, offer small amounts." },
+      { "age": 9, "how": "Spoon: mix flakes into rice, mashed beans, or soft vegetables. Finger food: small, soft flakes for pincer practice." },
+      { "age": 12, "how": "Serve flaked tilapia on its own, in fish cakes, or in soft tacos with the fish broken into small pieces. A serving for ages 1 to 3 is about 1 oz (FDA)." }
+    ],
+    "choking": "Bones in fish are a choking hazard (CDC). Fillets are usually boneless, but flake the cooked fish with your fingers to check, and remove any skin.",
+    "allergyNotes": "Tilapia is a fish, one of the common food allergens. Introduce it around 6 months, starting with a small amount, and keep offering fish regularly once tolerated. Stop and call your pediatrician for rash, vomiting, or diarrhea; call 911 for trouble breathing or swelling of the lips or tongue.",
+    "nutrition": "Lean protein, vitamin B12, and selenium.",
+    "tips": [
+      "Bake or steam until opaque and flaky; season with herbs or a squeeze of lemon instead of salt.",
+      "FDA advice for ages 1 to 3: about 2 servings a week (about 1 oz each) from the Best Choices list, counting all fish together."
+    ],
+    "pairsWith": ["rice", "mango", "black-beans", "corn-tortilla"],
+    "sources": ["fda-fish", "cdc-choking", "aap-allergens", "aap-anaphylaxis"]
+  },
+  {
+    "id": "trout",
+    "name": "Trout",
+    "emoji": "🐟",
+    "category": "seafood",
+    "minAgeMonths": 6,
+    "allergens": ["fish"],
+    "ironRich": false,
+    "chokingRisk": "moderate",
+    "summary": "Trout is a tender fish with a mild flavor and plenty of omega-3 fats. Freshwater trout is on the FDA's Best Choices list for low mercury.",
+    "serve": [
+      { "age": 6, "how": "Spoon: mash flaked, cooked trout with breast milk, formula, or mashed potato. Finger food: soft flakes or a finger-shaped fish patty. Trout has many fine bones, so remove skin and bones and feel every flake. Before age 1, offer small amounts." },
+      { "age": 9, "how": "Spoon: stir flakes into mashed vegetables, rice, or pasta. Finger food: small, soft, bone-free flakes for pincer practice." },
+      { "age": 12, "how": "Serve flaked trout on its own, in fish cakes, or mixed into pasta or potatoes. A serving for ages 1 to 3 is about 1 oz (FDA)." }
+    ],
+    "choking": "Bones in fish are a choking hazard (CDC), and trout has many small, fine bones. Remove the skin and bones, then flake the cooked fish with your fingers to find any you missed.",
+    "allergyNotes": "Trout is a fish, one of the common food allergens. Introduce it around 6 months, starting with a small amount, and keep offering fish regularly once tolerated. Stop and call your pediatrician for rash, vomiting, or diarrhea; call 911 for trouble breathing or swelling of the lips or tongue.",
+    "nutrition": "Protein, omega-3 fats, vitamin B12, and vitamin D.",
+    "tips": [
+      "If family or friends caught the trout, check local fish advisories before serving it (FDA).",
+      "Smoked trout is very salty; choose fresh or plain frozen trout.",
+      "FDA advice for ages 1 to 3: about 2 servings a week (about 1 oz each) from the Best Choices list, counting all fish together."
+    ],
+    "pairsWith": ["potato", "asparagus", "green-beans"],
+    "sources": ["fda-fish", "cdc-choking", "aap-allergens", "aap-anaphylaxis"]
+  },
+  {
+    "id": "shrimp",
+    "name": "Shrimp",
+    "emoji": "🦐",
+    "category": "seafood",
+    "minAgeMonths": 6,
+    "allergens": ["shellfish"],
+    "ironRich": false,
+    "chokingRisk": "high",
+    "summary": "Shrimp has a mild, slightly sweet flavor and is on the FDA's Best Choices list for low mercury. Its firm, springy texture means it must be fully cooked and minced or finely chopped for babies and toddlers.",
+    "serve": [
+      { "age": 6, "how": "Spoon: mince or blend fully cooked shrimp very finely and stir it into a puree, mashed potato, or rice porridge. Finger food: mix minced shrimp into a soft patty and cut it into finger-shaped strips. Offer small amounts." },
+      { "age": 9, "how": "Spoon: mix finely chopped shrimp into rice, pasta, or scrambled egg. Finger food: tiny, finely chopped pieces for pincer practice, or small pieces of a soft shrimp patty." },
+      { "age": 12, "how": "Keep chopping it finely and serve it in rice, pasta, soups, or patties. Never serve whole shrimp. A serving for ages 1 to 3 is about 1 oz (FDA)." },
+      { "age": 24, "how": "Keep cutting shrimp into small pieces until at least age 4. It's firm and springy, so a whole shrimp can block the airway." }
+    ],
+    "choking": "Whole shrimp is firm, springy, and a choking risk. Cook it fully, remove the shell and tail, and mince or finely chop it; never serve shrimp whole or in large pieces.",
+    "allergyNotes": "Shrimp is a shellfish, one of the common food allergens. Introduce it around 6 months, starting with a small amount, and keep offering it regularly once tolerated. Shellfish and fish are different allergens; a reaction to one doesn't always mean a reaction to the other. Stop and call your pediatrician for rash, vomiting, or diarrhea; call 911 for trouble breathing or swelling of the lips or tongue.",
+    "nutrition": "Lean protein, vitamin B12, and selenium.",
+    "tips": [
+      "Cook until the shrimp turns pink and opaque all the way through.",
+      "Some frozen shrimp has added salt or sodium-based additives; check the ingredients.",
+      "FDA advice for ages 1 to 3: about 2 servings a week (about 1 oz each) from the Best Choices list, counting all fish and shellfish together."
+    ],
+    "pairsWith": ["rice", "zucchini", "pasta"],
+    "sources": ["fda-fish", "aap-choking", "aap-allergens", "aap-anaphylaxis"]
+  },
+  {
+    "id": "crab",
+    "name": "Crab",
+    "emoji": "🦀",
+    "category": "seafood",
+    "minAgeMonths": 6,
+    "allergens": ["shellfish"],
+    "ironRich": false,
+    "chokingRisk": "moderate",
+    "summary": "Crab meat is soft, sweet, and on the FDA's Best Choices list for low mercury. Use real, fully cooked crab and pick through it carefully for bits of shell.",
+    "serve": [
+      { "age": 6, "how": "Spoon: finely mince cooked crab and mash it into avocado, potato, or a vegetable puree. Finger food: mix minced crab into a soft patty and cut it into finger-shaped strips. Offer small amounts." },
+      { "age": 9, "how": "Spoon: stir finely chopped crab into rice, pasta, or scrambled egg. Finger food: small, soft shreds for pincer practice, or small pieces of a soft crab cake." },
+      { "age": 12, "how": "Serve finely chopped or shredded crab in pasta, rice dishes, or crab cakes. A serving for ages 1 to 3 is about 1 oz (FDA)." }
+    ],
+    "choking": "Bits of shell and cartilage hide in crab meat. Pick through it carefully with your fingers, then mince or finely shred it so there are no chewy strands or large pieces.",
+    "allergyNotes": "Crab is a shellfish, one of the common food allergens. Introduce it around 6 months, starting with a small amount, and keep offering it regularly once tolerated. Shellfish and fish are different allergens; a reaction to one doesn't always mean a reaction to the other. Stop and call your pediatrician for rash, vomiting, or diarrhea; call 911 for trouble breathing or swelling of the lips or tongue.",
+    "nutrition": "Protein, vitamin B12, zinc, and selenium.",
+    "tips": [
+      "Imitation crab is made mostly from fish, often with added salt, sugar, and starch; it isn't the same food.",
+      "Canned crab can be salty; choose low-sodium or freshly cooked crab.",
+      "FDA advice for ages 1 to 3: about 2 servings a week (about 1 oz each) from the Best Choices list, counting all fish and shellfish together."
+    ],
+    "pairsWith": ["avocado", "potato", "egg"],
+    "sources": ["fda-fish", "cdc-avoid", "aap-allergens", "aap-anaphylaxis"]
+  },
+  {
+    "id": "peanut-butter",
+    "name": "Peanut butter",
+    "emoji": "🥜",
+    "category": "nut-seed",
+    "minAgeMonths": 6,
+    "allergens": ["peanut"],
+    "ironRich": false,
+    "chokingRisk": "high",
+    "summary": "Introducing peanut early, around 6 months, may help lower the chance of peanut allergy, and smooth peanut butter is an easy way to do it. Always thin it or spread it very thinly.",
+    "serve": [
+      { "age": 6, "how": "Spoon: thin smooth peanut butter with warm water, breast milk, or formula, or stir it into a puree, yogurt, or infant cereal. Start with a small taste and build up; about 2 tsp, thinned, is an AAP example portion. Finger food: spread very thinly on toast strips." },
+      { "age": 9, "how": "Spoon: stir thinned peanut butter into oatmeal, yogurt, or mashed fruit. Finger food: spread very thinly on toast strips or soft pancake pieces." },
+      { "age": 12, "how": "Spread thinly on toast or soft bread, or thin it into a sauce for noodles or vegetables. Never offer spoonfuls or thick globs." },
+      { "age": 24, "how": "Keep spreading it thinly or mixing it into foods. Whole or chopped peanuts wait until at least age 4 (AAP)." }
+    ],
+    "choking": "Chunks or spoonfuls of peanut butter are a choking hazard (CDC) because they are thick and sticky. Always thin it or spread it in a very thin layer. Whole or chopped peanuts are not safe before age 4.",
+    "allergyNotes": "Peanut is a common food allergen, and there's no benefit to waiting. Introduce it around 6 months, once your baby has handled a few first foods, starting small and building up; once tolerated, keep offering it regularly. If your baby has severe, persistent eczema or has had an immediate allergic reaction to a food (especially egg), they are at higher risk: talk to your pediatrician first about how and when to introduce peanut. Stop and call your pediatrician for rash, vomiting, or diarrhea; call 911 for trouble breathing or swelling of the lips or tongue.",
+    "nutrition": "Protein, healthy fats, niacin, and vitamin E.",
+    "tips": [
+      "Pick smooth peanut butter with no added sugar and little or no salt; skip honey-sweetened kinds before 12 months.",
+      "Offer the first tastes at home, at a time when you can watch your baby afterward.",
+      "Stir natural peanut butter well; the thick layer at the bottom of the jar is extra sticky."
+    ],
+    "pairsWith": ["banana", "oats", "apple", "yogurt"],
+    "sources": ["aap-allergens", "cdc-choking", "aap-choking", "cdc-avoid", "aap-anaphylaxis"]
+  },
+  {
+    "id": "almond-butter",
+    "name": "Almond butter",
+    "emoji": "🌰",
+    "category": "nut-seed",
+    "minAgeMonths": 6,
+    "allergens": ["tree-nut"],
+    "ironRich": false,
+    "chokingRisk": "high",
+    "summary": "Almond butter is a mild, slightly sweet way to introduce tree nuts. Like any nut butter, it must be thinned or spread very thinly.",
+    "serve": [
+      { "age": 6, "how": "Spoon: thin smooth almond butter with warm water, breast milk, or formula, or stir it into a puree, yogurt, or infant cereal. Start with a small taste and build up. Finger food: spread very thinly on toast strips." },
+      { "age": 9, "how": "Spoon: stir thinned almond butter into oatmeal, yogurt, or mashed fruit. Finger food: spread very thinly on toast strips or soft pancake pieces." },
+      { "age": 12, "how": "Spread thinly on toast, or blend into smoothies or sauces. Never offer spoonfuls or thick globs. Whole or chopped almonds wait until at least age 4 (AAP)." }
+    ],
+    "choking": "Chunks or spoonfuls of nut butter are a choking hazard (CDC). Almond butter is often thick and grainy, so thin it well or spread it in a very thin layer.",
+    "allergyNotes": "Almond is a tree nut, a common food allergen. Introduce it around 6 months, starting small, and keep offering it regularly once tolerated. A child can react to one tree nut and not others, so introduce each one on its own. If your baby has severe eczema or has had an immediate reaction to a food (especially egg), talk to your pediatrician first about introducing allergenic foods. Stop and call your pediatrician for rash, vomiting, or diarrhea; call 911 for trouble breathing or swelling of the lips or tongue.",
+    "nutrition": "Healthy fats, vitamin E, magnesium, and some calcium.",
+    "tips": [
+      "Choose smooth almond butter made from just almonds, with no added sugar and little or no salt.",
+      "Stir the jar well before using; the oil separates and the bottom can get very thick."
+    ],
+    "pairsWith": ["pear", "oats", "banana"],
+    "sources": ["aap-allergens", "cdc-choking", "aap-choking", "aap-anaphylaxis"]
+  },
+  {
+    "id": "cashew-butter",
+    "name": "Cashew butter",
+    "emoji": "🌰",
+    "category": "nut-seed",
+    "minAgeMonths": 6,
+    "allergens": ["tree-nut"],
+    "ironRich": false,
+    "chokingRisk": "high",
+    "summary": "Cashew butter is creamy and mild, which makes it one of the easier tree-nut butters to introduce. Thin it or spread it very thinly.",
+    "serve": [
+      { "age": 6, "how": "Spoon: thin smooth cashew butter with warm water, breast milk, or formula, or stir it into a fruit or vegetable puree. Start with a small taste and build up. Finger food: spread very thinly on toast strips." },
+      { "age": 9, "how": "Spoon: stir thinned cashew butter into oatmeal, yogurt, or mashed sweet potato. Finger food: spread very thinly on toast strips or soft pancake pieces." },
+      { "age": 12, "how": "Spread thinly on toast, or thin it into a creamy sauce for pasta or vegetables. Never offer spoonfuls or thick globs. Whole or chopped cashews wait until at least age 4 (AAP)." }
+    ],
+    "choking": "Chunks or spoonfuls of nut butter are a choking hazard (CDC). Thin cashew butter or spread it in a very thin layer, never in thick dollops.",
+    "allergyNotes": "Cashew is a tree nut, a common food allergen. Introduce it around 6 months, starting small, and keep offering it regularly once tolerated. A child can react to one tree nut and not others, so introduce each one on its own. If your baby has severe eczema or has had an immediate reaction to a food (especially egg), talk to your pediatrician first about introducing allergenic foods. Stop and call your pediatrician for rash, vomiting, or diarrhea; call 911 for trouble breathing or swelling of the lips or tongue.",
+    "nutrition": "Healthy fats, copper, magnesium, and zinc.",
+    "tips": [
+      "Choose smooth cashew butter made from just cashews, with no added sugar and little or no salt.",
+      "Its mild flavor blends easily into savory foods like sauces and mashed vegetables."
+    ],
+    "pairsWith": ["mango", "oats", "sweet-potato"],
+    "sources": ["aap-allergens", "cdc-choking", "aap-choking", "aap-anaphylaxis"]
+  },
+  {
+    "id": "walnut",
+    "name": "Ground walnuts",
+    "emoji": "🌰",
+    "category": "nut-seed",
+    "minAgeMonths": 6,
+    "allergens": ["tree-nut"],
+    "ironRich": false,
+    "chokingRisk": "high",
+    "summary": "Finely ground walnuts are an easy way to introduce tree nuts and add healthy fats to your baby's food. Whole or chopped walnuts are a choking hazard and wait until at least age 4.",
+    "serve": [
+      { "age": 6, "how": "Spoon: grind walnuts to a fine powder and stir a small amount into a puree, yogurt, or infant cereal. Finger food: roll slippery soft foods, like ripe banana or avocado spears, in the ground walnuts for better grip." },
+      { "age": 9, "how": "Spoon: stir finely ground walnuts into oatmeal, yogurt, or mashed fruit. Finger food: bake ground walnuts into soft pancakes or muffins, cut to size." },
+      { "age": 12, "how": "Keep using finely ground walnuts in oatmeal, baked goods, and sauces, or spread smooth walnut butter thinly on toast. No whole or chopped walnuts until at least age 4 (AAP)." }
+    ],
+    "choking": "Whole and chopped nuts are a choking hazard (CDC), and the AAP advises waiting until at least age 4 to offer them. Grind walnuts to a fine powder with no pieces left, and skip baked goods that contain chopped nuts.",
+    "allergyNotes": "Walnut is a tree nut, a common food allergen. Introduce it around 6 months, starting small, and keep offering it regularly once tolerated. A child can react to one tree nut and not others, so introduce each one on its own. If your baby has severe eczema or has had an immediate reaction to a food (especially egg), talk to your pediatrician first about introducing allergenic foods. Stop and call your pediatrician for rash, vomiting, or diarrhea; call 911 for trouble breathing or swelling of the lips or tongue.",
+    "nutrition": "Healthy fats, including more plant omega-3 (ALA) than most nuts, plus copper and manganese.",
+    "tips": [
+      "Grind walnuts in a clean coffee or spice grinder, then rub the powder between your fingers to make sure no pieces remain.",
+      "Store ground walnuts in the fridge or freezer so they don't go rancid."
+    ],
+    "pairsWith": ["oats", "banana", "yogurt"],
+    "sources": ["aap-allergens", "cdc-choking", "aap-choking", "aap-anaphylaxis"]
+  },
+  {
+    "id": "tahini",
+    "name": "Tahini",
+    "emoji": "🫙",
+    "category": "nut-seed",
+    "minAgeMonths": 6,
+    "allergens": ["sesame"],
+    "ironRich": false,
+    "chokingRisk": "high",
+    "summary": "Tahini is a smooth paste of ground sesame seeds and an easy way to introduce sesame. It's often runnier than nut butters, but it still needs to be thinned or spread thinly.",
+    "serve": [
+      { "age": 6, "how": "Spoon: stir a small amount into a vegetable puree, yogurt, or infant cereal, or thin it with warm water. Finger food: spread very thinly on toast strips, or drizzle thinned tahini over soft roasted vegetable spears." },
+      { "age": 9, "how": "Spoon: mix into mashed chickpeas, mashed eggplant, or yogurt. Finger food: spread thinly on toast strips, or use thinned tahini as a dip for soft vegetables." },
+      { "age": 12, "how": "Use it in hummus, sauces, and dressings, or spread it thinly on toast. Never offer spoonfuls or thick globs." }
+    ],
+    "choking": "Chunks or spoonfuls of seed butter are a choking hazard (CDC). Stir the jar well, since the paste at the bottom can be very thick, and thin it before serving. Skip whole sesame seeds and breads or crackers topped with seeds.",
+    "allergyNotes": "Sesame is a common food allergen. Introduce it around 6 months, starting small, and keep offering it regularly once tolerated. If your baby has severe eczema or has had an immediate reaction to a food (especially egg), talk to your pediatrician first about introducing allergenic foods. Stop and call your pediatrician for rash, vomiting, or diarrhea; call 911 for trouble breathing or swelling of the lips or tongue.",
+    "nutrition": "Healthy fats, copper, and some calcium and iron.",
+    "tips": [
+      "Choose plain tahini made from just sesame seeds, with no added salt.",
+      "Tahini can taste bitter on its own; mixing it into yogurt or sweet potato softens the flavor."
+    ],
+    "pairsWith": ["chickpeas", "eggplant", "yogurt", "carrot"],
+    "sources": ["aap-allergens", "cdc-choking", "aap-anaphylaxis"]
+  },
+  {
+    "id": "sunflower-seed-butter",
+    "name": "Sunflower seed butter",
+    "emoji": "🌻",
+    "category": "nut-seed",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "high",
+    "summary": "Sunflower seed butter is a nut-free spread with a texture much like peanut butter. It's handy when you want a nut-free option, as long as you thin it or spread it very thinly.",
+    "serve": [
+      { "age": 6, "how": "Spoon: thin smooth sunflower seed butter with warm water, breast milk, or formula, or stir it into a puree, yogurt, or infant cereal. Finger food: spread very thinly on toast strips." },
+      { "age": 9, "how": "Spoon: stir thinned sunflower seed butter into oatmeal or mashed fruit. Finger food: spread very thinly on toast strips or soft pancake pieces." },
+      { "age": 12, "how": "Spread thinly on toast or soft bread, or blend into smoothies or sauces. Never offer spoonfuls or thick globs." }
+    ],
+    "choking": "Chunks or spoonfuls of seed butter are a choking hazard (CDC). Thin it or spread it in a very thin layer. Whole sunflower seeds are a choking hazard too.",
+    "allergyNotes": "Sunflower seed is not one of the nine major food allergens, but seed allergies do happen, so start with a small amount and watch your baby afterward. Some brands are made on equipment shared with peanuts or tree nuts; check the label if your child must avoid them. Stop and call your pediatrician for rash, vomiting, or diarrhea; call 911 for trouble breathing or swelling of the lips or tongue.",
+    "nutrition": "Healthy fats, vitamin E, magnesium, and selenium.",
+    "tips": [
+      "Many brands add sugar and salt; look for one made from just sunflower seeds, or the one lowest in both.",
+      "Baked with baking soda or baking powder, sunflower seed butter can turn the inside of foods green. It's a harmless reaction."
+    ],
+    "pairsWith": ["banana", "apple", "bread"],
+    "sources": ["cdc-choking", "cdc-avoid", "aap-anaphylaxis"]
+  },
+  {
+    "id": "chia-seeds",
+    "name": "Chia seeds",
+    "emoji": "🌱",
+    "category": "nut-seed",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "moderate",
+    "summary": "Chia seeds soak up liquid and turn into a soft gel, which adds fiber and plant omega-3 fats to your baby's food. Always serve them fully soaked into a gel or finely ground, never dry.",
+    "serve": [
+      { "age": 6, "how": "Spoon: soak chia in breast milk, formula, or water until it forms a thick gel with no dry seeds, then stir a small amount into a puree, yogurt, or infant cereal. Finger food: roll soft finger foods, like ripe banana spears, in finely ground chia for grip." },
+      { "age": 9, "how": "Spoon: offer chia pudding made by soaking the seeds in breast milk, formula, or plain yogurt, mixed with mashed fruit. Finger food: stir soaked chia into pancake or muffin batter." },
+      { "age": 12, "how": "Mix soaked chia into oatmeal, yogurt, smoothies, or baked goods. Keep serving it soaked or ground, never as dry seeds." }
+    ],
+    "choking": "Seeds are on the CDC choking-hazard list, and dry chia swells when it meets liquid. Soak chia until it's a thick gel with no dry seeds left (at least 15 minutes), or grind it finely; never offer dry seeds or spoonfuls of dry chia.",
+    "allergyNotes": "Chia is not one of the nine major food allergens, but seed allergies do happen, so start with a small amount and watch your baby afterward. Stop and call your pediatrician for rash, vomiting, or diarrhea; call 911 for trouble breathing or swelling of the lips or tongue.",
+    "nutrition": "Fiber and plant omega-3 fats (ALA), plus some calcium.",
+    "tips": [
+      "A common soaking ratio is about 1 tablespoon of chia to 3-4 tablespoons of liquid.",
+      "Chia is high in fiber, so start with small amounts."
+    ],
+    "pairsWith": ["yogurt", "raspberry", "oats", "mango"],
+    "sources": ["cdc-choking", "aap-anaphylaxis"]
+  },
+  {
+    "id": "hemp-seeds",
+    "name": "Hemp seeds",
+    "emoji": "🌿",
+    "category": "nut-seed",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "moderate",
+    "summary": "Hulled hemp seeds (hemp hearts) are soft, with a mild, nutty flavor, and add protein and healthy fats to your baby's food. Grind them finely before serving.",
+    "serve": [
+      { "age": 6, "how": "Spoon: grind hemp hearts finely and stir a small amount into a puree, yogurt, or infant cereal. Finger food: roll slippery soft foods, like ripe banana or avocado spears, in ground hemp seeds for better grip." },
+      { "age": 9, "how": "Spoon: stir ground hemp seeds into oatmeal, yogurt, or mashed vegetables. Finger food: add them to soft pancake or muffin batter, then cut to size." },
+      { "age": 12, "how": "Keep grinding them, and mix them into oatmeal, smoothies, sauces, or baked goods." }
+    ],
+    "choking": "Whole seeds are on the CDC choking-hazard list. Grind hemp seeds finely before serving, and don't sprinkle whole seeds on finger foods.",
+    "allergyNotes": "Hemp is not one of the nine major food allergens, but seed allergies do happen, so start with a small amount and watch your baby afterward. Stop and call your pediatrician for rash, vomiting, or diarrhea; call 911 for trouble breathing or swelling of the lips or tongue.",
+    "nutrition": "Protein, healthy fats (including plant omega-3 ALA), and magnesium.",
+    "tips": [
+      "Buy hulled hemp seeds (hemp hearts) sold as food; whole, unhulled seeds have a hard shell.",
+      "Store them in the fridge so the fats don't go rancid."
+    ],
+    "pairsWith": ["oats", "avocado", "banana"],
+    "sources": ["cdc-choking", "aap-anaphylaxis"]
+  },
+  {
+    "id": "flaxseed",
+    "name": "Flaxseed",
+    "emoji": "🌾",
+    "category": "nut-seed",
+    "minAgeMonths": 6,
+    "allergens": [],
+    "ironRich": false,
+    "chokingRisk": "moderate",
+    "summary": "Ground flaxseed (flaxseed meal) is an easy way to add fiber and plant omega-3 fats to cereals, purees, and baked goods. Always use it ground; whole flaxseeds are hard to digest and a choking hazard.",
+    "serve": [
+      { "age": 6, "how": "Spoon: stir a small amount of ground flaxseed into a puree, yogurt, or infant cereal. Finger food: roll slippery soft foods, like ripe banana or avocado spears, in ground flaxseed for better grip." },
+      { "age": 9, "how": "Spoon: mix ground flaxseed into oatmeal, yogurt, or mashed fruit. Finger food: bake it into soft pancakes or muffins, cut to size." },
+      { "age": 12, "how": "Keep using it ground in oatmeal, smoothies, and baked goods." }
+    ],
+    "choking": "Whole seeds are on the CDC choking-hazard list. Use ground flaxseed only, and skip breads or crackers topped with whole seeds.",
+    "allergyNotes": "Flax is not one of the nine major food allergens, but seed allergies do happen, so start with a small amount and watch your baby afterward. Stop and call your pediatrician for rash, vomiting, or diarrhea; call 911 for trouble breathing or swelling of the lips or tongue.",
+    "nutrition": "Fiber and plant omega-3 fats (ALA).",
+    "tips": [
+      "Buy flaxseed already ground, or grind whole seeds in a clean coffee or spice grinder.",
+      "Store ground flaxseed in the fridge or freezer so it stays fresh.",
+      "Flax is high in fiber, so start with small amounts."
+    ],
+    "pairsWith": ["oats", "blueberry", "yogurt"],
+    "sources": ["cdc-choking", "aap-anaphylaxis"]
+  }
+]

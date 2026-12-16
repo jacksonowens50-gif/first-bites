@@ -1,0 +1,272 @@
+[
+  {
+    "id": "iron-cereal-strawberry",
+    "name": "Iron cereal with strawberry mash",
+    "emoji": "🍓",
+    "minAgeMonths": 6,
+    "foods": ["infant-cereal", "strawberry"],
+    "how": "Stir iron-fortified infant cereal into warm breast milk or formula until smooth. Hull a few ripe strawberries, mash them well with a fork, and swirl them in. The vitamin C in strawberries helps your baby absorb the iron in the cereal. Serve on a spoon, or let your baby dip their fingers in.",
+    "sources": ["cdc-iron", "cdc-solids"]
+  },
+  {
+    "id": "egg-strips-avocado",
+    "name": "Egg strips with avocado",
+    "emoji": "🍳",
+    "minAgeMonths": 6,
+    "foods": ["egg", "avocado"],
+    "how": "Whisk one egg and pour it into a lightly oiled pan over low heat. Cook until set, flip, and cook until no runny egg is left. Cut into finger-length strips. Serve with thick spears of ripe avocado that squish easily between your fingers. For spoon feeding, mash the egg into the avocado. Once egg is tolerated, keep offering it regularly.",
+    "sources": ["aap-allergens", "aap-blw"]
+  },
+  {
+    "id": "peanut-butter-banana-oatmeal",
+    "name": "Peanut butter banana oatmeal",
+    "emoji": "🍌",
+    "minAgeMonths": 6,
+    "foods": ["oats", "peanut-butter", "banana"],
+    "how": "Cook quick oats in water until very soft, then blend until smooth. While it's warm, stir in about 2 teaspoons of smooth peanut butter until it melts in completely, with no lumps. Mash in half a ripe banana for natural sweetness. Never offer peanut butter in chunks or by the spoonful.",
+    "sources": ["aap-allergens", "cdc-choking"]
+  },
+  {
+    "id": "salmon-sweet-potato-mash",
+    "name": "Salmon and sweet potato mash",
+    "emoji": "🐟",
+    "minAgeMonths": 6,
+    "foods": ["salmon", "sweet-potato"],
+    "how": "Prick a sweet potato and microwave it until very soft, about 5 to 8 minutes. Meanwhile, poach a small piece of salmon in simmering water until it is cooked through and flakes easily. Remove the skin and check carefully for bones. Mash a small amount of salmon into the sweet potato, thinning with breast milk or formula.",
+    "sources": ["fda-fish", "cdc-choking"]
+  },
+  {
+    "id": "red-lentil-tomato-mash",
+    "name": "Red lentil and tomato mash",
+    "emoji": "🍲",
+    "minAgeMonths": 6,
+    "foods": ["lentils", "tomato", "carrot"],
+    "how": "Rinse 1/2 cup of red lentils. Simmer them with a finely diced carrot, a can of no-salt-added diced tomatoes, and a cup of water until the lentils fall apart and the carrot is fork-soft, about 15 minutes. Blend or mash until smooth. Tomatoes add vitamin C, which helps your baby absorb the iron in lentils. Freeze extra portions in an ice cube tray.",
+    "sources": ["cdc-iron", "cdc-avoid"]
+  },
+  {
+    "id": "yogurt-mango-swirl",
+    "name": "Yogurt with mango swirl",
+    "emoji": "🥭",
+    "minAgeMonths": 6,
+    "foods": ["yogurt", "mango"],
+    "how": "Spoon plain, unsweetened yogurt into a bowl. Mash very ripe mango, fresh or thawed frozen, until smooth and swirl it through. The fruit adds natural sweetness, so you can skip flavored yogurts with added sugar. For finger food, offer a long, thick strip of very ripe mango on the side.",
+    "sources": ["cdc-avoid", "aap-blw"]
+  },
+  {
+    "id": "tofu-fingers-broccoli",
+    "name": "Tofu fingers with soft broccoli",
+    "emoji": "🥦",
+    "minAgeMonths": 6,
+    "foods": ["tofu", "broccoli"],
+    "how": "Cut firm tofu into finger-length strips and warm them in a lightly oiled pan for a few minutes so they are easier to grip. Steam broccoli florets, leaving some stem as a handle, until very soft, about 6 to 8 minutes. Broccoli's vitamin C helps your baby absorb the iron in tofu. Mash both for spoon feeding if you prefer.",
+    "sources": ["cdc-iron", "aap-blw"]
+  },
+  {
+    "id": "hummus-toast-fingers-kiwi",
+    "name": "Hummus toast fingers with kiwi",
+    "emoji": "🥝",
+    "minAgeMonths": 6,
+    "foods": ["bread", "hummus", "kiwi"],
+    "how": "Lightly toast bread that has no seeds, nut pieces, or whole grain kernels, and cut it into finger-width strips. Spread on a thin layer of smooth, low-salt hummus. Peel a ripe, soft kiwi and cut it into long wedges. Kiwi's vitamin C helps your baby absorb the iron in the chickpeas. Thin extra hummus with water for a spoonable dip.",
+    "sources": ["cdc-iron", "cdc-choking", "aap-allergens"]
+  },
+  {
+    "id": "beef-butternut-mash",
+    "name": "Beef and butternut squash mash",
+    "emoji": "🥩",
+    "minAgeMonths": 6,
+    "foods": ["beef", "butternut-squash"],
+    "how": "Brown a little ground beef in a pan, breaking it into tiny crumbles, until no pink remains. Drain off the fat. Microwave or steam frozen butternut squash cubes until very soft. Blend the beef and squash with a splash of water, breast milk, or formula until smooth and moist. Beef has the kind of iron the body absorbs best, and iron needs jump around 6 months.",
+    "sources": ["cdc-iron", "ods-iron", "cdc-choking"]
+  },
+  {
+    "id": "almond-butter-papaya-cereal",
+    "name": "Almond butter cereal with papaya",
+    "emoji": "🥣",
+    "minAgeMonths": 6,
+    "foods": ["infant-cereal", "almond-butter", "papaya"],
+    "how": "Mix iron-fortified infant cereal with warm breast milk or formula. Stir in 1 to 2 teaspoons of smooth almond butter until fully blended, with no lumps. Scoop out ripe papaya, remove every seed, and mash it smooth before folding it in. Papaya's vitamin C helps your baby absorb the iron in the cereal. Never serve nut butter in chunks or by the spoonful.",
+    "sources": ["aap-allergens", "cdc-choking", "cdc-iron"]
+  },
+  {
+    "id": "ricotta-pea-pasta",
+    "name": "Ricotta and pea pasta",
+    "emoji": "🍝",
+    "minAgeMonths": 9,
+    "foods": ["pasta", "peas", "ricotta"],
+    "how": "Cook small pasta shapes in unsalted water until soft, adding frozen peas for the last 3 minutes. Drain, saving a splash of the cooking water. Squash every pea with a fork so none stay whole. Stir in a few spoonfuls of ricotta and loosen with the cooking water until creamy. Your baby can pick up the pasta pieces or eat it from a spoon.",
+    "sources": ["cdc-choking", "cdc-avoid"]
+  },
+  {
+    "id": "cod-potato-broccoli",
+    "name": "Flaky cod with potato and broccoli",
+    "emoji": "🥔",
+    "minAgeMonths": 9,
+    "foods": ["cod", "potato", "broccoli"],
+    "how": "Boil small potato cubes until tender, about 10 minutes, adding small broccoli florets for the last 5. Poach a small piece of cod in simmering water until it is opaque and flakes easily. Remove any skin and check carefully for bones. Mash the potato roughly with breast milk, formula, or water, chop the broccoli into small soft pieces, and flake in the cod.",
+    "sources": ["fda-fish", "cdc-choking"]
+  },
+  {
+    "id": "black-bean-mango-quinoa",
+    "name": "Black bean and mango quinoa",
+    "emoji": "🫘",
+    "minAgeMonths": 9,
+    "foods": ["quinoa", "black-beans", "mango"],
+    "how": "Rinse quinoa and simmer it in twice as much water until soft, about 15 minutes, or use leftovers. Rinse canned no-salt-added black beans, warm them, and mash or flatten every bean. Chop ripe mango into soft pieces no bigger than 1/2 inch. Mix everything together. Mango's vitamin C helps your baby absorb the iron in the beans.",
+    "sources": ["cdc-iron", "cdc-choking", "aap-choking"]
+  },
+  {
+    "id": "edamame-avocado-toast",
+    "name": "Edamame avocado toast",
+    "emoji": "🥑",
+    "minAgeMonths": 9,
+    "foods": ["edamame", "avocado", "bread"],
+    "how": "Boil frozen shelled edamame until very soft, about 5 to 8 minutes. Mash or blend with a ripe avocado until no whole beans remain. Spread on lightly toasted bread with no seeds or whole grain kernels, then cut into strips or small squares. Edamame are young soybeans, so this is an easy way to keep soy in your baby's diet.",
+    "sources": ["cdc-choking", "aap-allergens"]
+  },
+  {
+    "id": "peanut-butter-raspberry-toast",
+    "name": "Peanut butter toast with smashed raspberries",
+    "emoji": "🍞",
+    "minAgeMonths": 9,
+    "foods": ["bread", "peanut-butter", "raspberry"],
+    "how": "Lightly toast bread with no seeds or whole grain kernels. Spread on a very thin layer of smooth peanut butter, thinned with a little warm water if it's thick. Smash a few ripe raspberries with a fork and spread them on top, like a no-sugar jam. Cut into strips or small squares. Never offer peanut butter in chunks or by the spoonful.",
+    "sources": ["aap-allergens", "cdc-choking"]
+  },
+  {
+    "id": "walnut-peach-yogurt",
+    "name": "Peach yogurt with ground walnuts",
+    "emoji": "🍑",
+    "minAgeMonths": 9,
+    "foods": ["yogurt", "peach", "walnut"],
+    "how": "Grind a few walnut halves in a blender or spice grinder until they become a fine powder with no pieces left. Stir about a teaspoon into plain, unsweetened yogurt. Peel a ripe, soft peach, or thaw frozen slices, and chop it into pieces no bigger than 1/2 inch. Fold the peach in or serve it on the side. Never serve whole or chopped nuts.",
+    "sources": ["aap-allergens", "cdc-choking", "aap-choking"]
+  },
+  {
+    "id": "chicken-squash-couscous",
+    "name": "Chicken and squash couscous",
+    "emoji": "🍗",
+    "minAgeMonths": 9,
+    "foods": ["chicken", "couscous", "butternut-squash"],
+    "how": "Cut a boneless, skinless chicken thigh into small pieces, trim off the fat, and simmer in water until cooked through with no pink, about 10 minutes. Microwave frozen butternut squash cubes until soft. Pour an equal amount of boiling water over couscous, cover, and wait 5 minutes. Finely chop or shred the chicken, roughly mash the squash, and stir everything together.",
+    "sources": ["cdc-choking"]
+  },
+  {
+    "id": "banana-oat-pancakes",
+    "name": "Banana oat pancakes",
+    "emoji": "🥞",
+    "minAgeMonths": 9,
+    "foods": ["oats", "banana", "egg"],
+    "how": "Blend 1 ripe banana, 1 egg, and 1/4 cup of oats until smooth. Cook small spoonfuls in a lightly oiled pan over medium-low heat, about 2 minutes per side, until cooked through with no wet batter in the middle. Cut into strips or small pieces. Skip syrup and sugar; the banana makes them sweet. Leftovers freeze well.",
+    "sources": ["aap-allergens", "cdc-avoid"]
+  },
+  {
+    "id": "chickpea-cauliflower-tahini-mash",
+    "name": "Chickpea and cauliflower tahini mash",
+    "emoji": "🧆",
+    "minAgeMonths": 9,
+    "foods": ["chickpeas", "cauliflower", "tahini"],
+    "how": "Steam or microwave cauliflower florets until very soft, about 8 minutes. Rinse canned no-salt-added chickpeas and mash them with the cauliflower until no whole chickpeas remain. Stir in a teaspoon of tahini and a splash of water so it's creamy, with no thick globs. Leave it a little lumpy for chewing practice. Cauliflower's vitamin C helps your baby absorb the iron in chickpeas.",
+    "sources": ["cdc-iron", "cdc-choking", "aap-allergens"]
+  },
+  {
+    "id": "crab-zucchini-polenta",
+    "name": "Creamy polenta with crab and zucchini",
+    "emoji": "🦀",
+    "minAgeMonths": 9,
+    "foods": ["polenta", "crab", "zucchini"],
+    "how": "Cook quick-cooking polenta in unsalted water, stirring in finely grated zucchini so it softens as it cooks, about 5 minutes. Fold in a spoonful of cooked crab meat that you have picked through for shell pieces and flaked finely. Use real crab, not imitation crab. If it's canned, choose lower-sodium and rinse it. Serve warm from a spoon.",
+    "sources": ["aap-allergens", "cdc-avoid", "fda-fish"]
+  },
+  {
+    "id": "french-toast-blueberries",
+    "name": "French toast fingers with blueberries",
+    "emoji": "🫐",
+    "minAgeMonths": 12,
+    "foods": ["bread", "egg", "cows-milk", "blueberry"],
+    "how": "Whisk 1 egg with 2 tablespoons of milk and a pinch of cinnamon. Soak a slice of bread with no seeds or whole grain kernels, then cook it in a lightly oiled pan until golden and set all the way through, with no wet egg. Cut into strips. Serve with blueberries cut into quarters or squashed flat. Skip the syrup; the berries add sweetness.",
+    "sources": ["cdc-choking", "cdc-avoid"]
+  },
+  {
+    "id": "tofu-pepper-spinach-scramble",
+    "name": "Tofu scramble with peppers and spinach",
+    "emoji": "🫑",
+    "minAgeMonths": 12,
+    "foods": ["tofu", "bell-pepper", "spinach"],
+    "how": "Sauté finely diced bell pepper in a little oil until very soft, about 5 minutes. Crumble in firm tofu, add a handful of chopped spinach, and cook until the spinach wilts. Season with a pinch of turmeric or garlic powder instead of salt. Keep pieces small and soft. Bell pepper's vitamin C helps your toddler absorb the iron in tofu and spinach.",
+    "sources": ["cdc-iron", "cdc-avoid"]
+  },
+  {
+    "id": "tuna-melt-fingers",
+    "name": "Tuna melt fingers",
+    "emoji": "🥪",
+    "minAgeMonths": 12,
+    "foods": ["bread", "canned-light-tuna", "yogurt", "cheddar-cheese"],
+    "how": "Drain a can of light tuna packed in water, choosing no-salt-added if you can. Mix about 1 ounce, one toddler serving, with a spoonful of plain yogurt. Spread on bread with no seeds or whole grain kernels, sprinkle with grated cheddar, and toast until the cheese melts. Cool and cut into strips. Light tuna is an FDA Best Choice fish. Refrigerate leftover tuna.",
+    "sources": ["fda-fish", "cdc-avoid", "cdc-choking"]
+  },
+  {
+    "id": "sardine-tomato-pasta",
+    "name": "Sardine and tomato pasta",
+    "emoji": "🍅",
+    "minAgeMonths": 12,
+    "foods": ["pasta", "sardine", "tomato"],
+    "how": "Cook small pasta shapes in unsalted water. Meanwhile, warm no-salt-added crushed tomatoes in a pan with a little oil and garlic. Mash in skinless, boneless sardines canned in water, low-sodium if possible, checking for stray bones. Toss with the pasta. Sardines are an FDA Best Choice fish and rich in iron. A toddler serving of fish is about 1 ounce.",
+    "sources": ["fda-fish", "cdc-avoid", "cdc-choking"]
+  },
+  {
+    "id": "shrimp-egg-fried-rice",
+    "name": "Shrimp and egg fried rice",
+    "emoji": "🦐",
+    "minAgeMonths": 12,
+    "foods": ["rice", "shrimp", "egg", "peas"],
+    "how": "Scramble an egg in a lightly oiled pan until fully set, then set it aside. Cook a few peeled, deveined shrimp until pink and opaque all the way through, then chop them finely. Stir-fry cold rice that was refrigerated soon after cooking with frozen peas until hot, lightly squashing the peas. Mix everything together. Skip soy sauce, which is very salty.",
+    "sources": ["cdc-choking", "cdc-avoid", "aap-allergens"]
+  },
+  {
+    "id": "cashew-chicken-cauliflower",
+    "name": "Creamy cashew chicken with cauliflower",
+    "emoji": "🥘",
+    "minAgeMonths": 12,
+    "foods": ["chicken", "cashew-butter", "tomato", "cauliflower"],
+    "how": "Cut a boneless, skinless chicken thigh into small pieces and trim the fat. Simmer with no-salt-added canned tomatoes and small cauliflower florets for about 12 minutes, until the chicken is cooked through and the cauliflower is very soft. Stir in 1 to 2 tablespoons of smooth cashew butter for a creamy sauce. Add mild cumin if you like. Chop everything to 1/2 inch or smaller.",
+    "sources": ["aap-allergens", "cdc-choking", "aap-choking"]
+  },
+  {
+    "id": "black-bean-cheese-quesadilla",
+    "name": "Black bean and cheese quesadilla",
+    "emoji": "🧀",
+    "minAgeMonths": 12,
+    "foods": ["corn-tortilla", "black-beans", "cheddar-cheese", "bell-pepper"],
+    "how": "Mash rinsed no-salt-added black beans until no whole beans remain. Spread on a corn tortilla, add a little grated cheddar and finely diced bell pepper sautéed until soft, then top with a second tortilla. Cook in a dry pan until the cheese melts, flipping once. Cool and cut into thin strips. Bell pepper's vitamin C helps your toddler absorb the iron in beans.",
+    "sources": ["cdc-iron", "cdc-choking", "cdc-avoid"]
+  },
+  {
+    "id": "turkey-sweet-potato-kale-hash",
+    "name": "Turkey, sweet potato and kale hash",
+    "emoji": "🍠",
+    "minAgeMonths": 12,
+    "foods": ["turkey", "sweet-potato", "kale"],
+    "how": "Microwave sweet potato cut into 1/2-inch cubes with a splash of water, covered, until soft, about 5 minutes. Brown ground turkey in a pan, breaking it into small crumbles, until no pink remains. Add finely chopped kale, stems removed, and cook until very soft. Stir in the sweet potato. Turkey has the kind of iron the body absorbs best.",
+    "sources": ["cdc-iron", "aap-choking", "cdc-choking"]
+  },
+  {
+    "id": "tilapia-mango-tacos",
+    "name": "Soft tilapia tacos with mango",
+    "emoji": "🌮",
+    "minAgeMonths": 18,
+    "foods": ["tilapia", "corn-tortilla", "mango", "avocado"],
+    "how": "Cook a tilapia fillet in a lightly oiled pan for about 3 minutes per side, until it flakes easily. Flake it and check for bones. Warm small corn tortillas, spread with mashed avocado, and top with the fish and finely diced ripe mango. Fold into a small taco, or cut into strips if folding is tricky. A toddler serving of fish is about 1 ounce.",
+    "sources": ["fda-fish", "cdc-choking"]
+  },
+  {
+    "id": "peanut-sesame-pasta-edamame",
+    "name": "Peanut sesame pasta with edamame",
+    "emoji": "🥜",
+    "minAgeMonths": 12,
+    "foods": ["pasta", "peanut-butter", "tahini", "edamame"],
+    "how": "Cook small pasta shapes in unsalted water, adding frozen shelled edamame for the last 5 minutes. Whisk 1 tablespoon each of smooth peanut butter and tahini with warm water until thin and pourable. Drain, mash or flatten every edamame bean, then toss everything with the sauce. Skip soy sauce, which is very salty. Serve on a spoon or let your toddler pick up pieces.",
+    "sources": ["aap-allergens", "cdc-choking", "cdc-avoid"]
+  }
+]
