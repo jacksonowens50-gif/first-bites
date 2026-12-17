@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { InstallBanner } from '../components/InstallBanner'
 import { ALLERGEN_LABELS } from '../data/foods'
 import { SOURCES } from '../data/sources'
 import { ALLERGENS, type Allergen } from '../data/types'
@@ -156,6 +157,8 @@ export function Settings() {
           </ul>
         )}
       </section>
+
+      <InstallBanner variant="settings" />
 
       <section className="card">
         <h2>Backup</h2>

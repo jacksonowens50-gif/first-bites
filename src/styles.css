@@ -140,6 +140,38 @@ ul {
   background: var(--red-soft);
 }
 
+/* Install banner (Home) and install card (Settings) */
+.install {
+  background: var(--green-soft);
+  border: 1px solid var(--green);
+  border-radius: var(--radius);
+  padding: 12px 14px;
+}
+ol.steps {
+  padding-left: 22px;
+  margin: 6px 0;
+}
+ol.steps li {
+  margin: 6px 0;
+}
+.share-icon {
+  width: 1.2em;
+  height: 1.2em;
+  vertical-align: -0.25em;
+  color: var(--green);
+}
+.url {
+  display: block;
+  margin: 8px 0;
+  padding: 6px 8px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-size: 0.85rem;
+  word-break: break-all;
+  user-select: all;
+}
+
 .hero,
 .page-head {
   display: flex;

@@ -5,6 +5,7 @@ import { babyMonths, seededShuffle, suitsAge } from '../lib/baby'
 import { ageLabel, relativeDay, todayISO } from '../lib/dates'
 import { href } from '../lib/router'
 import { allergenStatuses, useStore } from '../store'
+import { InstallBanner } from '../components/InstallBanner'
 import type { LogSheetInit } from '../components/LogSheet'
 
 export function Home({ openLog }: { openLog: (init?: LogSheetInit) => void }) {
@@ -54,6 +55,8 @@ export function Home({ openLog }: { openLog: (init?: LogSheetInit) => void }) {
           ⚙️
         </a>
       </header>
+
+      <InstallBanner variant="banner" />
 
       {months !== null && months < 6 && (
         <div className="callout info">
